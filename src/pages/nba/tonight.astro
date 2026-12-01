@@ -1,0 +1,277 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadTonight, todayET, timeET, dateLong } from '../../lib/nba-tonight';
+
+// A fixed data template, like the scorecard: every word below is either fixed text or a value from data/nba/tonight.json.
+const t = loadTonight();
+const isToday = !!t && t.slate_date === todayET();
+
+const canonicalURL = 'https://www.dfsengineer.com/nba/tonight/';
+const num = (v: number | null | undefined, d = 1) => (v == null ? 'n/a' : v.toFixed(d));
+const money = (v: number | null | undefined) => (v == null ? 'n/a' : '$' + v.toLocaleString('en-US'));
+const tag = (s: string | null | undefined, none: string) => s ?? none;
+const FLAG_WORDS: Record<string, string> = {
+  few_games: 'fewer than 10 games of history',
+  stale: 'no recent games',
+  not_in_rotation: 'outside the rotation',
+  no_history: 'no history',
+  unlinked: 'no history',
+};
+const notes = (b: { status: string | null; starter: boolean | null; flags: string[] }) => {
+  const out: string[] = [];
+  if (b.status) out.push(`${b.status}; projection assumes he plays`);
+  if (b.starter === true) out.push('Starting');
+  if (b.starter === false) out.push('Not in the starting lineup');
+  for (const f of b.flags) if (FLAG_WORDS[f]) out.push(FLAG_WORDS[f]);
+  return out.join('; ') || '-';
+};
+const firstTip = t?.games.find((g) => g.tip)?.tip ?? null;
+const started = t ? t.games.filter((g) => g.locked).length : 0;
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.dfsengineer.com/' },
+    { '@type': 'ListItem', position: 2, name: 'NBA', item: 'https://www.dfsengineer.com/nba/' },
+    { '@type': 'ListItem', position: 3, name: 'Injuries and value plays today', item: canonicalURL },
+  ],
+};
+---
+<BaseLayout
+  title="NBA DFS Injuries and Value Plays Today"
+  description="Today's NBA injury status changes from DraftKings and ESPN, where the minutes go when a player is out, and the model's value board for DraftKings, updated through the day."
+  canonicalURL={canonicalURL}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbSchema)} />
+  </Fragment>
+
+  <section class="hero compact">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/nba/">NBA</a><span>/</span><span aria-current="page">Tonight</span>
+      </nav>
+      <p class="eyebrow">NBA · {t ? dateLong(t.slate_date) : 'No slate'}</p>
+      <h1>NBA DFS Injuries and Value Plays Today</h1>
+      {t && isToday && (
+        <p class="lede">Updated {timeET(t.generated_at)} ET. Statuses from DraftKings and ESPN. Updates about hourly until the first tip, then every 30 minutes or so near lock.</p>
+      )}
+      {!isToday && (
+        <p class="notice">
+          <strong>No live board right now.</strong>{t ? ` Last updated ${dateLong(t.slate_date)}.` : ' The page fills in on slate days.'}
+        </p>
+      )}
+      {t && (
+        <div class="asof">
+          <div><span class="stat-label">{isToday ? 'As of' : 'Last version, as of'}</span><span class="stat-value">{timeET(t.as_of.draftkings)} ET</span></div>
+          <div><span class="stat-label">DraftKings statuses</span><span class="mono">{timeET(t.as_of.draftkings)} ET</span></div>
+          <div><span class="stat-label">ESPN injury feed</span><span class="mono">{timeET(t.as_of.espn)} ET</span></div>
+          <div><span class="stat-label">Games</span><span class="mono">{t.games.length}{firstTip ? `, first tip ${timeET(firstTip)} ET` : ''}{started ? `, ${started} started` : ''}</span></div>
+        </div>
+      )}
+      <div class="subnav">
+        <a href="#changes">Changes</a>
+        <a href="#minutes">Minutes</a>
+        <a href="#board">Value board</a>
+        <a href="#pending">Pending</a>
+        <a href="#how">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  {t && (
+    <Fragment>
+      {!isToday && (
+        <section class="section nopad-top">
+          <div class="wrap"><p class="past">Past slate: {dateLong(t.slate_date)}. Everything below is the last version of that day, kept for reference.</p></div>
+        </section>
+      )}
+
+      <section class="section" id="changes">
+        <div class="wrap">
+          <h2 class="section-label">§ 01 — What changed today</h2>
+          {t.changes.length === 0 ? (
+            <p class="fine">No status changes since 6 AM ET.</p>
+          ) : (
+            <div class="table-wrap">
+              <table class="score-table">
+                <thead><tr><th>Player</th><th>Time (ET)</th><th>Team</th><th>Salary</th><th>Change</th><th>Source</th></tr></thead>
+                <tbody>
+                  {t.changes.map((c) => (
+                    <tr>
+                      <td>{c.player}</td><td>{timeET(c.time)}</td><td>{c.team}</td><td>{money(c.salary)}</td>
+                      <td>{tag(c.old, 'No tag')} to {tag(c.new, 'cleared')}</td><td>{c.source}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          <p class="fine">Changes from 6 AM ET, at the first update that showed them. Players averaging 10 or more minutes, or on the value board.</p>
+        </div>
+      </section>
+
+      <section class="section" id="minutes">
+        <div class="wrap">
+          <h2 class="section-label">§ 02 — Where the minutes go</h2>
+          {t.minutes.length === 0 ? (
+            <p class="fine">No player averaging 10 or more minutes is out.</p>
+          ) : (
+            t.minutes.map((o) => (
+              <div class="out-block">
+                <h3>{o.player} <span class="mono dim">{o.team} · {money(o.salary)} · out · averages {num(o.avg_min)} min</span></h3>
+                {o.same_team_as ? (
+                  <p class="fine">Teammates are listed under {o.same_team_as}.</p>
+                ) : o.teammates.length === 0 ? (
+                  <p class="fine">No teammate's expected minutes rose 3 or more.</p>
+                ) : (
+                  <div class="table-wrap">
+                    <table class="score-table">
+                      <thead><tr><th>Teammate</th><th>Salary</th><th>Minutes</th><th>Proj.</th><th>Value</th></tr></thead>
+                      <tbody>
+                        {o.teammates.map((m) => (
+                          <tr><td>{m.player}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)} to {num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{num(m.value, 2)}x</td></tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            ))
+          )}
+          <p class="fine">Minutes run from the player's weighted recent average to the model's expected minutes tonight.</p>
+        </div>
+      </section>
+
+      <section class="section" id="board">
+        <div class="wrap">
+          <h2 class="section-label">§ 03 — Value board</h2>
+          <p class="fine">Last changed {timeET(t.board_changed_at)} ET.</p>
+          {t.board.length === 0 ? (
+            <p class="fine">No player meets the board's rule right now.</p>
+          ) : (
+            <div class="table-wrap">
+              <table class="score-table">
+                <thead><tr><th>Player</th><th>#</th><th>Team</th><th>Pos.</th><th>Salary</th><th>Min.</th><th>Proj.</th><th>80% range</th><th>Value</th><th>Notes</th></tr></thead>
+                <tbody>
+                  {t.board.map((b) => (
+                    <tr>
+                      <td>{b.player}</td><td>{b.rank}</td><td>{b.team}</td><td>{b.position ?? ''}</td><td>{money(b.salary)}</td>
+                      <td>{num(b.exp_min)}</td><td>{num(b.proj)}</td><td>{b.floor == null ? 'n/a' : `${num(b.floor)} to ${num(b.ceil)}`}</td>
+                      <td>{num(b.value, 2)}x</td><td class="notes">{notes(b)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          <p class="fine">The top 10 by projected DraftKings points per $1,000 of salary among players projected for 15 or more, leaving out a player whose last game was a did-not-play unless DraftKings lists him as starting.</p>
+        </div>
+      </section>
+
+      <section class="section" id="pending">
+        <div class="wrap">
+          <h2 class="section-label">§ 04 — Still pending</h2>
+          {t.pending.length === 0 ? (
+            <p class="fine">No Questionable or Doubtful rotation player.</p>
+          ) : (
+            <Fragment>
+              <div class="table-wrap">
+                <table class="score-table">
+                  <thead><tr><th>Player</th><th>Team</th><th>Status</th><th>Avg. min</th><th>Salary</th></tr></thead>
+                  <tbody>
+                    {t.pending.map((p) => (
+                      <tr><td>{p.player}</td><td>{p.team}</td><td>{p.status}</td><td>{num(p.avg_min)}</td><td>{money(p.salary)}</td></tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              {t.swing.applies && (
+                <Fragment>
+                  <h3 class="sub">If they all sit</h3>
+                  <p class="fine">
+                    {t.swing.leaves.length === 0 && t.swing.enters.length === 0
+                      ? 'The value board keeps the same players.'
+                      : `Leaves the board: ${t.swing.leaves.join(', ') || 'nobody'}. Joins the board: ${t.swing.enters.join(', ') || 'nobody'}.`}
+                  </p>
+                  <div class="table-wrap">
+                    <table class="score-table">
+                      <thead><tr><th>Player</th><th>#</th><th>Team</th><th>Salary</th><th>Proj.</th><th>Value</th></tr></thead>
+                      <tbody>
+                        {t.swing.rows.map((r) => (
+                          <tr><td>{r.player}</td><td>{r.rank}</td><td>{r.team}</td><td>{money(r.salary)}</td><td>{num(r.proj)}</td><td>{num(r.value, 2)}x</td></tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </Fragment>
+              )}
+            </Fragment>
+          )}
+        </div>
+      </section>
+    </Fragment>
+  )}
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <h2 class="section-label">§ 05 — How this page works</h2>
+      <ul class="rules">
+        <li><strong>Sources.</strong> Injury statuses and starters come from DraftKings and ESPN's injury feed. A player takes the more serious of the two tags. The minutes, projections and values are the model's.</li>
+        <li><strong>Minutes.</strong> Each player starts from his recent minutes, and gains some when rotation teammates are newly out, by an amount learned from past games.</li>
+        <li><strong>Graded like every board.</strong> The value board is graded the next morning on the <a href="/nba/scorecard/">scorecard</a>, hits and misses.</li>
+        <li><strong>Games that have started</strong> stay as they were at their tip.</li>
+      </ul>
+      <p class="fine">
+        Daily fantasy sports are for players 21 and older (18 or 19 in some places), and legality varies by state.
+        Nothing here is financial advice or a promise of results. Play responsibly and within your limits.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .table-wrap { overflow-x: auto; margin: 16px 0 8px; }
+  .score-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .score-table th, .score-table td {
+    text-align: right;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--color-hairline);
+    white-space: nowrap;
+  }
+  .score-table th:first-child, .score-table td:first-child { text-align: left; }
+  .score-table thead th {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-fog);
+    font-weight: 500;
+  }
+  .score-table td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  .score-table td:first-child, .score-table td.notes { font-family: var(--font-body); }
+  .score-table td.notes { text-align: left; white-space: normal; min-width: 200px; color: var(--color-fog); }
+  .fine { font-size: 14px; color: var(--color-fog); max-width: var(--prose-max); margin-top: 12px; }
+  .fine a, .rules a { color: var(--color-signal); }
+  .notice, .past {
+    border: 1px solid var(--color-alert);
+    border-left-width: 4px;
+    background: var(--color-carbon);
+    color: var(--color-chalk);
+    padding: 16px 20px;
+    max-width: var(--prose-max);
+    margin: 0 0 16px;
+  }
+  .asof { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 16px 0 8px; }
+  .asof > div { display: grid; gap: 4px; }
+  .asof .stat-label {
+    font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-fog);
+  }
+  .asof .stat-value { font-size: 24px; color: var(--color-chalk); }
+  .out-block { margin: 20px 0; }
+  .out-block h3, h3.sub { font-size: 17px; margin: 0 0 4px; color: var(--color-chalk); }
+  .dim { color: var(--color-fog); font-size: 13px; font-weight: 400; }
+  .rules { max-width: var(--prose-max); padding-left: 20px; display: grid; gap: 12px; margin: 16px 0 24px; }
+  .rules li { color: var(--color-chalk); }
+</style>
