@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-25T11:46:18.966375+00:00",
+  "generated_at": "2026-12-01T14:51:12.762196+00:00",
   "scope_note": "Game-level market facts only (matchups, Vegas lines) \u2014 never player-level data. Safe to show for the current/upcoming slate, unlike the retrospective-only content-grounding export.",
   "slate": {
     "season": 2026,
-    "week": 12,
-    "slate_name": "Week 12 Main Slate",
-    "num_games": 9
+    "week": 13,
+    "slate_name": "Week 13 Main Slate",
+    "num_games": 11
   },
   "highlights": {
     "highest_total": {
-      "matchup": "NO @ CIN",
-      "over_under": 50.5
+      "matchup": "DET @ ATL",
+      "over_under": 52.5
     },
     "biggest_spread": {
-      "matchup": "TEN @ JAX",
+      "matchup": "MIA @ DEN",
       "spread": 14.5
     }
   }
