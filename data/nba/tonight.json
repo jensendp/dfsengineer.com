@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T13:45:01-05:00",
+ "generated_at": "2026-11-29T18:50:00-05:00",
  "slate_date": "2026-11-29",
  "draft_group_id": 157439,
  "as_of": {
@@ -168,165 +168,88 @@
  ],
  "minutes": [
   {
-   "player": "Paolo Banchero",
-   "team": "ORL",
-   "salary": 8500,
-   "avg_min": 37.3,
-   "teammates": []
-  },
-  {
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "salary": 8200,
-   "avg_min": 35.3,
-   "teammates": []
-  },
-  {
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "salary": 9300,
-   "avg_min": 35.1,
-   "teammates": []
-  },
-  {
    "player": "Zion Williamson",
    "team": "NOP",
    "salary": 7500,
    "avg_min": 32.6,
-   "teammates": []
+   "teammates": [
+    {
+     "player": "AJ Johnson",
+     "salary": 3000,
+     "avg_min": 7.5,
+     "exp_min": 9.4,
+     "gain": 1.9,
+     "proj": 7.2,
+     "value": 2.4
+    },
+    {
+     "player": "Bryce McGowens",
+     "salary": 3400,
+     "avg_min": 11.8,
+     "exp_min": 13.7,
+     "gain": 1.9,
+     "proj": 9.7,
+     "value": 2.84
+    },
+    {
+     "player": "DeAndre Jordan",
+     "salary": 3000,
+     "avg_min": 13.9,
+     "exp_min": 15.7,
+     "gain": 1.8,
+     "proj": 15.3,
+     "value": 5.1
+    }
+   ]
   },
   {
    "player": "Kevin Porter Jr.",
    "team": "ORL",
    "salary": 3000,
    "avg_min": 31.9,
-   "teammates": [],
-   "same_team_as": "Paolo Banchero"
-  },
-  {
-   "player": "Dejounte Murray",
-   "team": "NOP",
-   "salary": 6200,
-   "avg_min": 31.1,
-   "teammates": [],
-   "same_team_as": "Zion Williamson"
-  },
-  {
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "salary": 4600,
-   "avg_min": 31.1,
-   "teammates": [],
-   "same_team_as": "Cade Cunningham"
-  },
-  {
-   "player": "Kawhi Leonard",
-   "team": "TOR",
-   "salary": 7800,
-   "avg_min": 31.0,
-   "teammates": [],
-   "same_team_as": "RJ Barrett"
+   "teammates": []
   },
   {
    "player": "Josh Hart",
    "team": "NYK",
    "salary": 6500,
    "avg_min": 30.3,
-   "teammates": []
-  },
-  {
-   "player": "Damian Lillard",
-   "team": "POR",
-   "salary": 7200,
-   "avg_min": 29.5,
-   "teammates": []
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "salary": 6100,
-   "avg_min": 27.7,
-   "teammates": [],
-   "same_team_as": "Cade Cunningham"
-  },
-  {
-   "player": "CJ McCollum",
-   "team": "ATL",
-   "salary": 5600,
-   "avg_min": 26.2,
-   "teammates": []
-  },
-  {
-   "player": "Taurean Prince",
-   "team": "DET",
-   "salary": 3000,
-   "avg_min": 22.4,
-   "teammates": [],
-   "same_team_as": "Cade Cunningham"
+   "teammates": [
+    {
+     "player": "James Wiseman",
+     "salary": 3200,
+     "avg_min": 11.1,
+     "exp_min": 13.0,
+     "gain": 1.9,
+     "proj": 11.6,
+     "value": 3.62
+    },
+    {
+     "player": "Jordan Clarkson",
+     "salary": 3000,
+     "avg_min": 9.4,
+     "exp_min": 11.3,
+     "gain": 1.9,
+     "proj": 9.6,
+     "value": 3.2
+    },
+    {
+     "player": "Jose Alvarado",
+     "salary": 3900,
+     "avg_min": 15.2,
+     "exp_min": 17.1,
+     "gain": 1.9,
+     "proj": 16.8,
+     "value": 4.31
+    }
+   ]
   },
   {
    "player": "Robert Williams",
    "team": "POR",
    "salary": 4300,
    "avg_min": 16.6,
-   "teammates": [],
-   "same_team_as": "Damian Lillard"
-  },
-  {
-   "player": "Shaedon Sharpe",
-   "team": "POR",
-   "salary": 3000,
-   "avg_min": 16.6,
-   "teammates": [],
-   "same_team_as": "Damian Lillard"
-  },
-  {
-   "player": "Jock Landale",
-   "team": "ATL",
-   "salary": 3900,
-   "avg_min": 15.4,
-   "teammates": [],
-   "same_team_as": "CJ McCollum"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "NOP",
-   "salary": 3800,
-   "avg_min": 15.0,
-   "teammates": [],
-   "same_team_as": "Zion Williamson"
-  },
-  {
-   "player": "Andre Drummond",
-   "team": "NYK",
-   "salary": 4900,
-   "avg_min": 14.2,
-   "teammates": [],
-   "same_team_as": "Josh Hart"
-  },
-  {
-   "player": "Asa Newell",
-   "team": "ATL",
-   "salary": 3000,
-   "avg_min": 11.8,
-   "teammates": [],
-   "same_team_as": "CJ McCollum"
-  },
-  {
-   "player": "Chris Youngblood",
-   "team": "POR",
-   "salary": 3000,
-   "avg_min": 11.8,
-   "teammates": [],
-   "same_team_as": "Damian Lillard"
-  },
-  {
-   "player": "Mouhamed Gueye",
-   "team": "ATL",
-   "salary": 3000,
-   "avg_min": 10.5,
-   "teammates": [],
-   "same_team_as": "CJ McCollum"
+   "teammates": []
   }
  ],
  "board": [

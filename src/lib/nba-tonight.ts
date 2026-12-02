@@ -10,10 +10,13 @@ export interface TonightChange {
   time: string; player: string; team: string; salary: number | null;
   old: string | null; new: string | null; source: 'DraftKings' | 'ESPN';
 }
-export interface TonightTeammate { player: string; salary: number | null; avg_min: number | null; exp_min: number | null; proj: number | null; value: number | null }
+export interface TonightTeammate {
+  player: string; salary: number | null; avg_min: number | null; exp_min: number | null; gain: number | null;
+  proj: number | null; value: number | null;
+}
 export interface TonightOut {
   player: string; team: string; salary: number | null; avg_min: number | null;
-  teammates: TonightTeammate[]; same_team_as?: string;
+  teammates: TonightTeammate[];
 }
 export interface TonightBoardRow {
   rank: number; player: string; team: string; position: string | null; salary: number | null;

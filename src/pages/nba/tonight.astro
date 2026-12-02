@@ -116,22 +116,20 @@ const breadcrumbSchema = {
         <div class="wrap">
           <h2 class="section-label">§ 02 — Where the minutes go</h2>
           {t.minutes.length === 0 ? (
-            <p class="fine">No player averaging 10 or more minutes is out.</p>
+            <p class="fine">No player averaging 10 or more minutes is newly out.</p>
           ) : (
             t.minutes.map((o) => (
               <div class="out-block">
                 <h3>{o.player} <span class="mono dim">{o.team} · {money(o.salary)} · out · averages {num(o.avg_min)} min</span></h3>
-                {o.same_team_as ? (
-                  <p class="fine">Teammates are listed under {o.same_team_as}.</p>
-                ) : o.teammates.length === 0 ? (
-                  <p class="fine">No teammate's expected minutes rose 3 or more.</p>
+                {o.teammates.length === 0 ? (
+                  <p class="fine">No teammate gains a minute or more.</p>
                 ) : (
                   <div class="table-wrap">
                     <table class="score-table">
-                      <thead><tr><th>Teammate</th><th>Salary</th><th>Minutes</th><th>Proj.</th><th>Value</th></tr></thead>
+                      <thead><tr><th>Teammate</th><th>Gain</th><th>Salary</th><th>Minutes</th><th>Proj.</th><th>Value</th></tr></thead>
                       <tbody>
                         {o.teammates.map((m) => (
-                          <tr><td>{m.player}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)} to {num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{num(m.value, 2)}x</td></tr>
+                          <tr><td>{m.player}</td><td>{m.gain == null ? 'n/a' : `+${num(m.gain)} min`}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)} to {num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{num(m.value, 2)}x</td></tr>
                         ))}
                       </tbody>
                     </table>
@@ -140,7 +138,7 @@ const breadcrumbSchema = {
               </div>
             ))
           )}
-          <p class="fine">Minutes run from the player's weighted recent average to the model's expected minutes tonight.</p>
+          <p class="fine">Players newly out today: they played their team's last game or went Out today. For each, up to three teammates whose expected minutes tonight beat their weighted recent average by a minute or more, biggest gain first.</p>
         </div>
       </section>
 
