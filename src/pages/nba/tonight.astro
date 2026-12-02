@@ -60,6 +60,13 @@ if (t) {
   for (const g of groups) g.steps.sort((a, b) => a.time.localeCompare(b.time));
   groups.sort((a, b) => b.latest.localeCompare(a.latest));
 }
+// DraftKings and ESPN disagree: the page counts the more serious tag, and says what each source shows.
+const disagree = t?.disagree ?? [];
+const disagreeOf = new Map(disagree.map((d) => [`${d.player}|${d.team}`, d]));
+const sourcesNote = (player: string, team: string) => {
+  const d = disagreeOf.get(`${player}|${team}`);
+  return d ? `DraftKings ${d.draftkings ?? 'no tag'}, ESPN ${d.espn ?? 'no tag'}` : '';
+};
 const SHOW_CHANGES = 5;
 const shownGroups = groups.slice(0, SHOW_CHANGES);
 const moreGroups = groups.slice(SHOW_CHANGES);
@@ -195,7 +202,7 @@ const breadcrumbSchema = {
                     <tr>
                       <td class="rank">{b.rank}</td><td class="name">{b.player}</td><td>{b.team}</td><td class="hide-sm">{b.position ?? ''}</td><td>{money(b.salary)}</td>
                       <td class="hide-sm">{num(b.exp_min)}</td><td>{num(b.proj)}</td><td class="hide-sm">{b.floor == null ? 'n/a' : `${num(b.floor)} to ${num(b.ceil)}`}</td>
-                      <td>{num(b.value, 2)}x</td><td class={`notes ${b.status ? statusClass(b.status) : ''}`}>{notes(b)}</td>
+                      <td>{num(b.value, 2)}x</td><td class={`notes ${b.status ? statusClass(b.status) : ''}`}>{[notes(b), sourcesNote(b.player, b.team)].filter(Boolean).join('; ')}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -221,7 +228,7 @@ const breadcrumbSchema = {
                     <tbody>
                       <tr class="group">
                         <td colspan="6">
-                          <span class="out-name">{o.player}</span> <span class="dim">{o.team} · {money(o.salary)} · <span class="s-out">Out</span> · averages {num(o.avg_min)} min</span>
+                          <span class="out-name">{o.player}</span> <span class="dim">{o.team} · {money(o.salary)} · <span class="s-out">Out</span> · averages {num(o.avg_min)} min{sourcesNote(o.player, o.team) && ` · ${sourcesNote(o.player, o.team)}`}</span>
                           <span class="spread">{spreadLine(o)}</span>
                         </td>
                       </tr>
@@ -247,6 +254,29 @@ const breadcrumbSchema = {
       <section class="section" id="pending">
         <div class="wrap">
           <h2 class="section-label">§ 04 — Still pending</h2>
+          {disagree.length > 0 && (
+            <Fragment>
+              <h3 class="sub first">DraftKings and ESPN disagree</h3>
+              <p class="fine">This page counts the more serious of the two tags. A late update from either source can change these players and their teammates' numbers.</p>
+              <div class="table-wrap">
+                <table class="score-table">
+                  <thead><tr><th class="left">Player</th><th>Team</th><th class="left">DraftKings</th><th class="left">ESPN</th><th class="left">Counted as</th><th class="hide-sm">Avg. min</th><th class="hide-sm">Salary</th></tr></thead>
+                  <tbody>
+                    {disagree.map((d) => (
+                      <tr>
+                        <td class="name">{d.player}</td><td>{d.team}</td>
+                        <td class="left"><span class={d.draftkings ? statusClass(d.draftkings) : ''}>{d.draftkings ?? 'no tag'}</span></td>
+                        <td class="left"><span class={d.espn ? statusClass(d.espn) : ''}>{d.espn ?? 'no tag'}</span></td>
+                        <td class="left"><span class={d.counted_as ? statusClass(d.counted_as) : ''}>{d.counted_as ?? 'no tag'}</span></td>
+                        <td class="hide-sm">{num(d.avg_min)}</td><td class="hide-sm">{money(d.salary)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3 class="sub">Questionable and Doubtful</h3>
+            </Fragment>
+          )}
           {t.pending.length === 0 ? (
             <p class="fine">No Questionable or Doubtful rotation player.</p>
           ) : (
@@ -296,7 +326,7 @@ const breadcrumbSchema = {
     <div class="wrap">
       <h2 class="section-label">§ 05 — How this page works</h2>
       <ul class="rules">
-        <li><strong>Sources.</strong> Injury statuses and starters come from DraftKings and ESPN's injury feed. A player takes the more serious of the two tags. The minutes, projections and values are the model's.</li>
+        <li><strong>Sources.</strong> Injury statuses and starters come from DraftKings and ESPN's injury feed. A player takes the more serious of the two tags, and when they differ, "Still pending" shows both. The minutes, projections and values are the model's.</li>
         <li><strong>Minutes.</strong> Each player starts from his recent minutes, and gains some when rotation teammates are newly out, by an amount learned from past games.</li>
         <li><strong>Who picks up minutes.</strong> In past games, one of the two bench players who play the most reached 24 or more minutes in most absences, while the projections themselves spread an absent player's minutes evenly.</li>
         <li><strong>Graded like every board.</strong> The value board is graded the next morning on the <a href="/nba/scorecard/">scorecard</a>, hits and misses.</li>
@@ -351,6 +381,7 @@ const breadcrumbSchema = {
   }
   .asof .stat-value { font-size: 24px; color: var(--color-chalk); }
   h3.sub { font-size: 17px; margin: 20px 0 4px; color: var(--color-chalk); }
+  h3.sub.first { margin-top: 0; }
   .dim { color: var(--color-fog); font-size: 13px; font-weight: 400; }
   .rules { max-width: var(--prose-max); padding-left: 20px; display: grid; gap: 12px; margin: 16px 0 24px; }
   .rules li { color: var(--color-chalk); }

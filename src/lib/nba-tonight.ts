@@ -26,6 +26,10 @@ export interface TonightBoardRow {
 }
 export interface TonightPending { player: string; team: string; status: string; avg_min: number | null; salary: number | null }
 export interface TonightSwingRow { rank: number; player: string; team: string; salary: number | null; proj: number | null; value: number | null }
+export interface TonightDisagree {
+  player: string; team: string; salary: number | null; avg_min: number | null;
+  draftkings: string | null; espn: string | null; counted_as: string | null;
+}
 export interface Tonight {
   schema_version: 1;
   generated_at: string;
@@ -40,6 +44,8 @@ export interface Tonight {
   board_changed_at: string | null;
   pending: TonightPending[];
   swing: { applies: boolean; rows: TonightSwingRow[]; leaves: string[]; enters: string[] };
+  // added 12-02; older files don't have it, so the page treats it as optional
+  disagree?: TonightDisagree[];
   sources: string[];
 }
 
@@ -59,6 +65,7 @@ export function loadTonight(): Tonight | null {
     if (typeof d.slate_date !== 'string' || typeof d.generated_at !== 'string' || !d.as_of || !d.swing) return null;
     if (![d.games, d.changes, d.minutes, d.board, d.pending, d.sources, d.swing.rows].every(isArr)) return null;
     if (!d.minutes.every((m: any) => m && m.spread && isArr(m.absorbers))) return null;
+    if (d.disagree !== undefined && !isArr(d.disagree)) d.disagree = [];
     return d as Tonight;
   } catch {
     return null;
