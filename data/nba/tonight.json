@@ -172,33 +172,29 @@
    "team": "NOP",
    "salary": 7500,
    "avg_min": 32.6,
-   "teammates": [
+   "spread": {
+    "teammates": 7,
+    "min_gain": 1.8,
+    "max_gain": 1.9
+   },
+   "absorbers": [
     {
-     "player": "AJ Johnson",
-     "salary": 3000,
-     "avg_min": 7.5,
-     "exp_min": 9.4,
-     "gain": 1.9,
-     "proj": 7.2,
-     "value": 2.4
+     "player": "Jordan Poole",
+     "salary": 4800,
+     "avg_min": 25.5,
+     "exp_min": 25.6,
+     "proj": 24.6,
+     "value": 5.13,
+     "confirmed_starter": false
     },
     {
-     "player": "Bryce McGowens",
-     "salary": 3400,
-     "avg_min": 11.8,
-     "exp_min": 13.7,
-     "gain": 1.9,
-     "proj": 9.7,
-     "value": 2.84
-    },
-    {
-     "player": "DeAndre Jordan",
-     "salary": 3000,
-     "avg_min": 13.9,
-     "exp_min": 15.7,
-     "gain": 1.8,
-     "proj": 15.3,
-     "value": 5.1
+     "player": "Derik Queen",
+     "salary": 5400,
+     "avg_min": 21.3,
+     "exp_min": 22.1,
+     "proj": 26.7,
+     "value": 4.95,
+     "confirmed_starter": false
     }
    ]
   },
@@ -207,40 +203,60 @@
    "team": "ORL",
    "salary": 3000,
    "avg_min": 31.9,
-   "teammates": []
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Tristan da Silva",
+     "salary": 4800,
+     "avg_min": 30.1,
+     "exp_min": 28.2,
+     "proj": 20.4,
+     "value": 4.26,
+     "confirmed_starter": false
+    },
+    {
+     "player": "Goga Bitadze",
+     "salary": 3400,
+     "avg_min": 17.6,
+     "exp_min": 19.2,
+     "proj": 19.6,
+     "value": 5.77,
+     "confirmed_starter": true
+    }
+   ]
   },
   {
    "player": "Josh Hart",
    "team": "NYK",
    "salary": 6500,
    "avg_min": 30.3,
-   "teammates": [
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.8,
+    "max_gain": 1.9
+   },
+   "absorbers": [
     {
-     "player": "James Wiseman",
-     "salary": 3200,
-     "avg_min": 11.1,
-     "exp_min": 13.0,
-     "gain": 1.9,
-     "proj": 11.6,
-     "value": 3.62
+     "player": "Miles McBride",
+     "salary": 3700,
+     "avg_min": 16.3,
+     "exp_min": 15.8,
+     "proj": 11.1,
+     "value": 2.99,
+     "confirmed_starter": false
     },
     {
-     "player": "Jordan Clarkson",
-     "salary": 3000,
-     "avg_min": 9.4,
-     "exp_min": 11.3,
-     "gain": 1.9,
-     "proj": 9.6,
-     "value": 3.2
-    },
-    {
-     "player": "Jose Alvarado",
-     "salary": 3900,
-     "avg_min": 15.2,
-     "exp_min": 17.1,
-     "gain": 1.9,
-     "proj": 16.8,
-     "value": 4.31
+     "player": "Tyler Kolek",
+     "salary": 3800,
+     "avg_min": 12.7,
+     "exp_min": 12.1,
+     "proj": 12.7,
+     "value": 3.34,
+     "confirmed_starter": false
     }
    ]
   },
@@ -249,7 +265,31 @@
    "team": "POR",
    "salary": 4300,
    "avg_min": 16.6,
-   "teammates": []
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Jrue Holiday",
+     "salary": 6400,
+     "avg_min": 29.4,
+     "exp_min": 31.2,
+     "proj": 31.5,
+     "value": 4.92,
+     "confirmed_starter": false
+    },
+    {
+     "player": "Scoot Henderson",
+     "salary": 5000,
+     "avg_min": 24.7,
+     "exp_min": 26.4,
+     "proj": 20.2,
+     "value": 4.05,
+     "confirmed_starter": false
+    }
+   ]
   }
  ],
  "board": [

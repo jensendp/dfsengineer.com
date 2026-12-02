@@ -10,13 +10,14 @@ export interface TonightChange {
   time: string; player: string; team: string; salary: number | null;
   old: string | null; new: string | null; source: 'DraftKings' | 'ESPN';
 }
-export interface TonightTeammate {
-  player: string; salary: number | null; avg_min: number | null; exp_min: number | null; gain: number | null;
-  proj: number | null; value: number | null;
+export interface TonightAbsorber {
+  player: string; salary: number | null; avg_min: number | null; exp_min: number | null;
+  proj: number | null; value: number | null; confirmed_starter: boolean | null;
 }
 export interface TonightOut {
   player: string; team: string; salary: number | null; avg_min: number | null;
-  teammates: TonightTeammate[];
+  spread: { teammates: number; min_gain: number | null; max_gain: number | null };
+  absorbers: TonightAbsorber[];
 }
 export interface TonightBoardRow {
   rank: number; player: string; team: string; position: string | null; salary: number | null;
@@ -57,6 +58,7 @@ export function loadTonight(): Tonight | null {
     if (!d || typeof d !== 'object' || d.schema_version !== 1) return null;
     if (typeof d.slate_date !== 'string' || typeof d.generated_at !== 'string' || !d.as_of || !d.swing) return null;
     if (![d.games, d.changes, d.minutes, d.board, d.pending, d.sources, d.swing.rows].every(isArr)) return null;
+    if (!d.minutes.every((m: any) => m && m.spread && isArr(m.absorbers))) return null;
     return d as Tonight;
   } catch {
     return null;

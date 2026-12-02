@@ -121,24 +121,30 @@ const breadcrumbSchema = {
             t.minutes.map((o) => (
               <div class="out-block">
                 <h3>{o.player} <span class="mono dim">{o.team} · {money(o.salary)} · out · averages {num(o.avg_min)} min</span></h3>
-                {o.teammates.length === 0 ? (
-                  <p class="fine">No teammate gains a minute or more.</p>
-                ) : (
-                  <div class="table-wrap">
-                    <table class="score-table">
-                      <thead><tr><th>Teammate</th><th>Gain</th><th>Salary</th><th>Minutes</th><th>Proj.</th><th>Value</th></tr></thead>
-                      <tbody>
-                        {o.teammates.map((m) => (
-                          <tr><td>{m.player}</td><td>{m.gain == null ? 'n/a' : `+${num(m.gain)} min`}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)} to {num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{num(m.value, 2)}x</td></tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
+                <p class="fine">{o.spread.teammates === 0
+                  ? 'The model spreads his minutes thinly: no teammate gains a minute or more.'
+                  : o.spread.min_gain === o.spread.max_gain
+                    ? `The model spreads his minutes across ${o.spread.teammates} teammate${o.spread.teammates === 1 ? '' : 's'}, +${num(o.spread.min_gain)} each.`
+                    : `The model spreads his minutes across ${o.spread.teammates} teammates, +${num(o.spread.min_gain)} to +${num(o.spread.max_gain)} each.`}</p>
+                {o.absorbers.length > 0 && (
+                  <Fragment>
+                    <p class="fine">Most likely to pick up minutes: the two bench players who play the most.</p>
+                    <div class="table-wrap">
+                      <table class="score-table">
+                        <thead><tr><th>Bench player</th><th>Salary</th><th>Avg. min</th><th>Exp. min</th><th>Proj.</th><th>Value</th><th>Note</th></tr></thead>
+                        <tbody>
+                          {o.absorbers.map((m) => (
+                            <tr><td>{m.player}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)}</td><td>{num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{m.value == null ? 'n/a' : `${num(m.value, 2)}x`}</td><td class="notes">{m.confirmed_starter === true ? 'confirmed starter tonight' : '-'}</td></tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </Fragment>
                 )}
               </div>
             ))
           )}
-          <p class="fine">Players newly out today: they played their team's last game or went Out today. For each, up to three teammates whose expected minutes tonight beat their weighted recent average by a minute or more, biggest gain first.</p>
+          <p class="fine">Players newly out today: they played their team's last game or went Out today. Gains are expected minutes tonight against each teammate's weighted recent average. Bench players are those who started fewer than half of their last 10 games; average minutes are over their last 10 games.</p>
         </div>
       </section>
 
@@ -218,6 +224,7 @@ const breadcrumbSchema = {
       <ul class="rules">
         <li><strong>Sources.</strong> Injury statuses and starters come from DraftKings and ESPN's injury feed. A player takes the more serious of the two tags. The minutes, projections and values are the model's.</li>
         <li><strong>Minutes.</strong> Each player starts from his recent minutes, and gains some when rotation teammates are newly out, by an amount learned from past games.</li>
+        <li><strong>Who picks up minutes.</strong> In past games, one of the two bench players who play the most reached 24 or more minutes in most absences, while the projections themselves spread an absent player's minutes evenly.</li>
         <li><strong>Graded like every board.</strong> The value board is graded the next morning on the <a href="/nba/scorecard/">scorecard</a>, hits and misses.</li>
         <li><strong>Games that have started</strong> stay as they were at their tip.</li>
       </ul>
