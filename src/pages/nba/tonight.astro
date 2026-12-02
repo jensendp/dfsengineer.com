@@ -23,10 +23,53 @@ const notes = (b: { status: string | null; starter: boolean | null; flags: strin
   if (b.starter === true) out.push('Starting');
   if (b.starter === false) out.push('Not in the starting lineup');
   for (const f of b.flags) if (FLAG_WORDS[f]) out.push(FLAG_WORDS[f]);
-  return out.join('; ') || '-';
+  return out.join('; ') || '';
 };
 const firstTip = t?.games.find((g) => g.tip)?.tip ?? null;
 const started = t ? t.games.filter((g) => g.locked).length : 0;
+const gamesLine = t
+  ? [
+      `${t.games.length} game${t.games.length === 1 ? '' : 's'}`,
+      firstTip ? `first tip ${timeET(firstTip)} ET` : null,
+      started === 0 ? null : started === t.games.length ? 'all started' : `${started} started`,
+    ].filter(Boolean).join(' · ')
+  : '';
+
+// Status words and their colour: Out and Doubtful red, Questionable amber, cleared green.
+const statusWord = (s: string | null | undefined) => s ?? 'cleared';
+const statusClass = (s: string | null | undefined) =>
+  s == null ? 's-clear' : s === 'Out' || s === 'Doubtful' ? 's-out' : s === 'Questionable' ? 's-q' : '';
+
+// One row per player: his changes in time order; the player whose latest change is newest comes first.
+type Step = { time: string; old: string | null; new: string | null; source: string };
+type Group = { player: string; team: string; salary: number | null; latest: string; now: string | null; steps: Step[] };
+const groups: Group[] = [];
+if (t) {
+  const byKey = new Map<string, Group>();
+  for (const c of t.changes) {
+    const key = `${c.player}|${c.team}`;
+    let g = byKey.get(key);
+    if (!g) {
+      g = { player: c.player, team: c.team, salary: c.salary, latest: c.time, now: c.new, steps: [] };
+      byKey.set(key, g);
+      groups.push(g);
+    }
+    g.steps.push({ time: c.time, old: c.old, new: c.new, source: c.source });
+    if (c.time > g.latest) { g.latest = c.time; g.now = c.new; }
+  }
+  for (const g of groups) g.steps.sort((a, b) => a.time.localeCompare(b.time));
+  groups.sort((a, b) => b.latest.localeCompare(a.latest));
+}
+const SHOW_CHANGES = 5;
+const shownGroups = groups.slice(0, SHOW_CHANGES);
+const moreGroups = groups.slice(SHOW_CHANGES);
+const swingChanges = !!t && t.swing.applies && (t.swing.leaves.length > 0 || t.swing.enters.length > 0);
+const spreadLine = (o: { spread: { teammates: number; min_gain: number | null; max_gain: number | null } }) =>
+  o.spread.teammates === 0
+    ? 'The model spreads his minutes thinly: no teammate gains a minute or more.'
+    : o.spread.min_gain === o.spread.max_gain
+      ? `The model spreads his minutes across ${o.spread.teammates} teammate${o.spread.teammates === 1 ? '' : 's'}, +${num(o.spread.min_gain)} each.`
+      : `The model spreads his minutes across ${o.spread.teammates} teammates, +${num(o.spread.min_gain)} to +${num(o.spread.max_gain)} each.`;
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -67,13 +110,13 @@ const breadcrumbSchema = {
           <div><span class="stat-label">{isToday ? 'As of' : 'Last version, as of'}</span><span class="stat-value">{timeET(t.as_of.draftkings)} ET</span></div>
           <div><span class="stat-label">DraftKings statuses</span><span class="mono">{timeET(t.as_of.draftkings)} ET</span></div>
           <div><span class="stat-label">ESPN injury feed</span><span class="mono">{timeET(t.as_of.espn)} ET</span></div>
-          <div><span class="stat-label">Games</span><span class="mono">{t.games.length}{firstTip ? `, first tip ${timeET(firstTip)} ET` : ''}{started ? `, ${started} started` : ''}</span></div>
+          <div><span class="stat-label">Games</span><span class="mono">{gamesLine}</span></div>
         </div>
       )}
       <div class="subnav">
         <a href="#changes">Changes</a>
-        <a href="#minutes">Minutes</a>
         <a href="#board">Value board</a>
+        <a href="#minutes">Minutes</a>
         <a href="#pending">Pending</a>
         <a href="#how">How it works</a>
       </div>
@@ -91,79 +134,68 @@ const breadcrumbSchema = {
       <section class="section" id="changes">
         <div class="wrap">
           <h2 class="section-label">§ 01 — What changed today</h2>
-          {t.changes.length === 0 ? (
+          {groups.length === 0 ? (
             <p class="fine">No status changes since 6 AM ET.</p>
           ) : (
-            <div class="table-wrap">
-              <table class="score-table">
-                <thead><tr><th>Player</th><th>Time (ET)</th><th>Team</th><th>Salary</th><th>Change</th><th>Source</th></tr></thead>
-                <tbody>
-                  {t.changes.map((c) => (
-                    <tr>
-                      <td>{c.player}</td><td>{timeET(c.time)}</td><td>{c.team}</td><td>{money(c.salary)}</td>
-                      <td>{tag(c.old, 'No tag')} to {tag(c.new, 'cleared')}</td><td>{c.source}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
-          <p class="fine">Changes from 6 AM ET, at the first update that showed them. Players averaging 10 or more minutes, or on the value board.</p>
-        </div>
-      </section>
-
-      <section class="section" id="minutes">
-        <div class="wrap">
-          <h2 class="section-label">§ 02 — Where the minutes go</h2>
-          {t.minutes.length === 0 ? (
-            <p class="fine">No player averaging 10 or more minutes is newly out.</p>
-          ) : (
-            t.minutes.map((o) => (
-              <div class="out-block">
-                <h3>{o.player} <span class="mono dim">{o.team} · {money(o.salary)} · out · averages {num(o.avg_min)} min</span></h3>
-                <p class="fine">{o.spread.teammates === 0
-                  ? 'The model spreads his minutes thinly: no teammate gains a minute or more.'
-                  : o.spread.min_gain === o.spread.max_gain
-                    ? `The model spreads his minutes across ${o.spread.teammates} teammate${o.spread.teammates === 1 ? '' : 's'}, +${num(o.spread.min_gain)} each.`
-                    : `The model spreads his minutes across ${o.spread.teammates} teammates, +${num(o.spread.min_gain)} to +${num(o.spread.max_gain)} each.`}</p>
-                {o.absorbers.length > 0 && (
-                  <Fragment>
-                    <p class="fine">Most likely to pick up minutes: the two bench players who play the most.</p>
-                    <div class="table-wrap">
-                      <table class="score-table">
-                        <thead><tr><th>Bench player</th><th>Salary</th><th>Avg. min</th><th>Exp. min</th><th>Proj.</th><th>Value</th><th>Note</th></tr></thead>
-                        <tbody>
-                          {o.absorbers.map((m) => (
-                            <tr><td>{m.player}</td><td>{money(m.salary)}</td><td>{num(m.avg_min)}</td><td>{num(m.exp_min)}</td><td>{num(m.proj)}</td><td>{m.value == null ? 'n/a' : `${num(m.value, 2)}x`}</td><td class="notes">{m.confirmed_starter === true ? 'confirmed starter tonight' : '-'}</td></tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  </Fragment>
-                )}
+            <Fragment>
+              <div class="table-wrap">
+                <table class="score-table changes">
+                  <thead><tr><th class="left">Player</th><th>Team</th><th class="hide-sm">Salary</th><th class="left">Now</th><th class="left">How it changed (ET)</th></tr></thead>
+                  <tbody>
+                    {shownGroups.map((g) => (
+                      <tr>
+                        <td class="name">{g.player}</td><td>{g.team}</td><td class="hide-sm">{money(g.salary)}</td>
+                        <td class="left"><span class={statusClass(g.now)}>{statusWord(g.now)}</span></td>
+                        <td class="trail">{tag(g.steps[0].old, 'No tag')}{g.steps.map((st) => (
+                          <Fragment> → <span class={statusClass(st.new)}>{statusWord(st.new)}</span> <span class="when">{timeET(st.time)} · {st.source}</span></Fragment>
+                        ))}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
-            ))
+              {moreGroups.length > 0 && (
+                <details class="more">
+                  <summary>Show all {groups.length} players</summary>
+                  <div class="table-wrap">
+                    <table class="score-table changes">
+                      <tbody>
+                        {moreGroups.map((g) => (
+                          <tr>
+                            <td class="name">{g.player}</td><td>{g.team}</td><td class="hide-sm">{money(g.salary)}</td>
+                            <td class="left"><span class={statusClass(g.now)}>{statusWord(g.now)}</span></td>
+                            <td class="trail">{tag(g.steps[0].old, 'No tag')}{g.steps.map((st) => (
+                              <Fragment> → <span class={statusClass(st.new)}>{statusWord(st.new)}</span> <span class="when">{timeET(st.time)} · {st.source}</span></Fragment>
+                            ))}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+              )}
+            </Fragment>
           )}
-          <p class="fine">Players newly out today: they played their team's last game or went Out today. Gains are expected minutes tonight against each teammate's weighted recent average. Bench players are those who started fewer than half of their last 10 games; average minutes are over their last 10 games.</p>
+          <p class="fine">Changes since 6 AM ET, newest first, timed at the first update that showed them. Players averaging 10 or more minutes, or on the value board.</p>
         </div>
       </section>
 
       <section class="section" id="board">
         <div class="wrap">
-          <h2 class="section-label">§ 03 — Value board</h2>
+          <h2 class="section-label">§ 02 — Value board</h2>
           <p class="fine">Last changed {timeET(t.board_changed_at)} ET.</p>
           {t.board.length === 0 ? (
             <p class="fine">No player meets the board's rule right now.</p>
           ) : (
             <div class="table-wrap">
               <table class="score-table">
-                <thead><tr><th>Player</th><th>#</th><th>Team</th><th>Pos.</th><th>Salary</th><th>Min.</th><th>Proj.</th><th>80% range</th><th>Value</th><th>Notes</th></tr></thead>
+                <thead><tr><th>#</th><th class="left">Player</th><th>Team</th><th class="hide-sm">Pos.</th><th>Salary</th><th class="hide-sm">Min.</th><th>Proj.</th><th class="hide-sm">80% range</th><th>Value</th><th class="left">Notes</th></tr></thead>
                 <tbody>
                   {t.board.map((b) => (
                     <tr>
-                      <td>{b.player}</td><td>{b.rank}</td><td>{b.team}</td><td>{b.position ?? ''}</td><td>{money(b.salary)}</td>
-                      <td>{num(b.exp_min)}</td><td>{num(b.proj)}</td><td>{b.floor == null ? 'n/a' : `${num(b.floor)} to ${num(b.ceil)}`}</td>
-                      <td>{num(b.value, 2)}x</td><td class="notes">{notes(b)}</td>
+                      <td class="rank">{b.rank}</td><td class="name">{b.player}</td><td>{b.team}</td><td class="hide-sm">{b.position ?? ''}</td><td>{money(b.salary)}</td>
+                      <td class="hide-sm">{num(b.exp_min)}</td><td>{num(b.proj)}</td><td class="hide-sm">{b.floor == null ? 'n/a' : `${num(b.floor)} to ${num(b.ceil)}`}</td>
+                      <td>{num(b.value, 2)}x</td><td class={`notes ${b.status ? statusClass(b.status) : ''}`}>{notes(b)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -171,6 +203,44 @@ const breadcrumbSchema = {
             </div>
           )}
           <p class="fine">The top 10 by projected DraftKings points per $1,000 of salary among players projected for 15 or more, leaving out a player whose last game was a did-not-play unless DraftKings lists him as starting.</p>
+        </div>
+      </section>
+
+      <section class="section" id="minutes">
+        <div class="wrap">
+          <h2 class="section-label">§ 03 — Where the minutes go</h2>
+          {t.minutes.length === 0 ? (
+            <p class="fine">No player averaging 10 or more minutes is newly out.</p>
+          ) : (
+            <Fragment>
+              <p class="fine">For each player newly out: how the model spreads his minutes, then the two bench players on his team who play the most, the likeliest to pick them up.</p>
+              <div class="table-wrap">
+                <table class="score-table absorbers">
+                  <thead><tr><th class="left">Bench player</th><th>Salary</th><th class="hide-sm">Avg. min</th><th>Exp. min</th><th>Proj.</th><th>Value</th></tr></thead>
+                  {t.minutes.map((o) => (
+                    <tbody>
+                      <tr class="group">
+                        <td colspan="6">
+                          <span class="out-name">{o.player}</span> <span class="dim">{o.team} · {money(o.salary)} · <span class="s-out">Out</span> · averages {num(o.avg_min)} min</span>
+                          <span class="spread">{spreadLine(o)}</span>
+                        </td>
+                      </tr>
+                      {o.absorbers.length === 0 ? (
+                        <tr><td colspan="6" class="none">No bench player listed.</td></tr>
+                      ) : o.absorbers.map((m) => (
+                        <tr>
+                          <td class="name">{m.player}{m.confirmed_starter === true && <span class="badge">starting tonight</span>}</td>
+                          <td>{money(m.salary)}</td><td class="hide-sm">{num(m.avg_min)}</td><td>{num(m.exp_min)}</td><td>{num(m.proj)}</td>
+                          <td>{m.value == null ? 'n/a' : `${num(m.value, 2)}x`}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  ))}
+                </table>
+              </div>
+            </Fragment>
+          )}
+          <p class="fine">Newly out means he played his team's last game or went Out today. Gains are expected minutes tonight against each teammate's weighted recent average. Bench players started fewer than half of their last 10 games, and average minutes are over those 10 games. "Starting tonight" means DraftKings lists him in the starting lineup.</p>
         </div>
       </section>
 
@@ -183,10 +253,10 @@ const breadcrumbSchema = {
             <Fragment>
               <div class="table-wrap">
                 <table class="score-table">
-                  <thead><tr><th>Player</th><th>Team</th><th>Status</th><th>Avg. min</th><th>Salary</th></tr></thead>
+                  <thead><tr><th class="left">Player</th><th>Team</th><th class="left">Status</th><th>Avg. min</th><th>Salary</th></tr></thead>
                   <tbody>
                     {t.pending.map((p) => (
-                      <tr><td>{p.player}</td><td>{p.team}</td><td>{p.status}</td><td>{num(p.avg_min)}</td><td>{money(p.salary)}</td></tr>
+                      <tr><td class="name">{p.player}</td><td>{p.team}</td><td class="left"><span class={statusClass(p.status)}>{p.status}</span></td><td>{num(p.avg_min)}</td><td>{money(p.salary)}</td></tr>
                     ))}
                   </tbody>
                 </table>
@@ -194,21 +264,25 @@ const breadcrumbSchema = {
               {t.swing.applies && (
                 <Fragment>
                   <h3 class="sub">If they all sit</h3>
-                  <p class="fine">
-                    {t.swing.leaves.length === 0 && t.swing.enters.length === 0
-                      ? 'The value board keeps the same players.'
-                      : `Leaves the board: ${t.swing.leaves.join(', ') || 'nobody'}. Joins the board: ${t.swing.enters.join(', ') || 'nobody'}.`}
-                  </p>
-                  <div class="table-wrap">
-                    <table class="score-table">
-                      <thead><tr><th>Player</th><th>#</th><th>Team</th><th>Salary</th><th>Proj.</th><th>Value</th></tr></thead>
-                      <tbody>
-                        {t.swing.rows.map((r) => (
-                          <tr><td>{r.player}</td><td>{r.rank}</td><td>{r.team}</td><td>{money(r.salary)}</td><td>{num(r.proj)}</td><td>{num(r.value, 2)}x</td></tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
+                  {!swingChanges ? (
+                    <p class="fine">The value board keeps the same players.</p>
+                  ) : (
+                    <Fragment>
+                      <p class="fine">Leaves the board: {t.swing.leaves.join(', ') || 'nobody'}. Joins the board: {t.swing.enters.join(', ') || 'nobody'}.</p>
+                      {t.swing.enters.length > 0 && (
+                        <div class="table-wrap">
+                          <table class="score-table">
+                            <thead><tr><th>#</th><th class="left">Joins</th><th>Team</th><th>Salary</th><th>Proj.</th><th>Value</th></tr></thead>
+                            <tbody>
+                              {t.swing.rows.filter((r) => t.swing.enters.includes(r.player)).map((r) => (
+                                <tr><td class="rank">{r.rank}</td><td class="name">{r.player}</td><td>{r.team}</td><td>{money(r.salary)}</td><td>{num(r.proj)}</td><td>{num(r.value, 2)}x</td></tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      )}
+                    </Fragment>
+                  )}
                 </Fragment>
               )}
             </Fragment>
@@ -237,7 +311,7 @@ const breadcrumbSchema = {
 </BaseLayout>
 
 <style>
-  .table-wrap { overflow-x: auto; margin: 16px 0 8px; }
+  .table-wrap { overflow-x: auto; margin: 12px 0 8px; }
   .score-table { width: 100%; border-collapse: collapse; font-size: 15px; }
   .score-table th, .score-table td {
     text-align: right;
@@ -255,8 +329,10 @@ const breadcrumbSchema = {
     font-weight: 500;
   }
   .score-table td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
-  .score-table td:first-child, .score-table td.notes { font-family: var(--font-body); }
-  .score-table td.notes { text-align: left; white-space: normal; min-width: 200px; color: var(--color-fog); }
+  .score-table td.notes { font-family: var(--font-body); text-align: left; white-space: normal; min-width: 200px; color: var(--color-fog); }
+  .score-table th.left, .score-table td.left { text-align: left; }
+  .score-table td.name { text-align: left; font-family: var(--font-body); }
+  .score-table td.rank { color: var(--color-fog); width: 2.5em; }
   .fine { font-size: 14px; color: var(--color-fog); max-width: var(--prose-max); margin-top: 12px; }
   .fine a, .rules a { color: var(--color-signal); }
   .notice, .past {
@@ -274,9 +350,42 @@ const breadcrumbSchema = {
     font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-fog);
   }
   .asof .stat-value { font-size: 24px; color: var(--color-chalk); }
-  .out-block { margin: 20px 0; }
-  .out-block h3, h3.sub { font-size: 17px; margin: 0 0 4px; color: var(--color-chalk); }
+  h3.sub { font-size: 17px; margin: 20px 0 4px; color: var(--color-chalk); }
   .dim { color: var(--color-fog); font-size: 13px; font-weight: 400; }
   .rules { max-width: var(--prose-max); padding-left: 20px; display: grid; gap: 12px; margin: 16px 0 24px; }
   .rules li { color: var(--color-chalk); }
+
+  /* This page is a stack of tables, so its sections sit closer than the site default. */
+  .section { padding: 40px 0; }
+  .section-label { margin-bottom: 16px; }
+
+  /* Status colours: Out and Doubtful red, Questionable amber, cleared green. */
+  .s-out { color: #ff7d6b; }
+  .s-q { color: var(--color-alert); }
+  .s-clear { color: var(--color-signal); }
+  .score-table td.notes.s-q { color: var(--color-alert); }
+
+  /* What changed: one row per player, with his changes in order. */
+  .score-table.changes td.trail { text-align: left; white-space: normal; font-family: var(--font-body); color: var(--color-chalk); }
+  .trail .when { font-family: var(--font-mono); font-size: 12px; color: var(--color-fog); white-space: nowrap; }
+  details.more { margin: 4px 0 8px; }
+  details.more summary { cursor: pointer; color: var(--color-signal); font-size: 14px; padding: 6px 0; }
+
+  /* Where the minutes go: one table, a header row per absent player. */
+  .absorbers tr.group td { text-align: left; font-family: var(--font-body); padding-top: 20px; border-bottom: none; white-space: normal; }
+  .absorbers .out-name { font-weight: 600; color: var(--color-chalk); }
+  .absorbers .spread { display: block; font-size: 13px; color: var(--color-fog); margin-top: 2px; }
+  .absorbers td.none { text-align: left; color: var(--color-fog); font-family: var(--font-body); }
+  .badge {
+    display: inline-block; margin-left: 8px; padding: 1px 6px; font-family: var(--font-mono); font-size: 10px;
+    text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-signal); border: 1px solid var(--color-signal);
+    vertical-align: 2px;
+  }
+
+  @media (max-width: 640px) {
+    .hide-sm { display: none; }
+    .score-table { font-size: 14px; }
+    .score-table th, .score-table td { padding: 8px 8px; }
+    .score-table td.notes { min-width: 140px; }
+  }
 </style>
