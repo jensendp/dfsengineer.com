@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { loadTonight, todayET, timeET, dateLong } from '../../lib/nba-tonight';
+import type { TonightOut } from '../../lib/nba-tonight';
 
 // A fixed data template, like the scorecard: every word below is either fixed text or a value from data/nba/tonight.json.
 const t = loadTonight();
@@ -71,12 +72,48 @@ const SHOW_CHANGES = 5;
 const shownGroups = groups.slice(0, SHOW_CHANGES);
 const moreGroups = groups.slice(SHOW_CHANGES);
 const swingChanges = !!t && t.swing.applies && (t.swing.leaves.length > 0 || t.swing.enters.length > 0);
-const spreadLine = (o: { spread: { teammates: number; min_gain: number | null; max_gain: number | null } }) =>
+const spreadLine = (o: { spread: { teammates: number; min_gain: number | null; max_gain: number | null } }, his = 'his') =>
   o.spread.teammates === 0
-    ? 'The model spreads his minutes thinly: no teammate gains a minute or more.'
+    ? `The model spreads ${his} minutes thinly: no teammate gains a minute or more.`
     : o.spread.min_gain === o.spread.max_gain
-      ? `The model spreads his minutes across ${o.spread.teammates} teammate${o.spread.teammates === 1 ? '' : 's'}, +${num(o.spread.min_gain)} each.`
-      : `The model spreads his minutes across ${o.spread.teammates} teammates, +${num(o.spread.min_gain)} to +${num(o.spread.max_gain)} each.`;
+      ? `The model spreads ${his} minutes across ${o.spread.teammates} teammate${o.spread.teammates === 1 ? '' : 's'}, +${num(o.spread.min_gain)} each.`
+      : `The model spreads ${his} minutes across ${o.spread.teammates} teammates, +${num(o.spread.min_gain)} to +${num(o.spread.max_gain)} each.`;
+
+// Where the minutes go: one block per team. The spread and the absorbers are per team in the data, so every absence on a
+// team carries the same ones; the block takes them from the team's first entry. If the entries ever differ, the team's
+// absences are shown one by one instead, and the build logs a warning.
+const TEAM_NAME: Record<string, string> = {
+  ATL: 'Atlanta', BKN: 'Brooklyn', BOS: 'Boston', CHA: 'Charlotte', CHI: 'Chicago', CLE: 'Cleveland', DAL: 'Dallas',
+  DEN: 'Denver', DET: 'Detroit', GSW: 'Golden State', HOU: 'Houston', IND: 'Indiana', LAC: 'LA Clippers', LAL: 'LA Lakers',
+  MEM: 'Memphis', MIA: 'Miami', MIL: 'Milwaukee', MIN: 'Minnesota', NOP: 'New Orleans', NYK: 'New York',
+  OKC: 'Oklahoma City', ORL: 'Orlando', PHI: 'Philadelphia', PHX: 'Phoenix', POR: 'Portland', SAC: 'Sacramento',
+  SAS: 'San Antonio', TOR: 'Toronto', UTA: 'Utah', WAS: 'Washington',
+};
+type TeamBlock = { team: string; outs: TonightOut[]; merged: boolean };
+const teamBlocks: TeamBlock[] = [];
+if (t) {
+  const byTeam = new Map<string, TonightOut[]>();
+  for (const o of t.minutes) {
+    if (!byTeam.has(o.team)) byTeam.set(o.team, []);
+    byTeam.get(o.team)!.push(o);
+  }
+  for (const [team, outs] of byTeam) {
+    outs.sort((a, b) => (b.avg_min ?? 0) - (a.avg_min ?? 0) || a.player.localeCompare(b.player));
+    const first = JSON.stringify([outs[0].spread, outs[0].absorbers]);
+    const merged = outs.every((o) => JSON.stringify([o.spread, o.absorbers]) === first);
+    if (!merged) console.warn(`[nba/tonight] ${team}: absences carry different spreads or absorbers; showing each absence on its own`);
+    teamBlocks.push({ team, outs, merged });
+  }
+  teamBlocks.sort((a, b) => (b.outs[0].avg_min ?? 0) - (a.outs[0].avg_min ?? 0) || a.team.localeCompare(b.team));
+}
+// One table body per team block, or per absence on a team whose entries differ. `outs` are the absences it names.
+const minuteBlocks = teamBlocks.flatMap((blk) =>
+  blk.merged ? [{ team: blk.team, merged: true, outs: blk.outs, o: blk.outs[0] }]
+             : blk.outs.map((o) => ({ team: blk.team, merged: false, outs: [o], o })));
+const outLabel = (o: TonightOut) => {
+  const note = sourcesNote(o.player, o.team);
+  return `${o.player} (${num(o.avg_min)}${note ? `; ${note}` : ''})`;
+};
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -217,19 +254,23 @@ const breadcrumbSchema = {
         <div class="wrap">
           <h2 class="section-label">§ 03 — Where the minutes go</h2>
           {t.minutes.length === 0 ? (
-            <p class="fine">No player averaging 10 or more minutes is newly out.</p>
+            <p class="fine">No player averaging 20 or more minutes is newly out.</p>
           ) : (
             <Fragment>
-              <p class="fine">For each player newly out: how the model spreads his minutes, then the two bench players on his team who play the most, the likeliest to pick them up.</p>
+              <p class="fine">For each team with rotation players newly out: how the model spreads their minutes, then up to two bench players on the team who play the most, the likeliest to pick them up.</p>
               <div class="table-wrap">
                 <table class="score-table absorbers">
                   <thead><tr><th class="left">Bench player</th><th>Salary</th><th class="hide-sm">Avg. min</th><th>Exp. min</th><th>Proj.</th><th>Value</th></tr></thead>
-                  {t.minutes.map((o) => (
+                  {minuteBlocks.map(({ team, merged, outs, o }) => (
                     <tbody>
                       <tr class="group">
                         <td colspan="6">
-                          <span class="out-name">{o.player}</span> <span class="dim">{o.team} · {money(o.salary)} · <span class="s-out">Out</span> · averages {num(o.avg_min)} min{sourcesNote(o.player, o.team) && ` · ${sourcesNote(o.player, o.team)}`}</span>
-                          <span class="spread">{spreadLine(o)}</span>
+                          {merged ? (
+                            <Fragment><span class="out-name">{TEAM_NAME[team] ?? team}:</span> {outs.map(outLabel).join(', ')}{' '}<span class="s-out">out</span></Fragment>
+                          ) : (
+                            <Fragment><span class="out-name">{o.player}</span> <span class="dim">{o.team} · {money(o.salary)} · <span class="s-out">Out</span> · averages {num(o.avg_min)} min{sourcesNote(o.player, o.team) && ` · ${sourcesNote(o.player, o.team)}`}</span></Fragment>
+                          )}
+                          <span class="spread">{spreadLine(o, outs.length > 1 ? 'their' : 'his')}</span>
                         </td>
                       </tr>
                       {o.absorbers.length === 0 ? (
@@ -247,7 +288,7 @@ const breadcrumbSchema = {
               </div>
             </Fragment>
           )}
-          <p class="fine">Newly out means he played his team's last game or went Out today. Gains are expected minutes tonight against each teammate's weighted recent average. Bench players started fewer than half of their last 10 games, and average minutes are over those 10 games. "Starting tonight" means DraftKings lists him in the starting lineup.</p>
+          <p class="fine">Newly out means a player averaging 20 or more minutes who played his team's last game or went Out today; the number after each name is his average. Gains are expected minutes tonight against each teammate's weighted recent average. Bench players started fewer than half of their last 10 games, must be expected to play at least 10 minutes tonight, and must not be listed Questionable, Doubtful or Out; average minutes are over those 10 games. "Starting tonight" means DraftKings lists him in the starting lineup.</p>
         </div>
       </section>
 

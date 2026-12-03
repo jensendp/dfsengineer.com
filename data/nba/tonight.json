@@ -259,37 +259,6 @@
      "confirmed_starter": false
     }
    ]
-  },
-  {
-   "player": "Robert Williams",
-   "team": "POR",
-   "salary": 4300,
-   "avg_min": 16.6,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Jrue Holiday",
-     "salary": 6400,
-     "avg_min": 29.4,
-     "exp_min": 31.2,
-     "proj": 31.5,
-     "value": 4.92,
-     "confirmed_starter": false
-    },
-    {
-     "player": "Scoot Henderson",
-     "salary": 5000,
-     "avg_min": 24.7,
-     "exp_min": 26.4,
-     "proj": 20.2,
-     "value": 4.05,
-     "confirmed_starter": false
-    }
-   ]
   }
  ],
  "board": [
@@ -551,6 +520,7 @@
   "leaves": [],
   "enters": []
  },
+ "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
