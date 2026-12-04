@@ -75,9 +75,8 @@ function asOf() {
 // otherwise it follows the snapshot time, then falls back to now.
 const snapshotDate = data.data_as_of ? new Date(`${data.data_as_of.replace(' ', 'T')}Z`) : new Date();
 const iso = data.published_at ?? snapshotDate.toISOString().slice(0, 19);
-const outsideLine = data.n_outside_sources
-  ? `${data.n_outside_sources} articles and podcasts logged this week`
-  : 'Articles and podcasts logged this week';
+const hasOutside = (data.n_outside_sources ?? 0) > 0;
+const outsideLine = `${data.n_outside_sources} articles and podcasts logged this week`;
 
 const intro = retro
   ? `*Week ${week} was the first board. We rebuilt it from the model's records after the games, before this series existed, so read it as a sample of the format. From Week ${week + 1} on, the snapshot goes up before kickoff and does not change. It shows what the data looked like, not what to play, and the [Week ${week} review](/blog/nfl-dfs-weekly-review/${season}/week-${week}/) grades it.*`
@@ -95,16 +94,16 @@ yourself. After the games we publish the grade, hits and misses both.
 
 ## How the board was built
 
-Each player's row draws on three inputs:
+Each player's row draws on ${hasOutside ? 'three inputs' : 'two inputs'}:
 
 - The in-house model's projection, built from salary, matchup, recent form,
   and the week's market lines.
 - Public projections, which are free and publicly available. "Public avg"
-  is the average of whichever ones existed for that player.${retro ? ' This week it covers fewer public sources than later weeks will.' : ''}
-- Outside opinion: ${outsideLine.charAt(0).toLowerCase()}${outsideLine.slice(1)},
-  recorded as bullish or bearish on a player, never as a point number.
+  is the average of whichever ones existed for that player.${retro ? ' This week it covers fewer public sources than later weeks will.' : ''}${hasOutside ? `
+- Outside opinion: ${outsideLine},
+  recorded as bullish or bearish on a player, never as a point number.` : ''}
 
-All three feed one agreement-weighted score. The board below is
+${hasOutside ? 'All three feed' : 'Both feed'} one agreement-weighted score. The board below is
 ${data.selection}. That score decides which names appear and says nothing
 about who to play: a high score means the inputs agree, not that the player
 will score.
@@ -122,8 +121,8 @@ will score.
 ## The board, by position
 
 Each table is sorted by salary, highest first. Split marks players where
-the inputs disagreed sharply. For everyone else the model, the public
-projections, and outside opinion roughly agreed. Agreement does not make a
+the inputs disagreed sharply. For everyone else the model${hasOutside ? ', the public projections, and outside opinion' : ' and the public projections'}
+roughly agreed. Agreement does not make a
 player safe. It means fewer inputs are arguing.
 
 **Jump to:** ${POS.filter((p) => players.some((x) => x.position === p))
@@ -137,9 +136,9 @@ ${POS.map(positionSection).filter(Boolean).join('\n\n')}
 ${splitPlayers.length} of the ${players.length} players had at least one input that disagreed
 sharply with the rest. These are the open questions on the board, whatever
 their raw score says. When inputs disagree, the projection carries more
-uncertainty than its number suggests. The disagreement can sit in one
-source or in outside opinion, so the averaged projections above can look
-close even when the inputs underneath were far apart.
+uncertainty than its number suggests. The disagreement can sit in a single
+source${hasOutside ? ' or in outside opinion' : ''}, or in how the sources ranked a player rather than how many points they gave him,
+so the averaged projections above can look close even when the inputs underneath were far apart.
 
 ${splitPlayers.map((p) => `- ${p.player} (${p.position}, ${p.team ?? 'n/a'})`).join('\n')}
 
