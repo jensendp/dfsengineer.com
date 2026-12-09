@@ -97,7 +97,13 @@ const splitNote = sameDir == null ? '' : sameDir
   : 'The slate-wide numbers point the other way.';
 
 const ordered = oo.bullish_avg > oo.neutral_avg && oo.neutral_avg > oo.bearish_avg;
-const oppLine = ordered
+// With no articles or podcasts logged, the bullish/neutral/bearish split comes
+// from the projection sources' consensus score alone, so say that instead.
+const hasOutside = (data.n_outside_sources ?? 0) > 0;
+const oppHeading = hasOutside ? 'Outside opinion' : 'Consensus score';
+const oppLine = !hasOutside
+  ? `No articles or podcasts were logged this week, so the consensus score came from the projection sources alone. Players it rated bullish averaged ${f1(oo.bullish_avg)} actual points across the ${oo.n} graded, versus ${f1(oo.neutral_avg)} for neutral and ${f1(oo.bearish_avg)} for bearish${ordered ? ', the order you\'d hope for.' : '. That did not line up cleanly this week.'}`
+  : ordered
   ? `Players flagged bullish by logged articles and podcasts averaged ${f1(oo.bullish_avg)} actual points across the ${oo.n} graded, versus ${f1(oo.neutral_avg)} for neutral and ${f1(oo.bearish_avg)} for bearish, the order you'd hope for.`
   : `Players flagged bullish by logged articles and podcasts averaged ${f1(oo.bullish_avg)} actual points across the ${oo.n} graded, versus ${f1(oo.neutral_avg)} for neutral and ${f1(oo.bearish_avg)} for bearish. That did not line up cleanly this week.`;
 
@@ -169,7 +175,7 @@ ${diffTable(tooLow)}
 
 Both lists are ordinary single-week variance, which is why the grade runs over many weeks.
 
-## Outside opinion
+## ${oppHeading}
 
 ${oppLine} One week is not a trend. We will keep tracking it.
 ${injSection}
