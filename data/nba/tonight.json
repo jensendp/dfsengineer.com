@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T11:06:40-05:00",
+ "generated_at": "2026-12-14T12:07:16-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
-  "draftkings": "2026-12-14T10:06:07-05:00",
-  "espn": "2026-12-14T10:06:09-05:00"
+  "draftkings": "2026-12-14T11:06:41-05:00",
+  "espn": "2026-12-14T11:06:44-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,87 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "salary": 5500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5400,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Paul George",
+   "team": "BOS",
+   "salary": 7700,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6200,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "salary": 5100,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "salary": 3000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4100,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:44-05:00",
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "salary": 4500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T11:06:41-05:00",
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "salary": 3200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-14T10:06:09-05:00",
    "player": "Grant Nelson",
@@ -307,11 +388,32 @@
    "salary": 6700
   },
   {
+   "player": "Paul George",
+   "team": "BOS",
+   "status": "Questionable",
+   "avg_min": 32.2,
+   "salary": 7700
+  },
+  {
    "player": "Kyrie Irving",
    "team": "DAL",
    "status": "Questionable",
    "avg_min": 32.0,
    "salary": 7400
+  },
+  {
+   "player": "Norman Powell",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 29.8,
+   "salary": 6200
+  },
+  {
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "status": "Questionable",
+   "avg_min": 29.8,
+   "salary": 5500
   },
   {
    "player": "Kyle Kuzma",
@@ -328,11 +430,39 @@
    "salary": 4500
   },
   {
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "status": "Questionable",
+   "avg_min": 25.2,
+   "salary": 5100
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "status": "Questionable",
+   "avg_min": 25.0,
+   "salary": 4500
+  },
+  {
    "player": "Draymond Green",
    "team": "GSW",
    "status": "Questionable",
    "avg_min": 24.7,
    "salary": 4800
+  },
+  {
+   "player": "Paul Reed",
+   "team": "DET",
+   "status": "Questionable",
+   "avg_min": 23.2,
+   "salary": 5400
+  },
+  {
+   "player": "Javonte Green",
+   "team": "DET",
+   "status": "Questionable",
+   "avg_min": 20.3,
+   "salary": 4100
   },
   {
    "player": "Dominick Barlow",
@@ -347,13 +477,6 @@
    "status": "Questionable",
    "avg_min": 14.5,
    "salary": 3100
-  },
-  {
-   "player": "Grant Nelson",
-   "team": "BKN",
-   "status": "Questionable",
-   "avg_min": 12.8,
-   "salary": 3200
   }
  ],
  "swing": {
@@ -451,12 +574,12 @@
  },
  "disagree": [
   {
-   "player": "Kasparas Jakucionis",
-   "team": "MIL",
-   "salary": 3200,
-   "avg_min": 14.1,
-   "draftkings": "Out",
-   "espn": null,
+   "player": "Jalen Duren",
+   "team": "DET",
+   "salary": 6100,
+   "avg_min": 27.7,
+   "draftkings": "Questionable",
+   "espn": "Out",
    "counted_as": "Out"
   }
  ],
