@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T15:09:29-05:00",
+ "generated_at": "2026-12-14T16:10:14-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
-  "draftkings": "2026-12-14T14:08:46-05:00",
-  "espn": "2026-12-14T14:08:54-05:00"
+  "draftkings": "2026-12-14T15:09:30-05:00",
+  "espn": "2026-12-14T15:09:34-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T15:09:34-05:00",
+   "player": "Gary Trent Jr.",
+   "team": "MIL",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T15:09:30-05:00",
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-14T15:09:30-05:00",
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "salary": 5400,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-14T14:08:54-05:00",
    "player": "Grant Nelson",
@@ -526,6 +553,68 @@
    ]
   },
   {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "avg_min": 27.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3000,
+     "avg_min": 26.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
+     "value": 7.56,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5300,
+     "avg_min": 24.9,
+     "exp_min": 24.1,
+     "proj": 25.3,
+     "value": 4.78,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "salary": 5400,
+   "avg_min": 27.4,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3000,
+     "avg_min": 26.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
+     "value": 7.56,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5300,
+     "avg_min": 24.9,
+     "exp_min": 24.1,
+     "proj": 25.3,
+     "value": 4.78,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Paul Reed",
    "team": "DET",
    "salary": 5400,
@@ -788,13 +877,6 @@
    "salary": 7400
   },
   {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 27.6,
-   "salary": 5000
-  },
-  {
    "player": "Collin Murray-Boyles",
    "team": "TOR",
    "status": "Questionable",
@@ -924,24 +1006,6 @@
   ]
  },
  "disagree": [
-  {
-   "player": "Alperen Sengun",
-   "team": "HOU",
-   "salary": 9500,
-   "avg_min": 32.2,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
-  },
-  {
-   "player": "Fred VanVleet",
-   "team": "HOU",
-   "salary": 5900,
-   "avg_min": 29.3,
-   "draftkings": "Out",
-   "espn": null,
-   "counted_as": "Out"
-  },
   {
    "player": "Jalen Duren",
    "team": "DET",
