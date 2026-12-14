@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T10:06:07-05:00",
+ "generated_at": "2026-12-14T11:06:40-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
   "draftkings": "2026-12-14T10:06:07-05:00",
-  "espn": "2026-12-14T09:05:02-05:00"
+  "espn": "2026-12-14T10:06:09-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T10:06:09-05:00",
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "salary": 3200,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-14T10:06:07-05:00",
    "player": "Kasparas Jakucionis",
@@ -338,6 +347,13 @@
    "status": "Questionable",
    "avg_min": 14.5,
    "salary": 3100
+  },
+  {
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "status": "Questionable",
+   "avg_min": 12.8,
+   "salary": 3200
   }
  ],
  "swing": {
@@ -441,15 +457,6 @@
    "avg_min": 14.1,
    "draftkings": "Out",
    "espn": null,
-   "counted_as": "Out"
-  },
-  {
-   "player": "Grant Nelson",
-   "team": "BKN",
-   "salary": 3200,
-   "avg_min": 12.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
    "counted_as": "Out"
   }
  ],
