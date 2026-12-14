@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T12:07:16-05:00",
+ "generated_at": "2026-12-14T13:08:06-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
-  "draftkings": "2026-12-14T11:06:41-05:00",
-  "espn": "2026-12-14T11:06:44-05:00"
+  "draftkings": "2026-12-14T12:07:17-05:00",
+  "espn": "2026-12-14T12:07:26-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T12:07:26-05:00",
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6200,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T12:07:26-05:00",
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "salary": 3200,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T12:07:17-05:00",
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "salary": 3800,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-14T11:06:44-05:00",
    "player": "Payton Pritchard",
@@ -402,13 +429,6 @@
    "salary": 7400
   },
   {
-   "player": "Norman Powell",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 29.8,
-   "salary": 6200
-  },
-  {
    "player": "Payton Pritchard",
    "team": "BOS",
    "status": "Questionable",
@@ -477,6 +497,20 @@
    "status": "Questionable",
    "avg_min": 14.5,
    "salary": 3100
+  },
+  {
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "status": "Questionable",
+   "avg_min": 13.3,
+   "salary": 3800
+  },
+  {
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "status": "Questionable",
+   "avg_min": 12.8,
+   "salary": 3200
   }
  ],
  "swing": {
@@ -579,6 +613,15 @@
    "salary": 6100,
    "avg_min": 27.7,
    "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "MIL",
+   "salary": 3200,
+   "avg_min": 14.1,
+   "draftkings": null,
    "espn": "Out",
    "counted_as": "Out"
   }
