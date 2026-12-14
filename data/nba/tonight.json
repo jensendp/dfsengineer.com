@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T16:10:14-05:00",
+ "generated_at": "2026-12-14T17:31:13-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
-  "draftkings": "2026-12-14T15:09:30-05:00",
-  "espn": "2026-12-14T15:09:34-05:00"
+  "draftkings": "2026-12-14T17:10:51-05:00",
+  "espn": "2026-12-14T17:10:54-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T17:10:51-05:00",
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-14T15:09:34-05:00",
    "player": "Gary Trent Jr.",
@@ -1013,6 +1022,15 @@
    "avg_min": 27.7,
    "draftkings": "Questionable",
    "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "salary": 3000,
+   "avg_min": 10.4,
+   "draftkings": "Out",
+   "espn": "Questionable",
    "counted_as": "Out"
   }
  ],
