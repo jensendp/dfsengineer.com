@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T14:08:43-05:00",
+ "generated_at": "2026-12-14T15:09:29-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
-  "draftkings": "2026-12-14T13:08:07-05:00",
-  "espn": "2026-12-14T13:08:10-05:00"
+  "draftkings": "2026-12-14T14:08:46-05:00",
+  "espn": "2026-12-14T14:08:54-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,51 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-14T14:08:54-05:00",
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "salary": 3200,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-14T14:08:46-05:00",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-14T14:08:46-05:00",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-14T14:08:46-05:00",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "salary": 5900,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-14T14:08:46-05:00",
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "salary": 9500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-14T13:08:10-05:00",
    "player": "Pelle Larsson",
@@ -448,6 +493,99 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "salary": 5900,
+   "avg_min": 29.3,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Marcus Smart",
+     "salary": 3700,
+     "avg_min": 22.5,
+     "exp_min": 22.6,
+     "proj": 18.1,
+     "value": 4.89,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tari Eason",
+     "salary": 4600,
+     "avg_min": 21.3,
+     "exp_min": 21.8,
+     "proj": 20.7,
+     "value": 4.5,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5400,
+   "avg_min": 23.2,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Ronald Holland II",
+     "salary": 3800,
+     "avg_min": 17.6,
+     "exp_min": 16.5,
+     "proj": 15.1,
+     "value": 3.96,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tolu Smith",
+     "salary": 3900,
+     "avg_min": 9.4,
+     "exp_min": 13.3,
+     "proj": 14.9,
+     "value": 3.82,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4100,
+   "avg_min": 20.3,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Ronald Holland II",
+     "salary": 3800,
+     "avg_min": 17.6,
+     "exp_min": 16.5,
+     "proj": 15.1,
+     "value": 3.96,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tolu Smith",
+     "salary": 3900,
+     "avg_min": 9.4,
+     "exp_min": 13.3,
+     "proj": 14.9,
+     "value": 3.82,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
@@ -629,6 +767,13 @@
    "salary": 6700
   },
   {
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "status": "Questionable",
+   "avg_min": 32.2,
+   "salary": 9500
+  },
+  {
    "player": "Joel Embiid",
    "team": "PHI",
    "status": "Questionable",
@@ -664,20 +809,6 @@
    "salary": 4800
   },
   {
-   "player": "Paul Reed",
-   "team": "DET",
-   "status": "Questionable",
-   "avg_min": 23.2,
-   "salary": 5400
-  },
-  {
-   "player": "Javonte Green",
-   "team": "DET",
-   "status": "Questionable",
-   "avg_min": 20.3,
-   "salary": 4100
-  },
-  {
    "player": "Dominick Barlow",
    "team": "PHI",
    "status": "Questionable",
@@ -697,13 +828,6 @@
    "status": "Questionable",
    "avg_min": 13.3,
    "salary": 3800
-  },
-  {
-   "player": "Grant Nelson",
-   "team": "BKN",
-   "status": "Questionable",
-   "avg_min": 12.8,
-   "salary": 3200
   }
  ],
  "swing": {
@@ -801,10 +925,19 @@
  },
  "disagree": [
   {
-   "player": "Trey Murphy III",
-   "team": "BKN",
-   "salary": 6500,
-   "avg_min": 33.0,
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "salary": 9500,
+   "avg_min": 32.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "salary": 5900,
+   "avg_min": 29.3,
    "draftkings": "Out",
    "espn": null,
    "counted_as": "Out"
