@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T19:03:39-05:00",
+ "generated_at": "2026-12-14T19:35:09-05:00",
  "slate_date": "2026-12-14",
  "draft_group_id": 158247,
  "as_of": {
   "draftkings": "2026-12-14T18:53:09-05:00",
-  "espn": "2026-12-14T18:53:14-05:00"
+  "espn": "2026-12-14T19:24:28-05:00"
  },
  "final": false,
  "games": [
@@ -35,7 +35,7 @@
    "away": "WAS",
    "home": "BOS",
    "tip": "2026-12-14T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIA @ CHI",
@@ -1088,7 +1088,26 @@
    "Karl-Anthony Towns"
   ]
  },
- "disagree": [],
+ "disagree": [
+  {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4800,
+   "avg_min": 24.7,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "salary": 3800,
+   "avg_min": 13.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  }
+ ],
  "sources": [
   "DraftKings",
   "ESPN"
