@@ -2,10 +2,16 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { loadTonight, todayET, timeET, dateLong } from '../../lib/nba-tonight';
 import type { TonightOut } from '../../lib/nba-tonight';
+import { loadArchive } from '../../lib/nba-tonight-archive';
 
-// A fixed data template, like the scorecard: every word below is either fixed text or a value from data/nba/tonight.json.
-const t = loadTonight();
-const isToday = !!t && t.slate_date === todayET();
+// A fixed data template, like the scorecard: every word below is either fixed text or a value from data/nba/tonight.json
+// (or, between slates, the latest archived night and its scorecard result).
+const loaded = loadTonight();
+// T35: the page shows a slate only while it is live: dated today (ET, at build time) and not yet final. Otherwise (the
+// final version is out, the file is from an earlier day, or there is no file) it shows the between-slates block and links
+// to the latest archived night; last night's tables never render on this URL.
+const t = loaded && loaded.slate_date === todayET() && !loaded.final ? loaded : null;
+const latest = loadArchive()[0] ?? null;
 
 const canonicalURL = 'https://www.dfsengineer.com/nba/tonight/';
 const num = (v: number | null | undefined, d = 1) => (v == null ? 'n/a' : v.toFixed(d));
@@ -141,40 +147,42 @@ const breadcrumbSchema = {
       </nav>
       <p class="eyebrow">NBA · {t ? dateLong(t.slate_date) : 'No slate'}</p>
       <h1>NBA DFS Injuries and Value Plays Today</h1>
-      {t && isToday && (
+      {t && (
         <p class="lede">Updated {timeET(t.generated_at)} ET. Statuses from DraftKings and ESPN. Updates about hourly until the first tip, then every 30 minutes or so near lock.</p>
       )}
-      {!isToday && (
-        <p class="notice">
-          <strong>No live board right now.</strong>{t ? ` Last updated ${dateLong(t.slate_date)}.` : ' The page fills in on slate days.'}
-        </p>
+      {!t && (
+        <div class="notice" id="between">
+          <p><strong>No live board right now.</strong> The next slate's first update comes around 10 AM ET on slate days.</p>
+          {latest && (
+            <p>
+              Latest night: <a href={`/nba/tonight/${latest.date}/`}>{dateLong(latest.date)}</a>, {latest.summary ?? 'graded the next morning'}.
+            </p>
+          )}
+          <p><a href="/nba/tonight/archive/">Every night's board and results →</a></p>
+        </div>
       )}
       {t && (
         <div class="asof">
-          <div><span class="stat-label">{isToday ? 'As of' : 'Last version, as of'}</span><span class="stat-value">{timeET(t.as_of.draftkings)} ET</span></div>
+          <div><span class="stat-label">As of</span><span class="stat-value">{timeET(t.as_of.draftkings)} ET</span></div>
           <div><span class="stat-label">DraftKings statuses</span><span class="mono">{timeET(t.as_of.draftkings)} ET</span></div>
           <div><span class="stat-label">ESPN injury feed</span><span class="mono">{timeET(t.as_of.espn)} ET</span></div>
           <div><span class="stat-label">Games</span><span class="mono">{gamesLine}</span></div>
         </div>
       )}
-      <div class="subnav">
-        <a href="#changes">Changes</a>
-        <a href="#board">Value board</a>
-        <a href="#minutes">Minutes</a>
-        <a href="#pending">Pending</a>
-        <a href="#how">How it works</a>
-      </div>
+      {t && (
+        <div class="subnav">
+          <a href="#changes">Changes</a>
+          <a href="#board">Value board</a>
+          <a href="#minutes">Minutes</a>
+          <a href="#pending">Pending</a>
+          <a href="#how">How it works</a>
+        </div>
+      )}
     </div>
   </section>
 
   {t && (
     <Fragment>
-      {!isToday && (
-        <section class="section nopad-top">
-          <div class="wrap"><p class="past">Past slate: {dateLong(t.slate_date)}. Everything below is the last version of that day, kept for reference.</p></div>
-        </section>
-      )}
-
       <section class="section" id="changes">
         <div class="wrap">
           <h2 class="section-label">§ 01 — What changed today</h2>
@@ -370,7 +378,7 @@ const breadcrumbSchema = {
         <li><strong>Sources.</strong> Injury statuses and starters come from DraftKings and ESPN's injury feed. A player takes the more serious of the two tags, and when they differ, "Still pending" shows both. The minutes, projections and values are the model's.</li>
         <li><strong>Minutes.</strong> Each player starts from his recent minutes, and gains some when rotation teammates are newly out, by an amount learned from past games.</li>
         <li><strong>Who picks up minutes.</strong> In past games, one of the two bench players who play the most reached 24 or more minutes in most absences, while the projections themselves spread an absent player's minutes evenly.</li>
-        <li><strong>Graded like every board.</strong> The value board is graded the next morning on the <a href="/nba/scorecard/">scorecard</a>, hits and misses.</li>
+        <li><strong>Graded like every board.</strong> The value board is graded the next morning on the <a href="/nba/scorecard/">scorecard</a>, hits and misses. Each night's final board is kept with its results in the <a href="/nba/tonight/archive/">archive</a>.</li>
         <li><strong>Games that have started</strong> stay as they were at their tip.</li>
       </ul>
       <p class="fine">
@@ -406,7 +414,7 @@ const breadcrumbSchema = {
   .score-table td.rank { color: var(--color-fog); width: 2.5em; }
   .fine { font-size: 14px; color: var(--color-fog); max-width: var(--prose-max); margin-top: 12px; }
   .fine a, .rules a { color: var(--color-signal); }
-  .notice, .past {
+  .notice {
     border: 1px solid var(--color-alert);
     border-left-width: 4px;
     background: var(--color-carbon);
@@ -415,6 +423,9 @@ const breadcrumbSchema = {
     max-width: var(--prose-max);
     margin: 0 0 16px;
   }
+  .notice p { margin: 0; }
+  .notice p + p { margin-top: 8px; }
+  .notice a { color: var(--color-signal); }
   .asof { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 16px 0 8px; }
   .asof > div { display: grid; gap: 4px; }
   .asof .stat-label {

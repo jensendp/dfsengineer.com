@@ -2,11 +2,25 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPosts, sportOf, newestFirst, isHubEdition, nbaSeasonStarted } from '../../lib/site-data';
 import { loadRecord } from '../../lib/nba-record';
+import { loadArchive } from '../../lib/nba-tonight-archive';
+import { dateShort } from '../../lib/nba-tonight';
 
 const posts = (await getPosts()).filter((p) => sportOf(p) === 'nba');
 const editions = posts.filter(isHubEdition).sort(newestFirst);
 const guides = posts.filter((p) => !isHubEdition(p));
 const started = nbaSeasonStarted();
+
+// T35: the "Tonight" list mixes the daily posts and the archived nights (/nba/tonight/<date>/), newest date first; when a
+// post and an archive share a date, both show (the post first).
+type Entry = { date: string; href: string; title: string; label: string; order: number };
+const postDate = (p: (typeof editions)[number]) => (p.data.slateDate ?? p.data.pubDate).toISOString().slice(0, 10);
+const entries: Entry[] = [
+  ...editions.map((p) => ({ date: postDate(p), href: `/blog/${p.slug}/`, title: p.data.title, label: 'Nightly', order: 0 })),
+  ...loadArchive().map((n) => ({
+    date: n.date, href: `/nba/tonight/${n.date}/`, title: `NBA DFS value board and results: ${dateShort(n.date)}`,
+    label: 'Board and results', order: 1,
+  })),
+].sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order);
 
 const record = loadRecord();
 const rows = record?.summary.rows ?? 0;
@@ -54,11 +68,11 @@ const breadcrumbSchema = {
   <section class="section" id="tonight">
     <div class="wrap">
       <h2 class="section-label">{started ? 'Latest slate analysis' : "Tonight's slate"}</h2>
-      <p><a href="/nba/tonight/">Injuries and value plays today, updated through the day →</a></p>
-      {editions.length > 0 ? (
+      <p><a href="/nba/tonight/">Injuries and value plays today, updated through the day →</a> · <a href="/nba/tonight/archive/">Every night's board and results</a></p>
+      {entries.length > 0 ? (
         <ul class="mini-list">
-          {editions.slice(0, 5).map((p, i) => (
-            <li><a href={`/blog/${p.slug}/`}><span>{p.data.title}</span><span class="tag">{i === 0 ? 'Latest' : ''}</span></a></li>
+          {entries.slice(0, 5).map((e) => (
+            <li><a href={e.href}><span>{e.title}</span><span class="tag">{e.label}</span></a></li>
           ))}
         </ul>
       ) : (

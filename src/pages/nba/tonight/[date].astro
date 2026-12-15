@@ -1,0 +1,332 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { timeET, dateLong, dateShort } from '../../../lib/nba-tonight';
+import type { TonightOut } from '../../../lib/nba-tonight';
+import { loadArchive, outcome, target } from '../../../lib/nba-tonight-archive';
+import type { Night } from '../../../lib/nba-tonight-archive';
+
+// T35: one page per night in data/nba/tonight/ (the final version of the live page), with the next morning's results from
+// the scorecard. A fixed data template: every word is fixed text or a value from those two files.
+export function getStaticPaths() {
+  const nights = loadArchive();
+  return nights.map((n, i) => ({
+    params: { date: n.date },
+    props: { n, newer: nights[i - 1]?.date ?? null, older: nights[i + 1]?.date ?? null },
+  }));
+}
+
+interface Props { n: Night; newer: string | null; older: string | null }
+const { n, newer, older } = Astro.props as Props;
+const t = n.tonight;
+
+const canonicalURL = `https://www.dfsengineer.com/nba/tonight/${n.date}/`;
+const title = `NBA DFS value board and results: ${dateShort(n.date)}`;
+const PENDING = 'graded the next morning';
+const num = (v: number | null | undefined, d = 1) => (v == null ? 'n/a' : v.toFixed(d));
+const money = (v: number | null | undefined) => (v == null ? 'n/a' : '$' + v.toLocaleString('en-US'));
+const signed = (v: number | null) => (v == null ? 'n/a' : `${v >= 0 ? '+' : ''}${v.toFixed(1)}`);
+
+const firstTip = t.games.find((g) => g.tip)?.tip ?? null;
+const gamesLine = [
+  `${t.games.length} game${t.games.length === 1 ? '' : 's'}`,
+  firstTip ? `first tip ${timeET(firstTip)} ET` : null,
+].filter(Boolean).join(' · ');
+
+const OUTCOME_WORD = { hit: 'Yes', miss: 'No', dnp: 'did not play', none: 'no result' } as const;
+const board = t.board.map((b) => {
+  const r = n.result(b.player, b.salary);
+  return { b, r, o: outcome(r, b.salary), need: target(b.salary) };
+});
+
+// Status words and their colour, as on the live page.
+const statusWord = (s: string | null | undefined) => s ?? 'cleared';
+const statusClass = (s: string | null | undefined) =>
+  s == null ? 's-clear' : s === 'Out' || s === 'Doubtful' ? 's-out' : s === 'Questionable' ? 's-q' : '';
+const tag = (s: string | null | undefined, none: string) => s ?? none;
+
+// What changed that day: one row per player, as on the live page.
+type Step = { time: string; old: string | null; new: string | null; source: string };
+type Group = { player: string; team: string; salary: number | null; latest: string; now: string | null; steps: Step[] };
+const groups: Group[] = [];
+{
+  const byKey = new Map<string, Group>();
+  for (const c of t.changes) {
+    const key = `${c.player}|${c.team}`;
+    let g = byKey.get(key);
+    if (!g) {
+      g = { player: c.player, team: c.team, salary: c.salary, latest: c.time, now: c.new, steps: [] };
+      byKey.set(key, g);
+      groups.push(g);
+    }
+    g.steps.push({ time: c.time, old: c.old, new: c.new, source: c.source });
+    if (c.time > g.latest) { g.latest = c.time; g.now = c.new; }
+  }
+  for (const g of groups) g.steps.sort((a, b) => a.time.localeCompare(b.time));
+  groups.sort((a, b) => b.latest.localeCompare(a.latest));
+}
+
+// Who was out and where the minutes went: one block per team, as on the live page, with each absorber's result.
+const TEAM_NAME: Record<string, string> = {
+  ATL: 'Atlanta', BKN: 'Brooklyn', BOS: 'Boston', CHA: 'Charlotte', CHI: 'Chicago', CLE: 'Cleveland', DAL: 'Dallas',
+  DEN: 'Denver', DET: 'Detroit', GSW: 'Golden State', HOU: 'Houston', IND: 'Indiana', LAC: 'LA Clippers', LAL: 'LA Lakers',
+  MEM: 'Memphis', MIA: 'Miami', MIL: 'Milwaukee', MIN: 'Minnesota', NOP: 'New Orleans', NYK: 'New York',
+  OKC: 'Oklahoma City', ORL: 'Orlando', PHI: 'Philadelphia', PHX: 'Phoenix', POR: 'Portland', SAC: 'Sacramento',
+  SAS: 'San Antonio', TOR: 'Toronto', UTA: 'Utah', WAS: 'Washington',
+};
+type Block = { team: string; outs: TonightOut[]; o: TonightOut };
+const blocks: Block[] = [];
+{
+  const byTeam = new Map<string, TonightOut[]>();
+  for (const o of t.minutes) {
+    if (!byTeam.has(o.team)) byTeam.set(o.team, []);
+    byTeam.get(o.team)!.push(o);
+  }
+  const teams = [...byTeam.entries()].map(([team, outs]) => {
+    outs.sort((a, b) => (b.avg_min ?? 0) - (a.avg_min ?? 0) || a.player.localeCompare(b.player));
+    return { team, outs };
+  });
+  teams.sort((a, b) => (b.outs[0].avg_min ?? 0) - (a.outs[0].avg_min ?? 0) || a.team.localeCompare(b.team));
+  for (const { team, outs } of teams) {
+    const first = JSON.stringify(outs[0].absorbers);
+    if (outs.every((o) => JSON.stringify(o.absorbers) === first)) blocks.push({ team, outs, o: outs[0] });
+    else for (const o of outs) blocks.push({ team, outs: [o], o });
+  }
+}
+const absorberResult = (player: string, salary: number | null, avg: number | null) => {
+  const r = n.result(player, salary);
+  if (!n.graded) return { actual: PENDING, gain: null as string | null };
+  if (!r) return { actual: 'no result', gain: null };
+  if (!r.played) return { actual: 'did not play', gain: null };
+  return { actual: num(r.actual_min), gain: r.actual_min != null && avg != null ? signed(r.actual_min - avg) : 'n/a' };
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.dfsengineer.com/' },
+    { '@type': 'ListItem', position: 2, name: 'NBA', item: 'https://www.dfsengineer.com/nba/' },
+    { '@type': 'ListItem', position: 3, name: 'Tonight', item: 'https://www.dfsengineer.com/nba/tonight/' },
+    { '@type': 'ListItem', position: 4, name: n.date, item: canonicalURL },
+  ],
+};
+---
+<BaseLayout
+  title={title}
+  description={`The NBA DFS value board for ${dateLong(n.date)} as each game tipped, with each pick's actual minutes and DraftKings points, who was out and where the minutes went.`}
+  canonicalURL={canonicalURL}
+  robots={n.graded ? undefined : 'noindex'}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbSchema)} />
+  </Fragment>
+
+  <section class="hero compact">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/nba/">NBA</a><span>/</span><a href="/nba/tonight/">Tonight</a><span>/</span><span aria-current="page">{n.date}</span>
+      </nav>
+      <p class="eyebrow">NBA · {dateLong(n.date)}</p>
+      <h1>{title}</h1>
+      <p class="lede">{t.final ? 'This is the board as each game tipped, kept for the record.' : 'This is the last version of the board that day, kept for the record.'}</p>
+      <div class="asof">
+        <div class="wide"><span class="stat-label">Result</span><span class="stat-value">{n.summary ?? PENDING}</span></div>
+        <div><span class="stat-label">Games</span><span class="mono">{gamesLine}</span></div>
+        <div><span class="stat-label">{t.final ? 'Final version' : 'Last version'}</span><span class="mono">{timeET(t.generated_at)} ET</span></div>
+      </div>
+      <p class="fine games">{t.games.map((g) => g.game).join(' · ')}</p>
+      <div class="subnav">
+        <a href="#board">Value board</a>
+        <a href="#minutes">Minutes</a>
+        <a href="#changes">Changes</a>
+        <a href="/nba/tonight/archive/">All nights</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="board">
+    <div class="wrap">
+      <h2 class="section-label">§ 01 — Value board and results</h2>
+      <p class="summary">{n.summary ?? `Results: ${PENDING}.`}</p>
+      {t.board.length === 0 ? (
+        <p class="fine">No player met the board's rule.</p>
+      ) : (
+        <div class="table-wrap">
+          <table class="score-table">
+            <thead><tr><th>#</th><th class="left">Player</th><th class="hide-sm">Team</th><th>Salary</th><th>Proj.</th><th class="hide-sm">80% range</th><th class="hide-sm">Value</th><th class="hide-sm">Min.</th><th>Pts</th><th class="left">5x</th></tr></thead>
+            <tbody>
+              {board.map(({ b, r, o, need }) => (
+                <tr>
+                  <td class="rank">{b.rank}</td><td class="name">{b.player}</td><td class="hide-sm">{b.team}</td><td>{money(b.salary)}</td>
+                  <td>{num(b.proj)}</td><td class="hide-sm">{b.floor == null ? 'n/a' : `${num(b.floor)} to ${num(b.ceil)}`}</td>
+                  <td class="hide-sm">{num(b.value, 2)}x</td>
+                  {!n.graded ? (
+                    <td colspan="3" class="left pending">{PENDING}</td>
+                  ) : o === 'dnp' || o === 'none' ? (
+                    <Fragment><td class="hide-sm">n/a</td><td>n/a</td><td class={`left outcome ${o === 'dnp' ? 's-out' : 'dim'}`}>{OUTCOME_WORD[o]}</td></Fragment>
+                  ) : (
+                    <Fragment>
+                      <td class="hide-sm">{num(r!.actual_min)}</td><td>{num(r!.actual_fpts, 2)}</td>
+                      <td class={`left ${o === 'hit' ? 's-clear' : ''}`}>{OUTCOME_WORD[o]} <span class="when hide-sm">({num(need, 1)})</span></td>
+                    </Fragment>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p class="fine">The board as it stood at each game's tip: the top 10 by projected DraftKings points per $1,000 of salary among players projected for 15 or more. Min. and Pts are actual minutes and DraftKings points from the box score, graded on the <a href="/nba/scorecard/">scorecard</a>; 5x means at least 5 points per $1,000 of salary (the number in brackets). A pick who did not play counts as a miss.</p>
+    </div>
+  </section>
+
+  <section class="section" id="minutes">
+    <div class="wrap">
+      <h2 class="section-label">§ 02 — Who was out and where the minutes went</h2>
+      {t.minutes.length === 0 ? (
+        <p class="fine">No player averaging 20 or more minutes was newly out.</p>
+      ) : (
+        <div class="table-wrap">
+          <table class="score-table absorbers">
+            <thead><tr><th class="left">Bench player</th><th class="hide-sm">Salary</th><th>Avg. min</th><th>Exp. min</th><th>Actual <span class="hide-sm">min</span></th><th>Gain</th></tr></thead>
+            {blocks.map(({ team, outs, o }) => (
+              <tbody>
+                <tr class="group">
+                  <td colspan="6"><span class="out-name">{TEAM_NAME[team] ?? team}:</span> {outs.map((x) => `${x.player} (${num(x.avg_min)})`).join(', ')}{' '}<span class="s-out">out</span></td>
+                </tr>
+                {o.absorbers.length === 0 ? (
+                  <tr><td colspan="6" class="none">No bench player listed.</td></tr>
+                ) : o.absorbers.map((m) => {
+                  const res = absorberResult(m.player, m.salary, m.avg_min);
+                  return (
+                    <tr>
+                      <td class="name">{m.player}</td><td class="hide-sm">{money(m.salary)}</td><td>{num(m.avg_min)}</td><td>{num(m.exp_min)}</td>
+                      {res.gain === null ? (
+                        <td colspan="2" class="left pending">{res.actual}</td>
+                      ) : (
+                        <Fragment><td>{res.actual}</td><td>{res.gain}</td></Fragment>
+                      )}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            ))}
+          </table>
+        </div>
+      )}
+      <p class="fine">Newly out means a player averaging 20 or more minutes who played his team's last game or went Out that day; the number after each name is his average. Bench players started fewer than half of their last 10 games; Avg. min is over those 10 games, Exp. min is the model's expectation that night, and Gain is actual minutes over the average.</p>
+    </div>
+  </section>
+
+  <section class="section" id="changes">
+    <div class="wrap">
+      <h2 class="section-label">§ 03 — What changed that day</h2>
+      {groups.length === 0 ? (
+        <p class="fine">No status changes from 6 AM ET.</p>
+      ) : (
+        <details class="more">
+          <summary>Show the status changes for {groups.length} player{groups.length === 1 ? '' : 's'}</summary>
+          <div class="table-wrap">
+            <table class="score-table changes">
+              <thead><tr><th class="left">Player</th><th>Team</th><th class="hide-sm">Salary</th><th class="left">At tip</th><th class="left">How it changed (ET)</th></tr></thead>
+              <tbody>
+                {groups.map((g) => (
+                  <tr>
+                    <td class="name">{g.player}</td><td>{g.team}</td><td class="hide-sm">{money(g.salary)}</td>
+                    <td class="left"><span class={statusClass(g.now)}>{statusWord(g.now)}</span></td>
+                    <td class="trail">{tag(g.steps[0].old, 'No tag')}{g.steps.map((st) => (
+                      <Fragment> → <span class={statusClass(st.new)}>{statusWord(st.new)}</span> <span class="when">{timeET(st.time)} · {st.source}</span></Fragment>
+                    ))}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      )}
+      <p class="fine">Changes from 6 AM ET to each game's tip, from DraftKings and ESPN, timed at the first update that showed them. Players averaging 10 or more minutes, or on the value board.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <nav class="night-nav" aria-label="Other nights">
+        {older ? <a href={`/nba/tonight/${older}/`}>← {dateShort(older)}</a> : <span></span>}
+        <a href="/nba/tonight/archive/">All nights</a>
+        {newer ? <a href={`/nba/tonight/${newer}/`}>{dateShort(newer)} →</a> : <span></span>}
+      </nav>
+      <p class="fine"><a href="/nba/tonight/">Today's live page</a> · <a href="/nba/scorecard/">Scorecard</a></p>
+      <p class="fine">
+        Statuses from DraftKings and ESPN; projections are the model's; results from box scores via the scorecard.
+        Daily fantasy sports are for players 21 and older (18 or 19 in some places), and legality varies by state.
+        Nothing here is financial advice or a promise of results.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .table-wrap { overflow-x: auto; margin: 12px 0 8px; }
+  .score-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .score-table th, .score-table td {
+    text-align: right;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--color-hairline);
+    white-space: nowrap;
+  }
+  .score-table th:first-child, .score-table td:first-child { text-align: left; }
+  .score-table thead th {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-fog);
+    font-weight: 500;
+  }
+  .score-table td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  .score-table th.left, .score-table td.left { text-align: left; }
+  .score-table td.name { text-align: left; font-family: var(--font-body); }
+  .score-table td.rank { color: var(--color-fog); width: 2.5em; }
+  .score-table td.pending { color: var(--color-fog); font-family: var(--font-body); }
+  .fine { font-size: 14px; color: var(--color-fog); max-width: var(--prose-max); margin-top: 12px; }
+  .fine a { color: var(--color-signal); }
+  .fine.games { margin-top: 4px; }
+  .summary { font-size: 18px; color: var(--color-chalk); margin: 0 0 4px; }
+  .asof { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 16px 0 8px; }
+  .asof > div { display: grid; gap: 4px; }
+  .asof .stat-label {
+    font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-fog);
+  }
+  .asof .stat-value { font-size: 20px; color: var(--color-chalk); }
+  .asof .wide { grid-column: 1 / -1; }
+  .dim { color: var(--color-fog); }
+
+  /* This page is a stack of tables, so its sections sit closer than the site default (as the live page). */
+  .section { padding: 40px 0; }
+  .section-label { margin-bottom: 16px; }
+
+  .s-out { color: #ff7d6b; }
+  .s-q { color: var(--color-alert); }
+  .s-clear { color: var(--color-signal); }
+  .when { font-family: var(--font-mono); font-size: 12px; color: var(--color-fog); white-space: nowrap; }
+
+  .score-table.changes td.trail { text-align: left; white-space: normal; font-family: var(--font-body); color: var(--color-chalk); }
+  details.more { margin: 4px 0 8px; }
+  details.more summary { cursor: pointer; color: var(--color-signal); font-size: 14px; padding: 6px 0; }
+
+  .absorbers tr.group td { text-align: left; font-family: var(--font-body); padding-top: 20px; border-bottom: none; white-space: normal; }
+  .absorbers .out-name { font-weight: 600; color: var(--color-chalk); }
+  .absorbers td.none { text-align: left; color: var(--color-fog); font-family: var(--font-body); }
+
+  .night-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; max-width: var(--prose-max); }
+  .night-nav a { color: var(--color-signal); }
+
+  @media (max-width: 640px) {
+    .hide-sm { display: none; }
+    .score-table { font-size: 13px; }
+    .score-table th, .score-table td { padding: 8px 5px; }
+    .score-table td.name { white-space: normal; min-width: 7em; }
+    .score-table thead th { letter-spacing: 0.04em; }
+    .score-table td.outcome, .score-table td.pending { white-space: normal; }
+  }
+</style>

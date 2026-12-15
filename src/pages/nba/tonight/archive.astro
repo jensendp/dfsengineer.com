@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { dateLong } from '../../../lib/nba-tonight';
+import { loadArchive } from '../../../lib/nba-tonight-archive';
+
+// T35: every archived night, newest first. Indexed once it lists at least one graded night.
+const nights = loadArchive();
+const anyGraded = nights.some((n) => n.graded);
+const canonicalURL = 'https://www.dfsengineer.com/nba/tonight/archive/';
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.dfsengineer.com/' },
+    { '@type': 'ListItem', position: 2, name: 'NBA', item: 'https://www.dfsengineer.com/nba/' },
+    { '@type': 'ListItem', position: 3, name: 'Tonight', item: 'https://www.dfsengineer.com/nba/tonight/' },
+    { '@type': 'ListItem', position: 4, name: 'All nights', item: canonicalURL },
+  ],
+};
+---
+<BaseLayout
+  title="NBA DFS Value Board Results, Night by Night"
+  description="Every night's NBA DFS value board as the games tipped, with how each pick scored the next morning."
+  canonicalURL={canonicalURL}
+  robots={anyGraded ? undefined : 'noindex'}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbSchema)} />
+  </Fragment>
+
+  <section class="hero compact">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/nba/">NBA</a><span>/</span><a href="/nba/tonight/">Tonight</a><span>/</span><span aria-current="page">All nights</span>
+      </nav>
+      <p class="eyebrow">NBA · value board record</p>
+      <h1>NBA DFS Value Board Results, Night by Night</h1>
+      <p class="lede">Each night's value board as the games tipped, kept for the record, with the next morning's results.</p>
+      <div class="subnav">
+        <a href="/nba/tonight/">Live page</a>
+        <a href="/nba/scorecard/">Scorecard</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-label">All nights</h2>
+      {nights.length === 0 ? (
+        <p class="fine">No night is archived yet.</p>
+      ) : (
+        <ul class="nights">
+          {nights.map((n) => (
+            <li>
+              <a href={`/nba/tonight/${n.date}/`}>
+                <span class="date">{dateLong(n.date)}</span>
+                <span class="meta">{n.tonight.games.length} game{n.tonight.games.length === 1 ? '' : 's'} · {n.summary ?? 'graded the next morning'}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p class="fine">5x means at least 5 DraftKings points per $1,000 of salary; a pick who did not play counts as a miss. Results come from the box scores via the <a href="/nba/scorecard/">scorecard</a>.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .nights { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; max-width: var(--prose-max); }
+  .nights li { border-bottom: 1px solid var(--color-hairline); }
+  .nights a { display: grid; gap: 4px; padding: 14px 0; color: var(--color-chalk); text-decoration: none; }
+  .nights a:hover .date { color: var(--color-signal); }
+  .nights .date { font-size: 17px; }
+  .nights .meta { font-family: var(--font-mono); font-size: 13px; color: var(--color-fog); }
+  .fine { font-size: 14px; color: var(--color-fog); max-width: var(--prose-max); margin-top: 16px; }
+  .fine a { color: var(--color-signal); }
+</style>
