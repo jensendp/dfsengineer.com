@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T11:02:59-05:00",
+ "generated_at": "2026-12-16T12:03:33-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
   "draftkings": "2026-12-16T11:02:59-05:00",
-  "espn": "2026-12-16T10:02:27-05:00"
+  "espn": "2026-12-16T11:03:02-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T11:03:02-05:00",
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "salary": 3500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T11:03:02-05:00",
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "salary": 7000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-16T11:02:59-05:00",
    "player": "Stephen Curry",
@@ -385,6 +403,13 @@
    "salary": 6200
   },
   {
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "status": "Questionable",
+   "avg_min": 28.7,
+   "salary": 7000
+  },
+  {
    "player": "PJ Washington",
    "team": "DAL",
    "status": "Questionable",
@@ -446,6 +471,13 @@
    "status": "Questionable",
    "avg_min": 20.1,
    "salary": 4100
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "status": "Questionable",
+   "avg_min": 15.0,
+   "salary": 3500
   },
   {
    "player": "Nikola Jovic",
@@ -550,15 +582,6 @@
  },
  "disagree": [
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "salary": 7000,
-   "avg_min": 28.7,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
    "player": "Jalen Duren",
    "team": "DET",
    "salary": 6000,
@@ -568,39 +591,12 @@
    "counted_as": "Out"
   },
   {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "salary": 8300,
-   "avg_min": 27.6,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
-  },
-  {
    "player": "Luke Kennard",
    "team": "PHX",
    "salary": 3500,
    "avg_min": 16.8,
    "draftkings": "Questionable",
    "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "salary": 3500,
-   "avg_min": 15.0,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Kasparas Jakucionis",
-   "team": "MIL",
-   "salary": 3300,
-   "avg_min": 14.1,
-   "draftkings": "Out",
-   "espn": null,
    "counted_as": "Out"
   },
   {
