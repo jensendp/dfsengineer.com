@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T14:04:49-05:00",
+ "generated_at": "2026-12-16T15:05:28-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T13:04:13-05:00",
-  "espn": "2026-12-16T13:04:15-05:00"
+  "draftkings": "2026-12-16T14:04:50-05:00",
+  "espn": "2026-12-16T14:04:53-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,78 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T14:04:53-05:00",
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "salary": 5600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T14:04:53-05:00",
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "salary": 6300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 12000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Tobias Harris",
+   "team": "SAS",
+   "salary": 4100,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "salary": 3500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T14:04:50-05:00",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 6000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-16T13:04:15-05:00",
    "player": "Payton Pritchard",
@@ -237,6 +309,37 @@
    ]
   },
   {
+   "player": "Tobias Harris",
+   "team": "SAS",
+   "salary": 4100,
+   "avg_min": 31.1,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Carter Bryant",
+     "salary": 3900,
+     "avg_min": 21.2,
+     "exp_min": 24.5,
+     "proj": 16.6,
+     "value": 4.25,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Harrison Barnes",
+     "salary": 3300,
+     "avg_min": 13.1,
+     "exp_min": 15.6,
+     "proj": 8.6,
+     "value": 2.62,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Darryn Peterson",
    "team": "UTA",
    "salary": 6600,
@@ -328,27 +431,42 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "avg_min": 20.1,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3000,
+     "avg_min": 26.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
+     "value": 7.55,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5500,
+     "avg_min": 24.8,
+     "exp_min": 24.3,
+     "proj": 25.9,
+     "value": 4.71,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
   {
    "rank": 1,
-   "player": "Tobias Harris",
-   "team": "SAS",
-   "position": "PF",
-   "salary": 4100,
-   "avg_min": 31.1,
-   "exp_min": 24.5,
-   "proj": 25.1,
-   "floor": 12.5,
-   "ceil": 38.5,
-   "value": 6.13,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 2,
    "player": "Svi Mykhailiuk",
    "team": "UTA",
    "position": "SG",
@@ -364,7 +482,7 @@
    "flags": []
   },
   {
-   "rank": 3,
+   "rank": 2,
    "player": "Alexandre Sarr",
    "team": "WAS",
    "position": "C",
@@ -380,7 +498,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 3,
    "player": "Derik Queen",
    "team": "NOP",
    "position": "PF/C",
@@ -396,7 +514,7 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 4,
    "player": "Maxime Raynaud",
    "team": "SAC",
    "position": "C",
@@ -412,7 +530,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 5,
    "player": "Jusuf Nurkic",
    "team": "UTA",
    "position": "C",
@@ -428,7 +546,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 6,
    "player": "Lauri Markkanen",
    "team": "UTA",
    "position": "SF/PF",
@@ -440,6 +558,22 @@
    "ceil": 50.4,
    "value": 5.52,
    "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "position": "C",
+   "salary": 12000,
+   "avg_min": 34.8,
+   "exp_min": 35.5,
+   "proj": 66.1,
+   "floor": 49.3,
+   "ceil": 80.8,
+   "value": 5.51,
+   "status": "Questionable",
    "starter": null,
    "flags": []
   },
@@ -492,14 +626,14 @@
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-16T13:04:15-05:00",
+ "board_changed_at": "2026-12-16T14:04:53-05:00",
  "pending": [
   {
-   "player": "Keegan Murray",
-   "team": "SAC",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
    "status": "Questionable",
    "avg_min": 34.8,
-   "salary": 5600
+   "salary": 12000
   },
   {
    "player": "Alperen Sengun",
@@ -507,6 +641,13 @@
    "status": "Questionable",
    "avg_min": 32.2,
    "salary": 9500
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "status": "Questionable",
+   "avg_min": 31.3,
+   "salary": 6000
   },
   {
    "player": "Isaiah Hartenstein",
@@ -528,13 +669,6 @@
    "status": "Questionable",
    "avg_min": 27.9,
    "salary": 8000
-  },
-  {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "status": "Questionable",
-   "avg_min": 27.8,
-   "salary": 6300
   },
   {
    "player": "Kyle Kuzma",
@@ -565,18 +699,11 @@
    "salary": 4500
   },
   {
-   "player": "Nate Ament",
-   "team": "MIL",
+   "player": "Jamison Battle",
+   "team": "TOR",
    "status": "Questionable",
-   "avg_min": 20.1,
-   "salary": 4100
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "status": "Questionable",
-   "avg_min": 15.0,
-   "salary": 3500
+   "avg_min": 22.6,
+   "salary": 4500
   }
  ],
  "swing": {
@@ -584,14 +711,6 @@
   "rows": [
    {
     "rank": 1,
-    "player": "Tobias Harris",
-    "team": "SAS",
-    "salary": 4100,
-    "proj": 25.1,
-    "value": 6.13
-   },
-   {
-    "rank": 2,
     "player": "Svi Mykhailiuk",
     "team": "UTA",
     "salary": 3600,
@@ -599,7 +718,7 @@
     "value": 5.76
    },
    {
-    "rank": 3,
+    "rank": 2,
     "player": "Alexandre Sarr",
     "team": "WAS",
     "salary": 4400,
@@ -607,7 +726,7 @@
     "value": 5.71
    },
    {
-    "rank": 4,
+    "rank": 3,
     "player": "Brandon Williams",
     "team": "GSW",
     "salary": 3800,
@@ -615,7 +734,7 @@
     "value": 5.68
    },
    {
-    "rank": 5,
+    "rank": 4,
     "player": "Derik Queen",
     "team": "NOP",
     "salary": 5100,
@@ -623,7 +742,7 @@
     "value": 5.67
    },
    {
-    "rank": 6,
+    "rank": 5,
     "player": "Maxime Raynaud",
     "team": "SAC",
     "salary": 4100,
@@ -631,7 +750,7 @@
     "value": 5.66
    },
    {
-    "rank": 7,
+    "rank": 6,
     "player": "Jusuf Nurkic",
     "team": "UTA",
     "salary": 5800,
@@ -639,12 +758,20 @@
     "value": 5.58
    },
    {
-    "rank": 8,
+    "rank": 7,
     "player": "Lauri Markkanen",
     "team": "UTA",
     "salary": 6600,
     "proj": 36.4,
     "value": 5.52
+   },
+   {
+    "rank": 8,
+    "player": "Tolu Smith",
+    "team": "DET",
+    "salary": 3800,
+    "proj": 21.0,
+    "value": 5.51
    },
    {
     "rank": 9,
@@ -664,10 +791,12 @@
    }
   ],
   "leaves": [
+   "Victor Wembanyama",
    "Cooper Flagg"
   ],
   "enters": [
-   "Brandon Williams"
+   "Brandon Williams",
+   "Tolu Smith"
   ]
  },
  "disagree": [
