@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T15:05:28-05:00",
+ "generated_at": "2026-12-16T17:32:11-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T14:04:50-05:00",
-  "espn": "2026-12-16T14:04:53-05:00"
+  "draftkings": "2026-12-16T17:06:47-05:00",
+  "espn": "2026-12-16T17:06:50-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T17:06:47-05:00",
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-16T14:04:53-05:00",
    "player": "Keegan Murray",
@@ -402,6 +411,37 @@
    ]
   },
   {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8300,
+   "avg_min": 27.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Will Richard",
+     "salary": 3000,
+     "avg_min": 18.1,
+     "exp_min": 15.7,
+     "proj": 9.6,
+     "value": 3.21,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Georges Niang",
+     "salary": 3500,
+     "avg_min": 17.3,
+     "exp_min": 19.0,
+     "proj": 13.5,
+     "value": 3.86,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Collin Gillespie",
    "team": "PHX",
    "salary": 5100,
@@ -676,13 +716,6 @@
    "status": "Questionable",
    "avg_min": 27.6,
    "salary": 5000
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "status": "Questionable",
-   "avg_min": 27.6,
-   "salary": 8300
   },
   {
    "player": "Draymond Green",
