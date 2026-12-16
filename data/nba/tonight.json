@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T10:02:25-05:00",
+ "generated_at": "2026-12-16T11:02:59-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T10:02:25-05:00",
-  "espn": "2026-12-16T09:01:20-05:00"
+  "draftkings": "2026-12-16T11:02:59-05:00",
+  "espn": "2026-12-16T10:02:27-05:00"
  },
  "final": false,
  "games": [
@@ -94,7 +94,26 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-16T11:02:59-05:00",
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8300,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T11:02:59-05:00",
+   "player": "Kasparas Jakucionis",
+   "team": "MIL",
+   "salary": 3300,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [
   {
    "player": "Darryn Peterson",
@@ -394,6 +413,13 @@
    "salary": 5000
   },
   {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "Questionable",
+   "avg_min": 27.6,
+   "salary": 8300
+  },
+  {
    "player": "Alexandre Sarr",
    "team": "WAS",
    "status": "Questionable",
@@ -450,6 +476,14 @@
    },
    {
     "rank": 3,
+    "player": "Brandon Williams",
+    "team": "GSW",
+    "salary": 3800,
+    "proj": 21.6,
+    "value": 5.68
+   },
+   {
+    "rank": 4,
     "player": "Derik Queen",
     "team": "NOP",
     "salary": 5100,
@@ -457,7 +491,7 @@
     "value": 5.67
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Maxime Raynaud",
     "team": "SAC",
     "salary": 4100,
@@ -465,7 +499,7 @@
     "value": 5.66
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Jusuf Nurkic",
     "team": "UTA",
     "salary": 5800,
@@ -473,7 +507,7 @@
     "value": 5.58
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Lauri Markkanen",
     "team": "UTA",
     "salary": 6600,
@@ -481,7 +515,7 @@
     "value": 5.52
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Keyonte George",
     "team": "UTA",
     "salary": 7300,
@@ -489,7 +523,7 @@
     "value": 5.5
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Coby White",
     "team": "CHA",
     "salary": 6500,
@@ -497,20 +531,12 @@
     "value": 5.42
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Cooper Flagg",
     "team": "DAL",
     "salary": 10200,
     "proj": 55.1,
     "value": 5.4
-   },
-   {
-    "rank": 10,
-    "player": "Devin Carter",
-    "team": "BOS",
-    "salary": 3000,
-    "proj": 16.1,
-    "value": 5.37
    }
   ],
   "leaves": [
@@ -518,8 +544,8 @@
    "Victor Wembanyama"
   ],
   "enters": [
-   "Cooper Flagg",
-   "Devin Carter"
+   "Brandon Williams",
+   "Cooper Flagg"
   ]
  },
  "disagree": [
@@ -542,6 +568,15 @@
    "counted_as": "Out"
   },
   {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8300,
+   "avg_min": 27.6,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Luke Kennard",
    "team": "PHX",
    "salary": 3500,
@@ -557,6 +592,15 @@
    "avg_min": 15.0,
    "draftkings": "Questionable",
    "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "MIL",
+   "salary": 3300,
+   "avg_min": 14.1,
+   "draftkings": "Out",
+   "espn": null,
    "counted_as": "Out"
   },
   {
