@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T12:03:33-05:00",
+ "generated_at": "2026-12-16T13:04:12-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T11:02:59-05:00",
-  "espn": "2026-12-16T11:03:02-05:00"
+  "draftkings": "2026-12-16T12:03:34-05:00",
+  "espn": "2026-12-16T12:03:36-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T12:03:36-05:00",
+   "player": "Nikola Jovic",
+   "team": "MIA",
+   "salary": 3300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-16T11:03:02-05:00",
    "player": "Luke Kornet",
@@ -478,13 +487,6 @@
    "status": "Questionable",
    "avg_min": 15.0,
    "salary": 3500
-  },
-  {
-   "player": "Nikola Jovic",
-   "team": "MIA",
-   "status": "Questionable",
-   "avg_min": 14.7,
-   "salary": 3300
   }
  ],
  "swing": {
