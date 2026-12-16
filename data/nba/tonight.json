@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T17:32:11-05:00",
+ "generated_at": "2026-12-16T18:53:41-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T17:06:47-05:00",
-  "espn": "2026-12-16T17:06:50-05:00"
+  "draftkings": "2026-12-16T18:33:05-05:00",
+  "espn": "2026-12-16T18:33:08-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,51 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T18:33:08-05:00",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "salary": 6000,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T18:33:05-05:00",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T18:33:05-05:00",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 6000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T18:33:05-05:00",
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T18:33:05-05:00",
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "salary": 4500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-16T17:06:47-05:00",
    "player": "Stephen Curry",
@@ -318,6 +363,37 @@
    ]
   },
   {
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 6000,
+   "avg_min": 31.3,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Ronald Holland II",
+     "salary": 3500,
+     "avg_min": 17.0,
+     "exp_min": 18.9,
+     "proj": 17.5,
+     "value": 5.01,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tolu Smith",
+     "salary": 3800,
+     "avg_min": 11.6,
+     "exp_min": 19.1,
+     "proj": 21.0,
+     "value": 5.51,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Tobias Harris",
    "team": "SAS",
    "salary": 4100,
@@ -473,6 +549,68 @@
    ]
   },
   {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "salary": 4500,
+   "avg_min": 25.0,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Jamal Shead",
+     "salary": 4500,
+     "avg_min": 22.0,
+     "exp_min": 21.4,
+     "proj": 18.5,
+     "value": 4.11,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Malachi Smith",
+     "salary": 3000,
+     "avg_min": 20.3,
+     "exp_min": 13.7,
+     "proj": 11.2,
+     "value": 3.72,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4500,
+   "avg_min": 22.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Jamal Shead",
+     "salary": 4500,
+     "avg_min": 22.0,
+     "exp_min": 21.4,
+     "proj": 18.5,
+     "value": 4.11,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Malachi Smith",
+     "salary": 3000,
+     "avg_min": 20.3,
+     "exp_min": 13.7,
+     "proj": 11.2,
+     "value": 3.72,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Nate Ament",
    "team": "MIL",
    "salary": 4100,
@@ -603,6 +741,22 @@
   },
   {
    "rank": 7,
+   "player": "Tolu Smith",
+   "team": "DET",
+   "position": "C",
+   "salary": 3800,
+   "avg_min": 11.6,
+   "exp_min": 19.1,
+   "proj": 21.0,
+   "floor": 8.3,
+   "ceil": 34.3,
+   "value": 5.51,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 8,
    "player": "Victor Wembanyama",
    "team": "SAS",
    "position": "C",
@@ -618,7 +772,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Keyonte George",
    "team": "UTA",
    "position": "PG",
@@ -634,7 +788,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Coby White",
    "team": "CHA",
    "position": "PG/SG",
@@ -648,25 +802,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "position": "PG/SF",
-   "salary": 10200,
-   "avg_min": 36.1,
-   "exp_min": 37.6,
-   "proj": 55.1,
-   "floor": 38.3,
-   "ceil": 69.8,
-   "value": 5.4,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-16T14:04:53-05:00",
+ "board_changed_at": "2026-12-16T18:33:08-05:00",
  "pending": [
   {
    "player": "Victor Wembanyama",
@@ -681,13 +819,6 @@
    "status": "Questionable",
    "avg_min": 32.2,
    "salary": 9500
-  },
-  {
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "status": "Questionable",
-   "avg_min": 31.3,
-   "salary": 6000
   },
   {
    "player": "Isaiah Hartenstein",
@@ -725,18 +856,11 @@
    "salary": 4800
   },
   {
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
+   "player": "De'Anthony Melton",
+   "team": "GSW",
    "status": "Questionable",
    "avg_min": 25.0,
-   "salary": 4500
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "status": "Questionable",
-   "avg_min": 22.6,
-   "salary": 4500
+   "salary": 5200
   }
  ],
  "swing": {
@@ -744,6 +868,14 @@
   "rows": [
    {
     "rank": 1,
+    "player": "Brandon Williams",
+    "team": "GSW",
+    "salary": 3800,
+    "proj": 23.3,
+    "value": 6.14
+   },
+   {
+    "rank": 2,
     "player": "Svi Mykhailiuk",
     "team": "UTA",
     "salary": 3600,
@@ -751,20 +883,12 @@
     "value": 5.76
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player": "Alexandre Sarr",
     "team": "WAS",
     "salary": 4400,
     "proj": 25.1,
     "value": 5.71
-   },
-   {
-    "rank": 3,
-    "player": "Brandon Williams",
-    "team": "GSW",
-    "salary": 3800,
-    "proj": 21.6,
-    "value": 5.68
    },
    {
     "rank": 4,
@@ -824,34 +948,13 @@
    }
   ],
   "leaves": [
-   "Victor Wembanyama",
-   "Cooper Flagg"
+   "Victor Wembanyama"
   ],
   "enters": [
-   "Brandon Williams",
-   "Tolu Smith"
+   "Brandon Williams"
   ]
  },
- "disagree": [
-  {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "salary": 6000,
-   "avg_min": 27.7,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Luke Kennard",
-   "team": "PHX",
-   "salary": 3500,
-   "avg_min": 16.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  }
- ],
+ "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
