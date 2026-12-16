@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T13:04:12-05:00",
+ "generated_at": "2026-12-16T14:04:49-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T12:03:34-05:00",
-  "espn": "2026-12-16T12:03:36-05:00"
+  "draftkings": "2026-12-16T13:04:13-05:00",
+  "espn": "2026-12-16T13:04:15-05:00"
  },
  "final": false,
  "games": [
@@ -96,6 +96,69 @@
  ],
  "changes": [
   {
+   "time": "2026-12-16T13:04:15-05:00",
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "salary": 5500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T13:04:15-05:00",
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "salary": 3000,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T13:04:15-05:00",
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "salary": 7200,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T13:04:15-05:00",
+   "player": "Alexandre Sarr",
+   "team": "WAS",
+   "salary": 4400,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T13:04:13-05:00",
+   "player": "PJ Washington",
+   "team": "DAL",
+   "salary": 5700,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T13:04:13-05:00",
+   "player": "Derrick White",
+   "team": "BOS",
+   "salary": 6400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T13:04:13-05:00",
+   "player": "AJ Johnson",
+   "team": "NOP",
+   "salary": 3000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
    "time": "2026-12-16T12:03:36-05:00",
    "player": "Nikola Jovic",
    "team": "MIA",
@@ -143,6 +206,37 @@
  ],
  "minutes": [
   {
+   "player": "Derrick White",
+   "team": "BOS",
+   "salary": 6400,
+   "avg_min": 31.3,
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Payton Pritchard",
+     "salary": 5500,
+     "avg_min": 29.8,
+     "exp_min": 30.0,
+     "proj": 26.6,
+     "value": 4.84,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Baylor Scheierman",
+     "salary": 4400,
+     "avg_min": 20.5,
+     "exp_min": 24.9,
+     "proj": 21.3,
+     "value": 4.83,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Darryn Peterson",
    "team": "UTA",
    "salary": 6600,
@@ -169,6 +263,37 @@
      "exp_min": 25.5,
      "proj": 20.7,
      "value": 5.76,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "PJ Washington",
+   "team": "DAL",
+   "salary": 5700,
+   "avg_min": 28.5,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Naji Marshall",
+     "salary": 4300,
+     "avg_min": 20.1,
+     "exp_min": 18.1,
+     "proj": 16.8,
+     "value": 3.91,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Morez Johnson",
+     "salary": 3700,
+     "avg_min": 18.9,
+     "exp_min": 19.7,
+     "proj": 17.1,
+     "value": 4.62,
      "confirmed_starter": null
     }
    ]
@@ -250,7 +375,7 @@
    "floor": 12.5,
    "ceil": 38.5,
    "value": 5.71,
-   "status": "Questionable",
+   "status": null,
    "starter": null,
    "flags": []
   },
@@ -352,22 +477,22 @@
   },
   {
    "rank": 10,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "position": "C",
-   "salary": 12000,
-   "avg_min": 34.8,
-   "exp_min": 34.5,
-   "proj": 63.7,
-   "floor": 46.9,
-   "ceil": 78.4,
-   "value": 5.31,
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "position": "PG/SF",
+   "salary": 10200,
+   "avg_min": 36.1,
+   "exp_min": 37.6,
+   "proj": 55.1,
+   "floor": 38.3,
+   "ceil": 69.8,
+   "value": 5.4,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-16T10:02:25-05:00",
+ "board_changed_at": "2026-12-16T13:04:15-05:00",
  "pending": [
   {
    "player": "Keegan Murray",
@@ -384,27 +509,6 @@
    "salary": 9500
   },
   {
-   "player": "Kyrie Irving",
-   "team": "DAL",
-   "status": "Questionable",
-   "avg_min": 32.0,
-   "salary": 7200
-  },
-  {
-   "player": "Derrick White",
-   "team": "BOS",
-   "status": "Questionable",
-   "avg_min": 31.3,
-   "salary": 6400
-  },
-  {
-   "player": "Payton Pritchard",
-   "team": "BOS",
-   "status": "Questionable",
-   "avg_min": 29.8,
-   "salary": 5500
-  },
-  {
    "player": "Isaiah Hartenstein",
    "team": "OKC",
    "status": "Questionable",
@@ -417,13 +521,6 @@
    "status": "Questionable",
    "avg_min": 28.7,
    "salary": 7000
-  },
-  {
-   "player": "PJ Washington",
-   "team": "DAL",
-   "status": "Questionable",
-   "avg_min": 28.5,
-   "salary": 5700
   },
   {
    "player": "Tyrese Haliburton",
@@ -452,13 +549,6 @@
    "status": "Questionable",
    "avg_min": 27.6,
    "salary": 8300
-  },
-  {
-   "player": "Alexandre Sarr",
-   "team": "WAS",
-   "status": "Questionable",
-   "avg_min": 25.5,
-   "salary": 4400
   },
   {
    "player": "Draymond Green",
@@ -510,6 +600,14 @@
    },
    {
     "rank": 3,
+    "player": "Alexandre Sarr",
+    "team": "WAS",
+    "salary": 4400,
+    "proj": 25.1,
+    "value": 5.71
+   },
+   {
+    "rank": 4,
     "player": "Brandon Williams",
     "team": "GSW",
     "salary": 3800,
@@ -517,7 +615,7 @@
     "value": 5.68
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Derik Queen",
     "team": "NOP",
     "salary": 5100,
@@ -525,7 +623,7 @@
     "value": 5.67
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Maxime Raynaud",
     "team": "SAC",
     "salary": 4100,
@@ -533,7 +631,7 @@
     "value": 5.66
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Jusuf Nurkic",
     "team": "UTA",
     "salary": 5800,
@@ -541,7 +639,7 @@
     "value": 5.58
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Lauri Markkanen",
     "team": "UTA",
     "salary": 6600,
@@ -549,7 +647,7 @@
     "value": 5.52
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Keyonte George",
     "team": "UTA",
     "salary": 7300,
@@ -557,29 +655,19 @@
     "value": 5.5
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Coby White",
     "team": "CHA",
     "salary": 6500,
     "proj": 35.3,
     "value": 5.42
-   },
-   {
-    "rank": 10,
-    "player": "Cooper Flagg",
-    "team": "DAL",
-    "salary": 10200,
-    "proj": 55.1,
-    "value": 5.4
    }
   ],
   "leaves": [
-   "Alexandre Sarr",
-   "Victor Wembanyama"
+   "Cooper Flagg"
   ],
   "enters": [
-   "Brandon Williams",
-   "Cooper Flagg"
+   "Brandon Williams"
   ]
  },
  "disagree": [
@@ -597,24 +685,6 @@
    "team": "PHX",
    "salary": 3500,
    "avg_min": 16.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Sergio de Larrea",
-   "team": "DAL",
-   "salary": 3800,
-   "avg_min": 11.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Leonard Miller",
-   "team": "CHI",
-   "salary": 3000,
-   "avg_min": 10.4,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
