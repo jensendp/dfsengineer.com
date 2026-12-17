@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T19:24:55-05:00",
+ "generated_at": "2026-12-16T19:51:15-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
   "draftkings": "2026-12-16T18:53:42-05:00",
-  "espn": "2026-12-16T19:04:18-05:00"
+  "espn": "2026-12-16T19:35:40-05:00"
  },
  "final": false,
  "games": [
@@ -49,14 +49,14 @@
    "away": "DAL",
    "home": "BKN",
    "tip": "2026-12-16T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAS @ TOR",
    "away": "SAS",
    "home": "TOR",
    "tip": "2026-12-16T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "UTA @ CHI",
@@ -95,6 +95,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T19:35:40-05:00",
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T19:35:40-05:00",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "salary": 6200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-16T19:04:18-05:00",
    "player": "Victor Wembanyama",
@@ -532,6 +550,37 @@
    ]
   },
   {
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "salary": 6200,
+   "avg_min": 28.9,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Kenrich Williams",
+     "salary": 4400,
+     "avg_min": 24.7,
+     "exp_min": 23.9,
+     "proj": 20.5,
+     "value": 4.65,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Alex Caruso",
+     "salary": 5200,
+     "avg_min": 24.4,
+     "exp_min": 26.7,
+     "proj": 25.8,
+     "value": 4.96,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "PJ Washington",
    "team": "DAL",
    "salary": 5700,
@@ -558,6 +607,37 @@
      "exp_min": 19.7,
      "proj": 17.1,
      "value": 4.62,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "avg_min": 27.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3000,
+     "avg_min": 26.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
+     "value": 7.55,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5500,
+     "avg_min": 24.8,
+     "exp_min": 24.3,
+     "proj": 25.9,
+     "value": 4.71,
      "confirmed_starter": null
     }
    ]
@@ -921,25 +1001,11 @@
    "salary": 9500
   },
   {
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "status": "Questionable",
-   "avg_min": 28.9,
-   "salary": 6200
-  },
-  {
    "player": "Tyrese Haliburton",
    "team": "IND",
    "status": "Questionable",
    "avg_min": 27.9,
    "salary": 8000
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 27.6,
-   "salary": 5000
   }
  ],
  "swing": {
@@ -1031,6 +1097,15 @@
  },
  "disagree": [
   {
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "salary": 6200,
+   "avg_min": 28.9,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
    "player": "Tyrese Haliburton",
    "team": "IND",
    "salary": 8000,
@@ -1038,6 +1113,15 @@
    "draftkings": null,
    "espn": "Questionable",
    "counted_as": "Questionable"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "avg_min": 27.6,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
   }
  ],
  "sources": [
