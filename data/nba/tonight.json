@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T18:53:41-05:00",
+ "generated_at": "2026-12-16T19:24:55-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
-  "draftkings": "2026-12-16T18:33:05-05:00",
-  "espn": "2026-12-16T18:33:08-05:00"
+  "draftkings": "2026-12-16T18:53:42-05:00",
+  "espn": "2026-12-16T19:04:18-05:00"
  },
  "final": false,
  "games": [
@@ -14,35 +14,35 @@
    "away": "WAS",
    "home": "BOS",
    "tip": "2026-12-16T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "LAC @ CHA",
    "away": "LAC",
    "home": "CHA",
    "tip": "2026-12-16T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHX @ DET",
    "away": "PHX",
    "home": "DET",
    "tip": "2026-12-16T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "GSW @ IND",
    "away": "GSW",
    "home": "IND",
    "tip": "2026-12-16T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CLE @ ORL",
    "away": "CLE",
    "home": "ORL",
    "tip": "2026-12-16T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "DAL @ BKN",
@@ -95,6 +95,51 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-16T19:04:18-05:00",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 12000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T19:04:18-05:00",
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "salary": 7000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T18:53:45-05:00",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4800,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-16T18:53:42-05:00",
+   "player": "Paul George",
+   "team": "BOS",
+   "salary": 7800,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-16T18:53:42-05:00",
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-16T18:33:08-05:00",
    "player": "Jalen Duren",
@@ -337,28 +382,28 @@
    "salary": 6400,
    "avg_min": 31.3,
    "spread": {
-    "teammates": 8,
+    "teammates": 12,
     "min_gain": 1.6,
-    "max_gain": 1.7
+    "max_gain": 4.5
    },
    "absorbers": [
     {
      "player": "Payton Pritchard",
      "salary": 5500,
      "avg_min": 29.8,
-     "exp_min": 30.0,
-     "proj": 26.6,
-     "value": 4.84,
-     "confirmed_starter": null
+     "exp_min": 30.1,
+     "proj": 26.8,
+     "value": 4.87,
+     "confirmed_starter": true
     },
     {
      "player": "Baylor Scheierman",
      "salary": 4400,
      "avg_min": 20.5,
-     "exp_min": 24.9,
-     "proj": 21.3,
-     "value": 4.83,
-     "confirmed_starter": null
+     "exp_min": 25.6,
+     "proj": 21.9,
+     "value": 4.97,
+     "confirmed_starter": false
     }
    ]
   },
@@ -380,7 +425,7 @@
      "exp_min": 18.9,
      "proj": 17.5,
      "value": 5.01,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Tolu Smith",
@@ -389,7 +434,38 @@
      "exp_min": 19.1,
      "proj": 21.0,
      "value": 5.51,
-     "confirmed_starter": null
+     "confirmed_starter": false
+    }
+   ]
+  },
+  {
+   "player": "Paul George",
+   "team": "BOS",
+   "salary": 7800,
+   "avg_min": 31.1,
+   "spread": {
+    "teammates": 12,
+    "min_gain": 1.6,
+    "max_gain": 4.5
+   },
+   "absorbers": [
+    {
+     "player": "Payton Pritchard",
+     "salary": 5500,
+     "avg_min": 29.8,
+     "exp_min": 30.1,
+     "proj": 26.8,
+     "value": 4.87,
+     "confirmed_starter": true
+    },
+    {
+     "player": "Baylor Scheierman",
+     "salary": 4400,
+     "avg_min": 20.5,
+     "exp_min": 25.6,
+     "proj": 21.9,
+     "value": 4.97,
+     "confirmed_starter": false
     }
    ]
   },
@@ -492,28 +568,28 @@
    "salary": 8300,
    "avg_min": 27.6,
    "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
+    "teammates": 11,
+    "min_gain": 1.6,
+    "max_gain": 4.5
    },
    "absorbers": [
     {
      "player": "Will Richard",
      "salary": 3000,
      "avg_min": 18.1,
-     "exp_min": 15.7,
-     "proj": 9.6,
-     "value": 3.21,
-     "confirmed_starter": null
+     "exp_min": 18.7,
+     "proj": 11.6,
+     "value": 3.85,
+     "confirmed_starter": false
     },
     {
      "player": "Georges Niang",
      "salary": 3500,
      "avg_min": 17.3,
-     "exp_min": 19.0,
-     "proj": 13.5,
-     "value": 3.86,
-     "confirmed_starter": null
+     "exp_min": 22.0,
+     "proj": 15.7,
+     "value": 4.5,
+     "confirmed_starter": false
     }
    ]
   },
@@ -535,7 +611,7 @@
      "exp_min": 20.2,
      "proj": 19.8,
      "value": 4.62,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Ryan Dunn",
@@ -544,7 +620,7 @@
      "exp_min": 19.3,
      "proj": 14.4,
      "value": 4.24,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -576,6 +652,37 @@
      "proj": 11.2,
      "value": 3.72,
      "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "avg_min": 25.0,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.6,
+    "max_gain": 4.5
+   },
+   "absorbers": [
+    {
+     "player": "Will Richard",
+     "salary": 3000,
+     "avg_min": 18.1,
+     "exp_min": 18.7,
+     "proj": 11.6,
+     "value": 3.85,
+     "confirmed_starter": false
+    },
+    {
+     "player": "Georges Niang",
+     "salary": 3500,
+     "avg_min": 17.3,
+     "exp_min": 22.0,
+     "proj": 15.7,
+     "value": 4.5,
+     "confirmed_starter": false
     }
    ]
   },
@@ -672,11 +779,27 @@
    "ceil": 38.5,
    "value": 5.71,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
    "rank": 3,
+   "player": "Brandon Williams",
+   "team": "GSW",
+   "position": "PG",
+   "salary": 3800,
+   "avg_min": 13.8,
+   "exp_min": 18.6,
+   "proj": 21.6,
+   "floor": 8.9,
+   "ceil": 35.0,
+   "value": 5.68,
+   "status": null,
+   "starter": false,
+   "flags": []
+  },
+  {
+   "rank": 4,
    "player": "Derik Queen",
    "team": "NOP",
    "position": "PF/C",
@@ -692,7 +815,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Maxime Raynaud",
    "team": "SAC",
    "position": "C",
@@ -708,7 +831,23 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "player": "Devin Carter",
+   "team": "BOS",
+   "position": "PG",
+   "salary": 3000,
+   "avg_min": 23.0,
+   "exp_min": 16.4,
+   "proj": 16.8,
+   "floor": 6.2,
+   "ceil": 28.8,
+   "value": 5.61,
+   "status": null,
+   "starter": false,
+   "flags": []
+  },
+  {
+   "rank": 7,
    "player": "Jusuf Nurkic",
    "team": "UTA",
    "position": "C",
@@ -724,7 +863,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 8,
    "player": "Lauri Markkanen",
    "team": "UTA",
    "position": "SF/PF",
@@ -740,7 +879,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 9,
    "player": "Tolu Smith",
    "team": "DET",
    "position": "C",
@@ -752,11 +891,11 @@
    "ceil": 34.3,
    "value": 5.51,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 10,
    "player": "Victor Wembanyama",
    "team": "SAS",
    "position": "C",
@@ -767,52 +906,13 @@
    "floor": 49.3,
    "ceil": 80.8,
    "value": 5.51,
-   "status": "Questionable",
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Keyonte George",
-   "team": "UTA",
-   "position": "PG",
-   "salary": 7300,
-   "avg_min": 35.8,
-   "exp_min": 36.8,
-   "proj": 40.2,
-   "floor": 23.4,
-   "ceil": 54.8,
-   "value": 5.5,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Coby White",
-   "team": "CHA",
-   "position": "PG/SG",
-   "salary": 6500,
-   "avg_min": 29.8,
-   "exp_min": 30.2,
-   "proj": 35.3,
-   "floor": 21.2,
-   "ceil": 49.3,
-   "value": 5.42,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-16T18:33:08-05:00",
+ "board_changed_at": "2026-12-16T19:04:18-05:00",
  "pending": [
-  {
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "status": "Questionable",
-   "avg_min": 34.8,
-   "salary": 12000
-  },
   {
    "player": "Alperen Sengun",
    "team": "HOU",
@@ -828,13 +928,6 @@
    "salary": 6200
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "status": "Questionable",
-   "avg_min": 28.7,
-   "salary": 7000
-  },
-  {
    "player": "Tyrese Haliburton",
    "team": "IND",
    "status": "Questionable",
@@ -847,20 +940,6 @@
    "status": "Questionable",
    "avg_min": 27.6,
    "salary": 5000
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GSW",
-   "status": "Questionable",
-   "avg_min": 25.2,
-   "salary": 4800
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "GSW",
-   "status": "Questionable",
-   "avg_min": 25.0,
-   "salary": 5200
   }
  ],
  "swing": {
@@ -868,14 +947,6 @@
   "rows": [
    {
     "rank": 1,
-    "player": "Brandon Williams",
-    "team": "GSW",
-    "salary": 3800,
-    "proj": 23.3,
-    "value": 6.14
-   },
-   {
-    "rank": 2,
     "player": "Svi Mykhailiuk",
     "team": "UTA",
     "salary": 3600,
@@ -883,12 +954,20 @@
     "value": 5.76
    },
    {
-    "rank": 3,
+    "rank": 2,
     "player": "Alexandre Sarr",
     "team": "WAS",
     "salary": 4400,
     "proj": 25.1,
     "value": 5.71
+   },
+   {
+    "rank": 3,
+    "player": "Brandon Williams",
+    "team": "GSW",
+    "salary": 3800,
+    "proj": 21.6,
+    "value": 5.68
    },
    {
     "rank": 4,
@@ -908,6 +987,14 @@
    },
    {
     "rank": 6,
+    "player": "Devin Carter",
+    "team": "BOS",
+    "salary": 3000,
+    "proj": 16.8,
+    "value": 5.61
+   },
+   {
+    "rank": 7,
     "player": "Jusuf Nurkic",
     "team": "UTA",
     "salary": 5800,
@@ -915,7 +1002,7 @@
     "value": 5.58
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Lauri Markkanen",
     "team": "UTA",
     "salary": 6600,
@@ -923,7 +1010,7 @@
     "value": 5.52
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Tolu Smith",
     "team": "DET",
     "salary": 3800,
@@ -931,30 +1018,28 @@
     "value": 5.51
    },
    {
-    "rank": 9,
-    "player": "Keyonte George",
-    "team": "UTA",
-    "salary": 7300,
-    "proj": 40.2,
-    "value": 5.5
-   },
-   {
     "rank": 10,
-    "player": "Coby White",
-    "team": "CHA",
-    "salary": 6500,
-    "proj": 35.3,
-    "value": 5.42
+    "player": "Victor Wembanyama",
+    "team": "SAS",
+    "salary": 12000,
+    "proj": 66.1,
+    "value": 5.51
    }
   ],
-  "leaves": [
-   "Victor Wembanyama"
-  ],
-  "enters": [
-   "Brandon Williams"
-  ]
+  "leaves": [],
+  "enters": []
  },
- "disagree": [],
+ "disagree": [
+  {
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "salary": 8000,
+   "avg_min": 27.9,
+   "draftkings": null,
+   "espn": "Questionable",
+   "counted_as": "Questionable"
+  }
+ ],
  "sources": [
   "DraftKings",
   "ESPN"
