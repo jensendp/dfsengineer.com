@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T20:22:37-05:00",
+ "generated_at": "2026-12-16T23:00:00-05:00",
  "slate_date": "2026-12-16",
  "draft_group_id": 158376,
  "as_of": {
   "draftkings": "2026-12-16T18:53:42-05:00",
-  "espn": "2026-12-16T20:02:00-05:00"
+  "espn": "2026-12-16T20:22:42-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "WAS @ BOS",
@@ -91,7 +91,7 @@
    "away": "MIL",
    "home": "HOU",
    "tip": "2026-12-16T20:30:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
