@@ -2,7 +2,7 @@
 title: "NFL DFS Matchup Analysis, Week 15: This Week's Lines"
 description: "This week's Vegas lines and position-level matchup reads for NFL Week 15, 2026, which games favor which positions and why, not just a list of spreads."
 pubDate: "2026-12-16T00:00:00"
-dateModified: "2026-12-16T00:00:00"
+dateModified: "2026-12-17T00:00:00"
 tags: ["Matchups", "Week 15", "NFL DFS"]
 author: "DFS Engineer Playbook"
 draft: false
@@ -12,6 +12,8 @@ hub: "matchup-analysis"
 season: 2026
 week: 15
 ---
+
+*Updated December 17, 2026: the DVP board below was missing the Week 14 Monday game between Pittsburgh and Jacksonville. Those two teams' rows moved the most, and several others shifted by 0.01. Lines and injury tags in this post are still from December 16.*
 
 Eleven games on this week's Main Slate. Buffalo, Chicago, Detroit, Kansas City, the Chargers, Minnesota, New England, Philadelphia, Seattle, and San Francisco are off it. A high total tells you a game is expected to produce points; a tight spread tells you neither offense is likely to abandon its game plan early. This post covers the four games with the highest totals. Jacksonville at Houston ties Denver at Las Vegas at 45.5, with Houston a 1.5-point favorite and **Trevor Lawrence** Questionable.
 
@@ -41,40 +43,40 @@ Not just the four featured games above: here's where every team ranks against qu
 
 | Team | QB | RB | WR | TE |
 |---|---|---|---|---|
-| ARI | 1.14 | 1.02 | 1.02 | 1.25 |
+| ARI | 1.14 | 1.02 | 1.02 | 1.26 |
 | ATL | 1.06 | 1.33 | 1.08 | 1.04 |
 | BAL | 1.11 | 0.86 | 1.06 | 1.00 |
-| BUF | 0.87 | 1.02 | 0.99 | 1.00 |
+| BUF | 0.87 | 1.03 | 0.99 | 1.00 |
 | CAR | 1.03 | 1.27 | 1.19 | 1.06 |
-| CHI | 1.01 | 0.93 | 1.02 | 0.88 |
+| CHI | 1.02 | 0.93 | 1.02 | 0.88 |
 | CIN | 1.06 | 0.92 | 0.90 | 1.27 |
 | CLE | 0.88 | 0.96 | 0.96 | 1.02 |
-| DAL | 1.21 | 1.19 | 1.15 | 1.03 |
+| DAL | 1.22 | 1.20 | 1.15 | 1.04 |
 | DEN | 1.14 | 1.00 | 0.95 | 1.07 |
 | DET | 1.26 | 0.99 | 1.05 | 1.29 |
-| GB | 0.86 | 1.20 | 1.18 | 0.78 |
+| GB | 0.86 | 1.21 | 1.18 | 0.78 |
 | HOU | 0.95 | 0.88 | 0.96 | 0.89 |
 | IND | 0.87 | 0.99 | 0.88 | 0.90 |
-| JAX | 0.89 | 0.81 | 1.01 | 0.69 |
+| JAX | 0.88 | 0.81 | 0.99 | 0.70 |
 | KC | 0.84 | 0.94 | 0.67 | 1.09 |
-| LAC | 0.95 | 1.23 | 0.94 | 1.07 |
-| LAR | 0.96 | 0.81 | 0.88 | 0.89 |
+| LAC | 0.95 | 1.23 | 0.94 | 1.08 |
+| LAR | 0.96 | 0.81 | 0.88 | 0.90 |
 | LV | 1.21 | 1.10 | 1.12 | 1.16 |
-| MIA | 0.94 | 1.08 | 0.94 | 0.99 |
+| MIA | 0.94 | 1.08 | 0.94 | 1.00 |
 | MIN | 0.55 | 0.85 | 0.87 | 0.77 |
 | NE | 0.89 | 0.88 | 1.16 | 0.79 |
 | NO | 1.17 | 1.35 | 0.95 | 1.13 |
 | NYG | 1.33 | 0.95 | 0.98 | 0.84 |
-| NYJ | 1.05 | 1.02 | 0.86 | 1.05 |
-| PHI | 1.19 | 1.00 | 1.15 | 0.85 |
-| PIT | 0.86 | 0.97 | 0.88 | 0.86 |
-| SEA | 0.69 | 0.82 | 0.65 | 0.97 |
-| SF | 0.91 | 0.79 | 1.01 | 0.94 |
+| NYJ | 1.06 | 1.02 | 0.86 | 1.05 |
+| PHI | 1.19 | 1.01 | 1.15 | 0.85 |
+| PIT | 0.84 | 0.97 | 0.91 | 0.82 |
+| SEA | 0.70 | 0.82 | 0.65 | 0.97 |
+| SF | 0.92 | 0.79 | 1.01 | 0.94 |
 | TB | 0.95 | 0.91 | 1.01 | 0.96 |
 | TEN | 1.29 | 1.05 | 1.34 | 0.93 |
-| WAS | 1.06 | 0.89 | 1.24 | 1.61 |
+| WAS | 1.06 | 0.89 | 1.24 | 1.62 |
 
-**Standouts beyond the four featured games**: Cleveland at the Giants has the best defensive grades on the slate on both sides, the Giants DST at 1.54x and Cleveland's at 1.42x, in a 39.5-total game with the Giants favored by 2.5. Arizona's DST grades 1.33x against the Jets. On offense, Washington has still allowed far more to tight ends than any other team (1.61x), which puts **Kyle Pitts Sr.** ($3,800) at 1.19x, and Washington's 1.24x against wide receivers puts **Drake London** at 1.16x. In Green Bay, **Tucker Kraft** is Out for the season, and **Jonnu Smith** ($2,800) tops the tight end depth chart at 1.11x with the Packers 13.5-point favorites over Miami. New Orleans now sits last against running backs (1.35x), though opponents have run about 21% more than usual against them, much of that while ahead.
+**Standouts beyond the four featured games**: Cleveland at the Giants has the best defensive grades on the slate on both sides, the Giants DST at 1.54x and Cleveland's at 1.42x, in a 39.5-total game with the Giants favored by 2.5. Arizona's DST grades 1.33x against the Jets. On offense, Washington has still allowed far more to tight ends than any other team (1.62x), which puts **Kyle Pitts Sr.** ($3,800) at 1.19x, and Washington's 1.24x against wide receivers puts **Drake London** at 1.16x. In Green Bay, **Tucker Kraft** is Out for the season, and **Jonnu Smith** ($2,800) tops the tight end depth chart at 1.11x with the Packers 13.5-point favorites over Miami. New Orleans now sits last against running backs (1.35x), though opponents have run about 21% more than usual against them, much of that while ahead.
 
 ## FAQ
 
