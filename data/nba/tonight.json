@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T14:09:31-05:00",
+ "generated_at": "2026-12-18T15:10:08-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
-  "draftkings": "2026-12-18T13:09:00-05:00",
-  "espn": "2026-12-18T13:09:02-05:00"
+  "draftkings": "2026-12-18T14:09:32-05:00",
+  "espn": "2026-12-18T14:09:36-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-18T14:09:36-05:00",
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "salary": 5000,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T14:09:36-05:00",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 3300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T14:09:32-05:00",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T14:09:32-05:00",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-18T13:09:02-05:00",
    "player": "Jonathan Kuminga",
@@ -372,6 +408,37 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "avg_min": 20.1,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3100,
+     "avg_min": 26.3,
+     "exp_min": 18.5,
+     "proj": 17.7,
+     "value": 5.72,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5700,
+     "avg_min": 24.6,
+     "exp_min": 24.6,
+     "proj": 26.5,
+     "value": 4.64,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
@@ -457,6 +524,22 @@
   },
   {
    "rank": 6,
+   "player": "Derik Queen",
+   "team": "NOP",
+   "position": "PF/C",
+   "salary": 5100,
+   "avg_min": 21.6,
+   "exp_min": 21.7,
+   "proj": 27.4,
+   "floor": 14.7,
+   "ceil": 40.8,
+   "value": 5.37,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
    "player": "Zach Edey",
    "team": "MEM",
    "position": "C",
@@ -472,7 +555,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Aday Mara",
    "team": "OKC",
    "position": "PF/C",
@@ -488,7 +571,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Jusuf Nurkic",
    "team": "UTA",
    "position": "C",
@@ -504,39 +587,23 @@
    "flags": []
   },
   {
-   "rank": 9,
-   "player": "Kevin Porter Jr.",
-   "team": "ORL",
-   "position": "PG/SG",
-   "salary": 4400,
-   "avg_min": 23.0,
-   "exp_min": 20.4,
-   "proj": 23.3,
-   "floor": 10.6,
-   "ceil": 36.7,
-   "value": 5.3,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
    "rank": 10,
-   "player": "Trae Young",
-   "team": "WAS",
-   "position": "PG",
-   "salary": 6800,
-   "avg_min": 32.4,
-   "exp_min": 32.9,
-   "proj": 35.7,
-   "floor": 21.7,
-   "ceil": 49.8,
-   "value": 5.25,
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "position": "PF",
+   "salary": 7500,
+   "avg_min": 35.7,
+   "exp_min": 35.5,
+   "proj": 39.9,
+   "floor": 25.9,
+   "ceil": 53.9,
+   "value": 5.32,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-18T09:03:54-05:00",
+ "board_changed_at": "2026-12-18T14:09:36-05:00",
  "pending": [
   {
    "player": "Luka Doncic",
@@ -614,20 +681,6 @@
    "status": "Questionable",
    "avg_min": 20.4,
    "salary": 3600
-  },
-  {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 20.1,
-   "salary": 4100
-  },
-  {
-   "player": "Bryce McGowens",
-   "team": "NOP",
-   "status": "Questionable",
-   "avg_min": 18.5,
-   "salary": 3300
   },
   {
    "player": "Noa Essengue",
@@ -730,11 +783,13 @@
   ],
   "leaves": [
    "Aday Mara",
-   "Jusuf Nurkic"
+   "Jusuf Nurkic",
+   "Zion Williamson"
   ],
   "enters": [
    "Bobby Portis",
-   "Derik Queen"
+   "Kevin Porter Jr.",
+   "Trae Young"
   ]
  },
  "disagree": [
@@ -743,15 +798,6 @@
    "team": "BOS",
    "salary": 5800,
    "avg_min": 29.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "salary": 5000,
-   "avg_min": 27.6,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
@@ -766,13 +812,22 @@
    "counted_as": "Out"
   },
   {
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "avg_min": 20.1,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  },
+  {
    "player": "Bryce McGowens",
    "team": "NOP",
    "salary": 3300,
    "avg_min": 18.5,
    "draftkings": null,
-   "espn": "Questionable",
-   "counted_as": "Questionable"
+   "espn": "Out",
+   "counted_as": "Out"
   },
   {
    "player": "Luke Kennard",
@@ -782,6 +837,15 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "avg_min": 11.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
