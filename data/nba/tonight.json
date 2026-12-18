@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:07:15-05:00",
+ "generated_at": "2026-12-18T12:08:24-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
-  "draftkings": "2026-12-18T09:03:53-05:00",
-  "espn": "2026-12-18T09:03:54-05:00"
+  "draftkings": "2026-12-18T11:07:52-05:00",
+  "espn": "2026-12-18T11:07:54-05:00"
  },
  "final": false,
  "games": [
@@ -94,7 +94,35 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-18T11:07:54-05:00",
+   "player": "Moritz Wagner",
+   "team": "BKN",
+   "salary": 3700,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T11:07:52-05:00",
+   "player": "Mohamed Diawara",
+   "team": "NYK",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T11:07:52-05:00",
+   "player": "Egor Demin",
+   "team": "BKN",
+   "salary": 3600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [
   {
    "player": "Scottie Barnes",
@@ -456,6 +484,13 @@
    "salary": 4700
   },
   {
+   "player": "Egor Demin",
+   "team": "BKN",
+   "status": "Questionable",
+   "avg_min": 20.4,
+   "salary": 3600
+  },
+  {
    "player": "Nate Ament",
    "team": "MIL",
    "status": "Questionable",
@@ -508,8 +543,8 @@
     "player": "Day'Ron Sharpe",
     "team": "BKN",
     "salary": 6100,
-    "proj": 33.6,
-    "value": 5.51
+    "proj": 34.5,
+    "value": 5.66
    },
    {
     "rank": 4,
@@ -644,19 +679,10 @@
    "counted_as": "Questionable"
   },
   {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "salary": 4200,
-   "avg_min": 17.0,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Moritz Wagner",
-   "team": "BKN",
-   "salary": 3700,
-   "avg_min": 15.9,
+   "player": "Luke Kennard",
+   "team": "PHX",
+   "salary": 3500,
+   "avg_min": 16.8,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
