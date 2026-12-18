@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T15:10:08-05:00",
+ "generated_at": "2026-12-18T16:10:43-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
-  "draftkings": "2026-12-18T14:09:32-05:00",
-  "espn": "2026-12-18T14:09:36-05:00"
+  "draftkings": "2026-12-18T15:10:09-05:00",
+  "espn": "2026-12-18T15:10:12-05:00"
  },
  "final": false,
  "games": [
@@ -812,15 +812,6 @@
    "counted_as": "Out"
   },
   {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "salary": 4100,
-   "avg_min": 20.1,
-   "draftkings": "Out",
-   "espn": "Questionable",
-   "counted_as": "Out"
-  },
-  {
    "player": "Bryce McGowens",
    "team": "NOP",
    "salary": 3300,
@@ -837,15 +828,6 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
-  },
-  {
-   "player": "Caris LeVert",
-   "team": "MIL",
-   "salary": 3600,
-   "avg_min": 11.3,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
   }
  ],
  "sources": [
