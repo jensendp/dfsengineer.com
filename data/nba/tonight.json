@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T12:08:24-05:00",
+ "generated_at": "2026-12-18T14:09:31-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
-  "draftkings": "2026-12-18T11:07:52-05:00",
-  "espn": "2026-12-18T11:07:54-05:00"
+  "draftkings": "2026-12-18T13:09:00-05:00",
+  "espn": "2026-12-18T13:09:02-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,69 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-18T13:09:02-05:00",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T13:09:02-05:00",
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 6600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T13:09:00-05:00",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "salary": 5500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T13:09:00-05:00",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4600,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T13:09:00-05:00",
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "salary": 6800,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T13:09:00-05:00",
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 3300,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T13:09:00-05:00",
+   "player": "Alexandre Sarr",
+   "team": "WAS",
+   "salary": 4400,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-18T11:07:54-05:00",
    "player": "Moritz Wagner",
@@ -218,6 +281,37 @@
    ]
   },
   {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4600,
+   "avg_min": 26.1,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Will Richard",
+     "salary": 3400,
+     "avg_min": 17.9,
+     "exp_min": 17.4,
+     "proj": 10.9,
+     "value": 3.19,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Georges Niang",
+     "salary": 3500,
+     "avg_min": 17.2,
+     "exp_min": 17.7,
+     "proj": 12.4,
+     "value": 3.55,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Alex Caruso",
    "team": "OKC",
    "salary": 5000,
@@ -244,6 +338,37 @@
      "exp_min": 21.8,
      "proj": 17.3,
      "value": 3.85,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 3300,
+   "avg_min": 20.7,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Ryan Conwell",
+     "salary": 3800,
+     "avg_min": 22.5,
+     "exp_min": 23.7,
+     "proj": 18.3,
+     "value": 4.81,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Bobby Portis",
+     "salary": 3600,
+     "avg_min": 16.3,
+     "exp_min": 16.9,
+     "proj": 17.8,
+     "value": 4.96,
      "confirmed_starter": null
     }
    ]
@@ -316,6 +441,22 @@
   },
   {
    "rank": 5,
+   "player": "Bam Adebayo",
+   "team": "MIA",
+   "position": "C",
+   "salary": 7800,
+   "avg_min": 34.2,
+   "exp_min": 34.2,
+   "proj": 42.0,
+   "floor": 25.2,
+   "ceil": 56.7,
+   "value": 5.39,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 6,
    "player": "Zach Edey",
    "team": "MEM",
    "position": "C",
@@ -331,7 +472,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player": "Aday Mara",
    "team": "OKC",
    "position": "PF/C",
@@ -347,7 +488,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Jusuf Nurkic",
    "team": "UTA",
    "position": "C",
@@ -363,7 +504,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Kevin Porter Jr.",
    "team": "ORL",
    "position": "PG/SG",
@@ -374,22 +515,6 @@
    "floor": 10.6,
    "ceil": 36.7,
    "value": 5.3,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "position": "C",
-   "salary": 7800,
-   "avg_min": 34.2,
-   "exp_min": 33.5,
-   "proj": 41.0,
-   "floor": 24.2,
-   "ceil": 55.7,
-   "value": 5.26,
    "status": null,
    "starter": null,
    "flags": []
@@ -421,11 +546,11 @@
    "salary": 11900
   },
   {
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
+   "player": "Davion Mitchell",
+   "team": "MIA",
    "status": "Questionable",
-   "avg_min": 33.7,
-   "salary": 6500
+   "avg_min": 35.5,
+   "salary": 6800
   },
   {
    "player": "Tyler Herro",
@@ -442,6 +567,13 @@
    "salary": 6000
   },
   {
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "status": "Questionable",
+   "avg_min": 30.0,
+   "salary": 5500
+  },
+  {
    "player": "Stephen Curry",
    "team": "GSW",
    "status": "Questionable",
@@ -449,11 +581,11 @@
    "salary": 8400
   },
   {
-   "player": "Draymond Green",
-   "team": "GSW",
+   "player": "Alexandre Sarr",
+   "team": "WAS",
    "status": "Questionable",
-   "avg_min": 26.1,
-   "salary": 4600
+   "avg_min": 25.3,
+   "salary": 4400
   },
   {
    "player": "De'Anthony Melton",
@@ -461,13 +593,6 @@
    "status": "Questionable",
    "avg_min": 25.0,
    "salary": 5200
-  },
-  {
-   "player": "Bones Hyland",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 24.4,
-   "salary": 6600
   },
   {
    "player": "Jamison Battle",
@@ -540,6 +665,14 @@
    },
    {
     "rank": 3,
+    "player": "Bobby Portis",
+    "team": "MIA",
+    "salary": 3600,
+    "proj": 21.1,
+    "value": 5.87
+   },
+   {
+    "rank": 4,
     "player": "Day'Ron Sharpe",
     "team": "BKN",
     "salary": 6100,
@@ -547,7 +680,23 @@
     "value": 5.66
    },
    {
-    "rank": 4,
+    "rank": 5,
+    "player": "Bam Adebayo",
+    "team": "MIA",
+    "salary": 7800,
+    "proj": 42.8,
+    "value": 5.49
+   },
+   {
+    "rank": 6,
+    "player": "Kevin Porter Jr.",
+    "team": "ORL",
+    "salary": 4400,
+    "proj": 23.9,
+    "value": 5.44
+   },
+   {
+    "rank": 7,
     "player": "Grayson Allen",
     "team": "CHA",
     "salary": 4900,
@@ -555,7 +704,15 @@
     "value": 5.4
    },
    {
-    "rank": 5,
+    "rank": 8,
+    "player": "Trae Young",
+    "team": "WAS",
+    "salary": 6800,
+    "proj": 36.6,
+    "value": 5.38
+   },
+   {
+    "rank": 9,
     "player": "Derik Queen",
     "team": "NOP",
     "salary": 5100,
@@ -563,55 +720,21 @@
     "value": 5.37
    },
    {
-    "rank": 6,
+    "rank": 10,
     "player": "Zach Edey",
     "team": "MEM",
     "salary": 4700,
     "proj": 25.2,
     "value": 5.37
-   },
-   {
-    "rank": 7,
-    "player": "Aday Mara",
-    "team": "OKC",
-    "salary": 6200,
-    "proj": 33.2,
-    "value": 5.35
-   },
-   {
-    "rank": 8,
-    "player": "Jusuf Nurkic",
-    "team": "UTA",
-    "salary": 5600,
-    "proj": 29.8,
-    "value": 5.32
-   },
-   {
-    "rank": 9,
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "salary": 7500,
-    "proj": 39.9,
-    "value": 5.32
-   },
-   {
-    "rank": 10,
-    "player": "LaMelo Ball",
-    "team": "MIN",
-    "salary": 8200,
-    "proj": 43.6,
-    "value": 5.31
    }
   ],
   "leaves": [
-   "Kevin Porter Jr.",
-   "Bam Adebayo",
-   "Trae Young"
+   "Aday Mara",
+   "Jusuf Nurkic"
   ],
   "enters": [
-   "Derik Queen",
-   "Zion Williamson",
-   "LaMelo Ball"
+   "Bobby Portis",
+   "Derik Queen"
   ]
  },
  "disagree": [
@@ -634,37 +757,10 @@
    "counted_as": "Out"
   },
   {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "salary": 6000,
-   "avg_min": 27.0,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
    "player": "Collin Murray-Boyles",
    "team": "TOR",
    "salary": 4500,
    "avg_min": 25.0,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "DET",
-   "salary": 5300,
-   "avg_min": 23.2,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Javonte Green",
-   "team": "DET",
-   "salary": 4200,
-   "avg_min": 20.3,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
