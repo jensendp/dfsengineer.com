@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T16:10:43-05:00",
+ "generated_at": "2026-12-18T18:02:17-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
-  "draftkings": "2026-12-18T15:10:09-05:00",
-  "espn": "2026-12-18T15:10:12-05:00"
+  "draftkings": "2026-12-18T17:31:41-05:00",
+  "espn": "2026-12-18T17:31:44-05:00"
  },
  "final": false,
  "games": [
@@ -95,6 +95,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-18T17:31:44-05:00",
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "salary": 4500,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T17:31:41-05:00",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-18T17:31:41-05:00",
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-18T14:09:36-05:00",
    "player": "Kyle Kuzma",
@@ -235,21 +262,21 @@
    },
    "absorbers": [
     {
+     "player": "Collin Murray-Boyles",
+     "salary": 4500,
+     "avg_min": 25.0,
+     "exp_min": 23.6,
+     "proj": 24.0,
+     "value": 5.34,
+     "confirmed_starter": null
+    },
+    {
      "player": "Jamal Shead",
      "salary": 4300,
      "avg_min": 22.5,
      "exp_min": 21.9,
      "proj": 19.3,
      "value": 4.49,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Malachi Smith",
-     "salary": 3000,
-     "avg_min": 17.9,
-     "exp_min": 15.3,
-     "proj": 12.8,
-     "value": 4.28,
      "confirmed_starter": null
     }
    ]
@@ -343,6 +370,68 @@
      "exp_min": 17.7,
      "proj": 12.4,
      "value": 3.55,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "avg_min": 25.0,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Will Richard",
+     "salary": 3400,
+     "avg_min": 17.9,
+     "exp_min": 17.4,
+     "proj": 10.9,
+     "value": 3.19,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Georges Niang",
+     "salary": 3500,
+     "avg_min": 17.2,
+     "exp_min": 17.7,
+     "proj": 12.4,
+     "value": 3.55,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "avg_min": 22.6,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Collin Murray-Boyles",
+     "salary": 4500,
+     "avg_min": 25.0,
+     "exp_min": 23.6,
+     "proj": 24.0,
+     "value": 5.34,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jamal Shead",
+     "salary": 4300,
+     "avg_min": 22.5,
+     "exp_min": 21.9,
+     "proj": 19.3,
+     "value": 4.49,
      "confirmed_starter": null
     }
    ]
@@ -655,20 +744,6 @@
    "salary": 4400
   },
   {
-   "player": "De'Anthony Melton",
-   "team": "GSW",
-   "status": "Questionable",
-   "avg_min": 25.0,
-   "salary": 5200
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "status": "Questionable",
-   "avg_min": 22.6,
-   "salary": 4400
-  },
-  {
    "player": "Baylor Scheierman",
    "team": "BOS",
    "status": "Questionable",
@@ -798,15 +873,6 @@
    "team": "BOS",
    "salary": 5800,
    "avg_min": 29.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
-   "salary": 4500,
-   "avg_min": 25.0,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
