@@ -2,7 +2,7 @@
 title: "NFL DFS Value Plays, Week 15: Board and Reasoning"
 description: "This week's DraftKings value board for NFL Week 15, 2026, salaries, projections, and the reasoning behind each pick, not just a ranked list."
 pubDate: "2026-12-17T00:00:00"
-dateModified: "2026-12-17T00:00:00"
+dateModified: "2026-12-19T00:00:00"
 tags: ["Salary & Value", "Value Plays", "Week 15", "NFL DFS"]
 author: "DFS Engineer Playbook"
 draft: false
@@ -12,6 +12,8 @@ hub: "value-plays"
 season: 2026
 week: 15
 ---
+
+*Updated December 19, 2026: **Bucky Irving**, **Trevor Lawrence** and **Quinshon Judkins** are Out. **CeeDee Lamb**, **Javonte Williams**, **Parker Washington** and **Caleb Douglas** no longer carry tags, and **Jake Ferguson** is still Questionable. The board and projections below are from Thursday.*
 
 *As of December 17, 2026. Projections and lines refreshed today, injury tags checked today, salaries are from Tuesday, December 15. Salaries and matchup data can still move before lock, injury news and line moves aren't reflected here until the next update.*
 
@@ -50,7 +52,7 @@ A 1.22x matchup number at Carolina and about 24% above DK's FPPG (7.4). The 55.5
 
 At running back beyond Hubbard, **Tony Pollard** ($7,200, 20.9 projected, 2.90 per $1k) is about 26% above DK's FPPG (16.5), and the sources split. **Blake Corum** ($7,000, 19.3 projected) is well above his DK FPPG (13.7), and the public average (19.0) backs the higher number.
 
-**Bucky Irving** ($7,600) would rank ahead of both on the numbers, but he's off this board for now. He missed practice Wednesday and Thursday (ankle, personal), and Tampa Bay hasn't ruled him in or out for Sunday. If he sits, **Sean Tucker** ($4,200) is the back to look at. The public average has him at 13.6 points, or 3.24 per $1k, against a New Orleans defense that has allowed the most to running backs this season. This site's model has him at 2.4 because it still treats him as the backup. **Josh Williams** ($4,000) would share the work, and Tucker had 4 carries last week. If Irving plays, leave Tucker off.
+**Bucky Irving** ($7,600) is Out with an ankle injury, so **Sean Tucker** ($4,200) is the back to look at. The public average now has him at 14.0 points, or 3.33 per $1k, against a New Orleans defense that has allowed the most to running backs this season. This site's model has him at 3.3 because it still treats him as the backup. **Josh Williams** ($4,000) will share the work, and Tucker had 4 carries last week.
 
 At wide receiver, **Tetairoa McMillan** ($6,400, 19.2 projected, 3.00 per $1k) is the top value, in the 55.5-total game, though the sources split on him. **Malik Nabers** ($7,000, 19.1 projected) comes next, but the public average is 13.9. The sources agree on **Carnell Tate** ($6,900, 18.7 projected) and **Drake London** ($6,500, 17.4 projected).
 
