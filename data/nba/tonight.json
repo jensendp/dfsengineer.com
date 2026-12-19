@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T17:52:21-05:00",
+ "generated_at": "2026-12-19T18:32:57-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
-  "draftkings": "2026-12-19T17:31:52-05:00",
-  "espn": "2026-12-19T17:31:55-05:00"
+  "draftkings": "2026-12-19T17:52:22-05:00",
+  "espn": "2026-12-19T17:52:25-05:00"
  },
  "final": false,
  "games": [
@@ -14,7 +14,7 @@
    "away": "POR",
    "home": "CHA",
    "tip": "2026-12-19T18:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "ORL @ ATL",
@@ -271,7 +271,7 @@
    "ceil": 40.6,
    "value": 5.55,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -303,7 +303,7 @@
    "ceil": 53.5,
    "value": 5.26,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -335,7 +335,7 @@
    "ceil": 48.0,
    "value": 5.13,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -383,7 +383,7 @@
    "ceil": 28.0,
    "value": 5.0,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
@@ -415,7 +415,7 @@
    "ceil": 48.3,
    "value": 4.95,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   }
  ],
