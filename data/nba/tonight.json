@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T10:02:42-05:00",
+ "generated_at": "2026-12-19T16:05:44-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
-  "draftkings": "2026-12-19T09:01:36-05:00",
-  "espn": "2026-12-19T09:01:37-05:00"
+  "draftkings": "2026-12-19T15:05:13-05:00",
+  "espn": "2026-12-19T15:05:17-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,78 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Kris Dunn",
+   "team": "DEN",
+   "salary": 3500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "salary": 4600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Tre Jones",
+   "team": "CHI",
+   "salary": 5600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 7600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-19T09:01:37-05:00",
    "player": "Wendell Carter Jr.",
@@ -299,11 +371,11 @@
    "salary": 6800
   },
   {
-   "player": "Rui Hachimura",
-   "team": "DEN",
+   "player": "Josh Giddey",
+   "team": "CHI",
    "status": "Questionable",
-   "avg_min": 30.4,
-   "salary": 5500
+   "avg_min": 30.1,
+   "salary": 7600
   },
   {
    "player": "Wendell Carter Jr.",
@@ -313,11 +385,25 @@
    "salary": 5600
   },
   {
-   "player": "Derrick Jones Jr.",
-   "team": "DEN",
+   "player": "Norman Powell",
+   "team": "CHI",
    "status": "Questionable",
-   "avg_min": 26.9,
-   "salary": 4600
+   "avg_min": 29.1,
+   "salary": 6500
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 25.9,
+   "salary": 6100
+  },
+  {
+   "player": "Tre Jones",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 21.8,
+   "salary": 5600
   },
   {
    "player": "Matisse Thybulle",
@@ -327,11 +413,11 @@
    "salary": 4100
   },
   {
-   "player": "Kris Dunn",
-   "team": "DEN",
+   "player": "Patrick Williams",
+   "team": "CHI",
    "status": "Questionable",
-   "avg_min": 20.6,
-   "salary": 3500
+   "avg_min": 19.0,
+   "salary": 4000
   },
   {
    "player": "Noa Essengue",
@@ -346,6 +432,22 @@
   "rows": [
    {
     "rank": 1,
+    "player": "Dailyn Swain",
+    "team": "CHI",
+    "salary": 3000,
+    "proj": 20.7,
+    "value": 6.89
+   },
+   {
+    "rank": 2,
+    "player": "Jordan Hawkins",
+    "team": "CHI",
+    "salary": 3000,
+    "proj": 20.5,
+    "value": 6.85
+   },
+   {
+    "rank": 3,
     "player": "Ryan Kalkbrenner",
     "team": "CHA",
     "salary": 3200,
@@ -353,7 +455,7 @@
     "value": 5.83
    },
    {
-    "rank": 2,
+    "rank": 4,
     "player": "Grayson Allen",
     "team": "CHA",
     "salary": 4900,
@@ -361,7 +463,7 @@
     "value": 5.79
    },
    {
-    "rank": 3,
+    "rank": 5,
     "player": "Coby White",
     "team": "CHA",
     "salary": 6600,
@@ -369,7 +471,7 @@
     "value": 5.36
    },
    {
-    "rank": 4,
+    "rank": 6,
     "player": "Santi Aldama",
     "team": "DAL",
     "salary": 4000,
@@ -377,7 +479,7 @@
     "value": 5.33
    },
    {
-    "rank": 5,
+    "rank": 7,
     "player": "Ja Morant",
     "team": "POR",
     "salary": 7500,
@@ -385,7 +487,7 @@
     "value": 5.26
    },
    {
-    "rank": 6,
+    "rank": 8,
     "player": "Goga Bitadze",
     "team": "ORL",
     "salary": 4900,
@@ -393,7 +495,7 @@
     "value": 5.24
    },
    {
-    "rank": 7,
+    "rank": 9,
     "player": "Luka Doncic",
     "team": "LAL",
     "salary": 11900,
@@ -401,34 +503,22 @@
     "value": 5.16
    },
    {
-    "rank": 8,
+    "rank": 10,
     "player": "Naz Reid",
     "team": "CHA",
     "salary": 6900,
     "proj": 35.5,
     "value": 5.14
-   },
-   {
-    "rank": 9,
-    "player": "Cooper Flagg",
-    "team": "DAL",
-    "salary": 10900,
-    "proj": 55.5,
-    "value": 5.1
-   },
-   {
-    "rank": 10,
-    "player": "Jamal Murray",
-    "team": "DEN",
-    "salary": 8300,
-    "proj": 41.6,
-    "value": 5.01
    }
   ],
   "leaves": [
+   "Cooper Flagg",
+   "Jamal Murray",
    "Daniel Gafford"
   ],
   "enters": [
+   "Dailyn Swain",
+   "Jordan Hawkins",
    "Naz Reid"
   ]
  },
