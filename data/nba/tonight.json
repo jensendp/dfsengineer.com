@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T19:04:01-05:00",
+ "generated_at": "2026-12-18T19:35:09-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
   "draftkings": "2026-12-18T18:53:31-05:00",
-  "espn": "2026-12-18T18:53:34-05:00"
+  "espn": "2026-12-18T19:24:40-05:00"
  },
  "final": false,
  "games": [
@@ -35,21 +35,21 @@
    "away": "UTA",
    "home": "BOS",
    "tip": "2026-12-18T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "ORL @ BKN",
    "away": "ORL",
    "home": "BKN",
    "tip": "2026-12-18T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CLE @ DET",
    "away": "CLE",
    "home": "DET",
    "tip": "2026-12-18T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "LAC @ MIA",
@@ -95,6 +95,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-18T19:24:40-05:00",
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-18T19:24:40-05:00",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-18T18:53:34-05:00",
    "player": "Stephen Curry",
@@ -452,6 +470,37 @@
    ]
   },
   {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7400,
+   "avg_min": 33.1,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3100,
+     "avg_min": 26.3,
+     "exp_min": 19.9,
+     "proj": 19.2,
+     "value": 6.2,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5700,
+     "avg_min": 24.6,
+     "exp_min": 26.0,
+     "proj": 28.1,
+     "value": 4.93,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Keegan Murray",
    "team": "SAC",
    "salary": 5200,
@@ -798,27 +847,27 @@
    "salary": 4100,
    "avg_min": 20.1,
    "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
+    "teammates": 5,
+    "min_gain": 1.6,
+    "max_gain": 1.7
    },
    "absorbers": [
     {
      "player": "Cormac Ryan",
      "salary": 3100,
      "avg_min": 26.3,
-     "exp_min": 18.5,
-     "proj": 17.7,
-     "value": 5.72,
+     "exp_min": 19.9,
+     "proj": 19.2,
+     "value": 6.2,
      "confirmed_starter": null
     },
     {
      "player": "Brayden Burries",
      "salary": 5700,
      "avg_min": 24.6,
-     "exp_min": 24.6,
-     "proj": 26.5,
-     "value": 4.64,
+     "exp_min": 26.0,
+     "proj": 28.1,
+     "value": 4.93,
      "confirmed_starter": null
     }
    ]
@@ -843,6 +892,22 @@
   },
   {
    "rank": 2,
+   "player": "Cormac Ryan",
+   "team": "MIL",
+   "position": "PG",
+   "salary": 3100,
+   "avg_min": 26.3,
+   "exp_min": 19.9,
+   "proj": 19.2,
+   "floor": 8.6,
+   "ceil": 31.2,
+   "value": 6.2,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 3,
    "player": "Bobby Portis",
    "team": "MIA",
    "position": "PF/C",
@@ -853,22 +918,6 @@
    "floor": 8.4,
    "ceil": 34.5,
    "value": 5.87,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 3,
-   "player": "Cormac Ryan",
-   "team": "MIL",
-   "position": "PG",
-   "salary": 3100,
-   "avg_min": 26.3,
-   "exp_min": 18.5,
-   "proj": 17.7,
-   "floor": 7.1,
-   "ceil": 29.7,
-   "value": 5.72,
    "status": null,
    "starter": null,
    "flags": []
@@ -996,13 +1045,6 @@
    "salary": 11900
   },
   {
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 33.1,
-   "salary": 7400
-  },
-  {
    "player": "Isaiah Joe",
    "team": "DET",
    "status": "Questionable",
@@ -1099,6 +1141,24 @@
  },
  "disagree": [
   {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7400,
+   "avg_min": 33.1,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 6000,
+   "avg_min": 31.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Bryce McGowens",
    "team": "NOP",
    "salary": 3300,
@@ -1108,21 +1168,12 @@
    "counted_as": "Out"
   },
   {
-   "player": "Noa Essengue",
-   "team": "CHI",
-   "salary": 3100,
-   "avg_min": 14.5,
-   "draftkings": "Out",
-   "espn": "Questionable",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Steven Adams",
-   "team": "HOU",
-   "salary": 3500,
-   "avg_min": 13.9,
-   "draftkings": "Out",
-   "espn": "Questionable",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "avg_min": 11.3,
+   "draftkings": "Questionable",
+   "espn": "Out",
    "counted_as": "Out"
   }
  ],
