@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T16:05:44-05:00",
+ "generated_at": "2026-12-19T16:31:08-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
-  "draftkings": "2026-12-19T15:05:13-05:00",
-  "espn": "2026-12-19T15:05:17-05:00"
+  "draftkings": "2026-12-19T16:05:46-05:00",
+  "espn": "2026-12-19T16:05:49-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-19T16:05:46-05:00",
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11900,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-19T15:05:17-05:00",
    "player": "Rui Hachimura",
@@ -167,6 +176,37 @@
   }
  ],
  "minutes": [
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11900,
+   "avg_min": 36.5,
+   "spread": {
+    "teammates": 9,
+    "min_gain": 1.6,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Quentin Grimes",
+     "salary": 6100,
+     "avg_min": 29.7,
+     "exp_min": 32.6,
+     "proj": 24.5,
+     "value": 4.02,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Ziaire Williams",
+     "salary": 3600,
+     "avg_min": 19.4,
+     "exp_min": 20.6,
+     "proj": 17.0,
+     "value": 4.72,
+     "confirmed_starter": null
+    }
+   ]
+  },
   {
    "player": "Aaron Wiggins",
    "team": "ATL",
@@ -298,22 +338,6 @@
   },
   {
    "rank": 7,
-   "player": "Luka Doncic",
-   "team": "LAL",
-   "position": "PG",
-   "salary": 11900,
-   "avg_min": 36.5,
-   "exp_min": 36.1,
-   "proj": 60.1,
-   "floor": 43.3,
-   "ceil": 74.7,
-   "value": 5.05,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 8,
    "player": "Jamal Murray",
    "team": "DEN",
    "position": "PG",
@@ -329,7 +353,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 8,
    "player": "Ryan Kalkbrenner",
    "team": "CHA",
    "position": "C",
@@ -345,7 +369,7 @@
    "flags": []
   },
   {
-   "rank": 10,
+   "rank": 9,
    "player": "Daniel Gafford",
    "team": "DAL",
    "position": "C",
@@ -359,9 +383,25 @@
    "status": null,
    "starter": null,
    "flags": []
+  },
+  {
+   "rank": 10,
+   "player": "Naz Reid",
+   "team": "CHA",
+   "position": "PF/C",
+   "salary": 6900,
+   "avg_min": 34.3,
+   "exp_min": 33.7,
+   "proj": 34.2,
+   "floor": 20.2,
+   "ceil": 48.3,
+   "value": 4.95,
+   "status": null,
+   "starter": null,
+   "flags": []
   }
  ],
- "board_changed_at": "2026-12-19T09:01:37-05:00",
+ "board_changed_at": "2026-12-19T16:05:49-05:00",
  "pending": [
   {
    "player": "Brandon Miller",
@@ -496,18 +536,18 @@
    },
    {
     "rank": 9,
-    "player": "Luka Doncic",
-    "team": "LAL",
-    "salary": 11900,
-    "proj": 61.4,
-    "value": 5.16
-   },
-   {
-    "rank": 10,
     "player": "Naz Reid",
     "team": "CHA",
     "salary": 6900,
     "proj": 35.5,
+    "value": 5.14
+   },
+   {
+    "rank": 10,
+    "player": "Ziaire Williams",
+    "team": "LAL",
+    "salary": 3600,
+    "proj": 18.5,
     "value": 5.14
    }
   ],
@@ -519,7 +559,7 @@
   "enters": [
    "Dailyn Swain",
    "Jordan Hawkins",
-   "Naz Reid"
+   "Ziaire Williams"
   ]
  },
  "disagree": [
