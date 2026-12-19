@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T19:35:09-05:00",
+ "generated_at": "2026-12-18T22:32:05-05:00",
  "slate_date": "2026-12-18",
  "draft_group_id": 158396,
  "as_of": {
   "draftkings": "2026-12-18T18:53:31-05:00",
-  "espn": "2026-12-18T19:24:40-05:00"
+  "espn": "2026-12-18T19:50:47-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "OKC @ CHA",
@@ -56,42 +56,42 @@
    "away": "LAC",
    "home": "MIA",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "HOU @ MEM",
    "away": "HOU",
    "home": "MEM",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHX @ MIL",
    "away": "PHX",
    "home": "MIL",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "LAL @ MIN",
    "away": "LAL",
    "home": "MIN",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAC @ NOP",
    "away": "SAC",
    "home": "NOP",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CHI @ SAS",
    "away": "CHI",
    "home": "SAS",
    "tip": "2026-12-18T20:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
@@ -1140,6 +1140,15 @@
   "enters": []
  },
  "disagree": [
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11900,
+   "avg_min": 37.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
   {
    "player": "Tyler Herro",
    "team": "MIL",
