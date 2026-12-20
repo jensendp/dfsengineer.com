@@ -1,0 +1,729 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-20T00:03:01-05:00",
+ "slate_date": "2026-12-19",
+ "draft_group_id": 158408,
+ "as_of": {
+  "draftkings": "2026-12-19T17:52:22-05:00",
+  "espn": "2026-12-19T20:51:12-05:00"
+ },
+ "final": true,
+ "games": [
+  {
+   "game": "POR @ CHA",
+   "away": "POR",
+   "home": "CHA",
+   "tip": "2026-12-19T18:00:00-05:00",
+   "locked": true
+  },
+  {
+   "game": "ORL @ ATL",
+   "away": "ORL",
+   "home": "ATL",
+   "tip": "2026-12-19T19:00:00-05:00",
+   "locked": true
+  },
+  {
+   "game": "CHI @ DAL",
+   "away": "CHI",
+   "home": "DAL",
+   "tip": "2026-12-19T20:00:00-05:00",
+   "locked": true
+  },
+  {
+   "game": "LAL @ DEN",
+   "away": "LAL",
+   "home": "DEN",
+   "tip": "2026-12-19T21:00:00-05:00",
+   "locked": true
+  }
+ ],
+ "changes": [
+  {
+   "time": "2026-12-19T19:54:48-05:00",
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T18:53:34-05:00",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T18:53:34-05:00",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T17:31:55-05:00",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "salary": 5800,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T17:31:55-05:00",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "salary": 6800,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T16:05:46-05:00",
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11900,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Kris Dunn",
+   "team": "DEN",
+   "salary": 3500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:17-05:00",
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "salary": 4600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Tre Jones",
+   "team": "CHI",
+   "salary": 5600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 7600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T15:05:13-05:00",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T09:01:37-05:00",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "salary": 5600,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T09:01:37-05:00",
+   "player": "Spencer Jones",
+   "team": "DEN",
+   "salary": 3000,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T09:01:37-05:00",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3400,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T09:01:37-05:00",
+   "player": "Coby White",
+   "team": "CHA",
+   "salary": 6600,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T09:01:36-05:00",
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 4100,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-19T09:01:36-05:00",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "salary": 6800,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  }
+ ],
+ "minutes": [
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11900,
+   "avg_min": 36.5,
+   "spread": {
+    "teammates": 9,
+    "min_gain": 1.6,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Quentin Grimes",
+     "salary": 6100,
+     "avg_min": 29.7,
+     "exp_min": 32.6,
+     "proj": 24.7,
+     "value": 4.04,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Ziaire Williams",
+     "salary": 3600,
+     "avg_min": 19.4,
+     "exp_min": 22.4,
+     "proj": 18.5,
+     "value": 5.14,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "avg_min": 25.9,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Nic Claxton",
+     "salary": 4400,
+     "avg_min": 21.0,
+     "exp_min": 20.9,
+     "proj": 18.5,
+     "value": 4.21,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jordan Hawkins",
+     "salary": 3000,
+     "avg_min": 16.9,
+     "exp_min": 16.7,
+     "proj": 14.5,
+     "value": 4.83,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "salary": 5800,
+   "avg_min": 24.8,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Luguentz Dort",
+     "salary": 4400,
+     "avg_min": 26.4,
+     "exp_min": 25.8,
+     "proj": 18.6,
+     "value": 4.23,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jalen Wilson",
+     "salary": 3000,
+     "avg_min": 22.3,
+     "exp_min": 19.9,
+     "proj": 15.6,
+     "value": 5.21,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 4100,
+   "avg_min": 21.3,
+   "spread": {
+    "teammates": 9,
+    "min_gain": 1.6,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Quentin Grimes",
+     "salary": 6100,
+     "avg_min": 29.7,
+     "exp_min": 32.6,
+     "proj": 24.7,
+     "value": 4.04,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Ziaire Williams",
+     "salary": 3600,
+     "avg_min": 19.4,
+     "exp_min": 22.4,
+     "proj": 18.5,
+     "value": 5.14,
+     "confirmed_starter": null
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "rank": 1,
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "position": "SG/SF",
+   "salary": 4900,
+   "avg_min": 29.3,
+   "exp_min": 30.5,
+   "proj": 27.2,
+   "floor": 14.5,
+   "ceil": 40.6,
+   "value": 5.55,
+   "status": null,
+   "starter": true,
+   "flags": []
+  },
+  {
+   "rank": 2,
+   "player": "Santi Aldama",
+   "team": "DAL",
+   "position": "PF/C",
+   "salary": 4000,
+   "avg_min": 18.4,
+   "exp_min": 22.0,
+   "proj": 21.3,
+   "floor": 8.6,
+   "ceil": 34.7,
+   "value": 5.33,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 3,
+   "player": "Ja Morant",
+   "team": "POR",
+   "position": "PG",
+   "salary": 7500,
+   "avg_min": 31.1,
+   "exp_min": 33.2,
+   "proj": 39.4,
+   "floor": 25.5,
+   "ceil": 53.5,
+   "value": 5.26,
+   "status": null,
+   "starter": true,
+   "flags": []
+  },
+  {
+   "rank": 4,
+   "player": "Goga Bitadze",
+   "team": "ORL",
+   "position": "C",
+   "salary": 4900,
+   "avg_min": 26.6,
+   "exp_min": 28.9,
+   "proj": 25.7,
+   "floor": 13.0,
+   "ceil": 39.1,
+   "value": 5.24,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 5,
+   "player": "Ziaire Williams",
+   "team": "LAL",
+   "position": "SG/SF",
+   "salary": 3600,
+   "avg_min": 19.4,
+   "exp_min": 22.4,
+   "proj": 18.5,
+   "floor": 7.8,
+   "ceil": 30.5,
+   "value": 5.14,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 6,
+   "player": "Coby White",
+   "team": "CHA",
+   "position": "PG",
+   "salary": 6600,
+   "avg_min": 30.0,
+   "exp_min": 29.4,
+   "proj": 33.9,
+   "floor": 19.9,
+   "ceil": 48.0,
+   "value": 5.13,
+   "status": null,
+   "starter": true,
+   "flags": []
+  },
+  {
+   "rank": 7,
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "position": "PG/SF",
+   "salary": 10900,
+   "avg_min": 37.1,
+   "exp_min": 38.0,
+   "proj": 55.5,
+   "floor": 38.8,
+   "ceil": 70.2,
+   "value": 5.1,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 8,
+   "player": "Jake LaRavia",
+   "team": "LAL",
+   "position": "SF/PF",
+   "salary": 4300,
+   "avg_min": 27.7,
+   "exp_min": 30.1,
+   "proj": 21.6,
+   "floor": 8.9,
+   "ceil": 35.0,
+   "value": 5.02,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 9,
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "position": "PG",
+   "salary": 8300,
+   "avg_min": 35.8,
+   "exp_min": 35.6,
+   "proj": 41.6,
+   "floor": 24.8,
+   "ceil": 56.2,
+   "value": 5.01,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 10,
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "position": "C",
+   "salary": 3200,
+   "avg_min": 17.1,
+   "exp_min": 18.5,
+   "proj": 16.0,
+   "floor": 5.3,
+   "ceil": 28.0,
+   "value": 5.0,
+   "status": null,
+   "starter": false,
+   "flags": []
+  }
+ ],
+ "board_changed_at": "2026-12-19T19:54:48-05:00",
+ "pending": [
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 30.1,
+   "salary": 7600
+  },
+  {
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "status": "Questionable",
+   "avg_min": 30.0,
+   "salary": 5600
+  },
+  {
+   "player": "Norman Powell",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 29.1,
+   "salary": 6500
+  },
+  {
+   "player": "Tre Jones",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 21.8,
+   "salary": 5600
+  },
+  {
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 19.0,
+   "salary": 4000
+  }
+ ],
+ "swing": {
+  "applies": true,
+  "rows": [
+   {
+    "rank": 1,
+    "player": "Dailyn Swain",
+    "team": "CHI",
+    "salary": 3000,
+    "proj": 20.7,
+    "value": 6.89
+   },
+   {
+    "rank": 2,
+    "player": "Jordan Hawkins",
+    "team": "CHI",
+    "salary": 3000,
+    "proj": 20.5,
+    "value": 6.85
+   },
+   {
+    "rank": 3,
+    "player": "Grayson Allen",
+    "team": "CHA",
+    "salary": 4900,
+    "proj": 27.2,
+    "value": 5.55
+   },
+   {
+    "rank": 4,
+    "player": "Santi Aldama",
+    "team": "DAL",
+    "salary": 4000,
+    "proj": 21.3,
+    "value": 5.33
+   },
+   {
+    "rank": 5,
+    "player": "Ja Morant",
+    "team": "POR",
+    "salary": 7500,
+    "proj": 39.4,
+    "value": 5.26
+   },
+   {
+    "rank": 6,
+    "player": "Goga Bitadze",
+    "team": "ORL",
+    "salary": 4900,
+    "proj": 25.7,
+    "value": 5.24
+   },
+   {
+    "rank": 7,
+    "player": "Ziaire Williams",
+    "team": "LAL",
+    "salary": 3600,
+    "proj": 18.5,
+    "value": 5.14
+   },
+   {
+    "rank": 8,
+    "player": "Coby White",
+    "team": "CHA",
+    "salary": 6600,
+    "proj": 33.9,
+    "value": 5.13
+   },
+   {
+    "rank": 9,
+    "player": "Cooper Flagg",
+    "team": "DAL",
+    "salary": 10900,
+    "proj": 55.5,
+    "value": 5.1
+   },
+   {
+    "rank": 10,
+    "player": "Jake LaRavia",
+    "team": "LAL",
+    "salary": 4300,
+    "proj": 21.6,
+    "value": 5.02
+   }
+  ],
+  "leaves": [
+   "Jamal Murray",
+   "Ryan Kalkbrenner"
+  ],
+  "enters": [
+   "Dailyn Swain",
+   "Jordan Hawkins"
+  ]
+ },
+ "disagree": [
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 7600,
+   "avg_min": 30.1,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "salary": 5600,
+   "avg_min": 30.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6500,
+   "avg_min": 29.1,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "avg_min": 25.9,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Tre Jones",
+   "team": "CHI",
+   "salary": 5600,
+   "avg_min": 21.8,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 4100,
+   "avg_min": 21.3,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "avg_min": 19.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3400,
+   "avg_min": 14.5,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Sergio de Larrea",
+   "team": "DAL",
+   "salary": 3800,
+   "avg_min": 11.8,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  }
+ ],
+ "sources": [
+  "DraftKings",
+  "ESPN"
+ ]
+}

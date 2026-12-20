@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T20:30:26-05:00",
+ "generated_at": "2026-12-20T00:03:01-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
   "draftkings": "2026-12-19T17:52:22-05:00",
-  "espn": "2026-12-19T19:54:48-05:00"
+  "espn": "2026-12-19T20:51:12-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "POR @ CHA",
@@ -35,7 +35,7 @@
    "away": "LAL",
    "home": "DEN",
    "tip": "2026-12-19T21:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
