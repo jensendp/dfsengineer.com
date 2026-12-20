@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T17:51:47-05:00",
+ "generated_at": "2026-12-20T18:32:32-05:00",
  "slate_date": "2026-12-20",
  "draft_group_id": 158617,
  "as_of": {
-  "draftkings": "2026-12-20T17:31:12-05:00",
-  "espn": "2026-12-20T17:31:16-05:00"
+  "draftkings": "2026-12-20T17:51:48-05:00",
+  "espn": "2026-12-20T17:51:52-05:00"
  },
  "final": false,
  "games": [
@@ -14,14 +14,14 @@
    "away": "UTA",
    "home": "CLE",
    "tip": "2026-12-20T18:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAC @ MIA",
    "away": "SAC",
    "home": "MIA",
    "tip": "2026-12-20T18:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "OKC @ ATL",
@@ -53,6 +53,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-20T17:51:52-05:00",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 3300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-20T17:51:48-05:00",
+   "player": "Trendon Watford",
+   "team": "NOP",
+   "salary": 3100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-20T17:51:48-05:00",
+   "player": "Jaylin Williams",
+   "team": "OKC",
+   "salary": 4000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-20T17:31:12-05:00",
    "player": "Andrew Wiggins",
@@ -124,7 +151,7 @@
    "salary": 6200,
    "avg_min": 30.9,
    "spread": {
-    "teammates": 6,
+    "teammates": 5,
     "min_gain": 1.6,
     "max_gain": 1.7
    },
@@ -260,7 +287,7 @@
      "exp_min": 22.2,
      "proj": 17.1,
      "value": 4.27,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Bobby Portis",
@@ -269,7 +296,7 @@
      "exp_min": 14.6,
      "proj": 14.5,
      "value": 4.02,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -319,7 +346,7 @@
    "ceil": 45.9,
    "value": 5.88,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -351,7 +378,7 @@
    "ceil": 37.7,
    "value": 5.65,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -388,6 +415,22 @@
   },
   {
    "rank": 6,
+   "player": "Jeremiah Fears",
+   "team": "NOP",
+   "position": "PG",
+   "salary": 6000,
+   "avg_min": 30.1,
+   "exp_min": 30.3,
+   "proj": 31.4,
+   "floor": 17.4,
+   "ceil": 45.5,
+   "value": 5.24,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
    "player": "Kenrich Williams",
    "team": "OKC",
    "position": "SF/PF",
@@ -403,7 +446,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Victor Wembanyama",
    "team": "SAS",
    "position": "C",
@@ -419,7 +462,23 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "player": "Jalen Green",
+   "team": "NOP",
+   "position": "PG/SG",
+   "salary": 5300,
+   "avg_min": 28.6,
+   "exp_min": 30.4,
+   "proj": 27.4,
+   "floor": 14.7,
+   "ceil": 40.8,
+   "value": 5.17,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 10,
    "player": "Aday Mara",
    "team": "OKC",
    "position": "PF/C",
@@ -433,41 +492,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Sam Merrill",
-   "team": "CLE",
-   "position": "SG/SF",
-   "salary": 3900,
-   "avg_min": 26.0,
-   "exp_min": 27.9,
-   "proj": 20.0,
-   "floor": 7.3,
-   "ceil": 33.4,
-   "value": 5.13,
-   "status": null,
-   "starter": true,
-   "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "position": "PG/SG",
-   "salary": 5900,
-   "avg_min": 26.2,
-   "exp_min": 28.3,
-   "proj": 30.2,
-   "floor": 16.2,
-   "ceil": 44.4,
-   "value": 5.12,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-20T09:01:39-05:00",
+ "board_changed_at": "2026-12-20T17:51:52-05:00",
  "pending": [
   {
    "player": "Stephen Curry",
@@ -496,27 +523,6 @@
    "status": "Questionable",
    "avg_min": 21.9,
    "salary": 4200
-  },
-  {
-   "player": "Bryce McGowens",
-   "team": "NOP",
-   "status": "Questionable",
-   "avg_min": 18.5,
-   "salary": 3300
-  },
-  {
-   "player": "Jaylin Williams",
-   "team": "OKC",
-   "status": "Questionable",
-   "avg_min": 17.5,
-   "salary": 4000
-  },
-  {
-   "player": "Trendon Watford",
-   "team": "NOP",
-   "status": "Questionable",
-   "avg_min": 16.9,
-   "salary": 3100
   }
  ],
  "swing": {
@@ -604,13 +610,11 @@
    }
   ],
   "leaves": [
-   "Aday Mara",
-   "Sam Merrill",
-   "Brayden Burries"
+   "Jalen Green",
+   "Aday Mara"
   ],
   "enters": [
    "Brandon Williams",
-   "Jeremiah Fears",
    "Charles Bassey"
   ]
  },
@@ -632,15 +636,6 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
-  },
-  {
-   "player": "Bryce McGowens",
-   "team": "NOP",
-   "salary": 3300,
-   "avg_min": 18.5,
-   "draftkings": null,
-   "espn": "Questionable",
-   "counted_as": "Questionable"
   }
  ],
  "sources": [
