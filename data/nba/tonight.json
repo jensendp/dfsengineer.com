@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T18:32:57-05:00",
+ "generated_at": "2026-12-19T19:34:07-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
   "draftkings": "2026-12-19T17:52:22-05:00",
-  "espn": "2026-12-19T17:52:25-05:00"
+  "espn": "2026-12-19T18:53:34-05:00"
  },
  "final": false,
  "games": [
@@ -21,7 +21,7 @@
    "away": "ORL",
    "home": "ATL",
    "tip": "2026-12-19T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CHI @ DAL",
@@ -39,6 +39,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-19T18:53:34-05:00",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-19T18:53:34-05:00",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-19T17:31:55-05:00",
    "player": "Jrue Holiday",
@@ -221,6 +239,37 @@
      "exp_min": 20.6,
      "proj": 17.0,
      "value": 4.72,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "avg_min": 25.9,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Nic Claxton",
+     "salary": 4400,
+     "avg_min": 21.0,
+     "exp_min": 20.9,
+     "proj": 18.5,
+     "value": 4.21,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jordan Hawkins",
+     "salary": 3000,
+     "avg_min": 16.9,
+     "exp_min": 16.7,
+     "proj": 14.5,
+     "value": 4.83,
      "confirmed_starter": null
     }
    ]
@@ -443,13 +492,6 @@
    "salary": 6500
   },
   {
-   "player": "Jalen Smith",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 25.9,
-   "salary": 6100
-  },
-  {
    "player": "Tre Jones",
    "team": "CHI",
    "status": "Questionable",
@@ -469,13 +511,6 @@
    "status": "Questionable",
    "avg_min": 19.0,
    "salary": 4000
-  },
-  {
-   "player": "Noa Essengue",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 14.5,
-   "salary": 3400
   }
  ],
  "swing": {
@@ -576,6 +611,51 @@
   ]
  },
  "disagree": [
+  {
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "salary": 5600,
+   "avg_min": 30.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Norman Powell",
+   "team": "CHI",
+   "salary": 6500,
+   "avg_min": 29.1,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "salary": 6100,
+   "avg_min": 25.9,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Tre Jones",
+   "team": "CHI",
+   "salary": 5600,
+   "avg_min": 21.8,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3400,
+   "avg_min": 14.5,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
   {
    "player": "Sergio de Larrea",
    "team": "DAL",
