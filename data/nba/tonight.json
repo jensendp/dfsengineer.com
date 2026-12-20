@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T13:30:40-05:00",
+ "generated_at": "2026-12-20T14:31:33-05:00",
  "slate_date": "2026-12-20",
  "draft_group_id": 158617,
  "as_of": {
-  "draftkings": "2026-12-20T13:05:15-05:00",
-  "espn": "2026-12-20T13:05:19-05:00"
+  "draftkings": "2026-12-20T13:30:42-05:00",
+  "espn": "2026-12-20T13:30:45-05:00"
  },
  "final": false,
  "games": [
@@ -53,6 +53,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-20T13:30:42-05:00",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-20T13:05:19-05:00",
    "player": "Davion Mitchell",
@@ -516,15 +525,6 @@
    "avg_min": 20.3,
    "draftkings": "Questionable",
    "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "salary": 4100,
-   "avg_min": 20.1,
-   "draftkings": "Out",
-   "espn": "Questionable",
    "counted_as": "Out"
   },
   {
