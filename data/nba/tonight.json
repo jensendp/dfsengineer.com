@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T13:04:58-05:00",
+ "generated_at": "2026-12-21T14:05:38-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
-  "draftkings": "2026-12-21T12:04:20-05:00",
-  "espn": "2026-12-21T12:04:23-05:00"
+  "draftkings": "2026-12-21T13:05:01-05:00",
+  "espn": "2026-12-21T13:05:04-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,51 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T13:05:01-05:00",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 12200,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-21T13:05:01-05:00",
+   "player": "Rayan Rupert",
+   "team": "PHI",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-21T13:05:01-05:00",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "salary": 4700,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-21T13:05:01-05:00",
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "salary": 5000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-21T13:05:01-05:00",
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "salary": 5700,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-21T12:04:23-05:00",
    "player": "AJ Johnson",
@@ -173,6 +218,99 @@
    ]
   },
   {
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 12200,
+   "avg_min": 34.2,
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.6,
+    "max_gain": 4.3
+   },
+   "absorbers": [
+    {
+     "player": "Carter Bryant",
+     "salary": 3900,
+     "avg_min": 23.7,
+     "exp_min": 27.0,
+     "proj": 17.7,
+     "value": 4.53,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Luke Kornet",
+     "salary": 3700,
+     "avg_min": 15.0,
+     "exp_min": 16.7,
+     "proj": 12.5,
+     "value": 3.39,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "salary": 5700,
+   "avg_min": 33.4,
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.6,
+    "max_gain": 4.3
+   },
+   "absorbers": [
+    {
+     "player": "Carter Bryant",
+     "salary": 3900,
+     "avg_min": 23.7,
+     "exp_min": 27.0,
+     "proj": 17.7,
+     "value": 4.53,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Luke Kornet",
+     "salary": 3700,
+     "avg_min": 15.0,
+     "exp_min": 16.7,
+     "proj": 12.5,
+     "value": 3.39,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "salary": 5000,
+   "avg_min": 32.9,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Precious Achiuwa",
+     "salary": 4900,
+     "avg_min": 24.2,
+     "exp_min": 27.3,
+     "proj": 26.3,
+     "value": 5.36,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Maxime Raynaud",
+     "salary": 4200,
+     "avg_min": 21.7,
+     "exp_min": 16.8,
+     "proj": 17.1,
+     "value": 4.06,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Joel Embiid",
    "team": "PHI",
    "salary": 8300,
@@ -233,6 +371,37 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Rayan Rupert",
+   "team": "PHI",
+   "salary": 3000,
+   "avg_min": 24.5,
+   "spread": {
+    "teammates": 7,
+    "min_gain": 1.7,
+    "max_gain": 1.7
+   },
+   "absorbers": [
+    {
+     "player": "Dean Wade",
+     "salary": 3600,
+     "avg_min": 26.2,
+     "exp_min": 27.5,
+     "proj": 15.8,
+     "value": 4.39,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "salary": 3500,
+     "avg_min": 24.9,
+     "exp_min": 24.2,
+     "proj": 14.4,
+     "value": 4.12,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
@@ -243,11 +412,11 @@
    "position": "PF",
    "salary": 4100,
    "avg_min": 29.8,
-   "exp_min": 23.9,
-   "proj": 24.8,
-   "floor": 12.1,
-   "ceil": 38.2,
-   "value": 6.04,
+   "exp_min": 25.0,
+   "proj": 26.3,
+   "floor": 13.6,
+   "ceil": 39.7,
+   "value": 6.41,
    "status": null,
    "starter": null,
    "flags": []
@@ -407,13 +576,6 @@
    "salary": 7400
   },
   {
-   "player": "Keegan Murray",
-   "team": "SAC",
-   "status": "Questionable",
-   "avg_min": 32.9,
-   "salary": 5000
-  },
-  {
    "player": "Jrue Holiday",
    "team": "POR",
    "status": "Questionable",
@@ -428,18 +590,18 @@
    "salary": 5600
   },
   {
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "status": "Questionable",
+   "avg_min": 26.2,
+   "salary": 4700
+  },
+  {
    "player": "Bones Hyland",
    "team": "MIN",
    "status": "Questionable",
    "avg_min": 24.7,
    "salary": 6300
-  },
-  {
-   "player": "Rayan Rupert",
-   "team": "PHI",
-   "status": "Questionable",
-   "avg_min": 24.5,
-   "salary": 3000
   },
   {
    "player": "Andrew Wiggins",
@@ -485,8 +647,8 @@
     "player": "Tobias Harris",
     "team": "SAS",
     "salary": 4100,
-    "proj": 24.8,
-    "value": 6.04
+    "proj": 26.3,
+    "value": 6.41
    },
    {
     "rank": 2,
@@ -569,6 +731,24 @@
   ]
  },
  "disagree": [
+  {
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "salary": 12200,
+   "avg_min": 34.2,
+   "draftkings": "Out",
+   "espn": null,
+   "counted_as": "Out"
+  },
+  {
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "salary": 5700,
+   "avg_min": 33.4,
+   "draftkings": "Out",
+   "espn": null,
+   "counted_as": "Out"
+  },
   {
    "player": "Cameron Boozer",
    "team": "MEM",
