@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T00:03:01-05:00",
+ "generated_at": "2026-12-20T19:03:44-05:00",
  "slate_date": "2026-12-19",
  "draft_group_id": 158408,
  "as_of": {
@@ -508,7 +508,7 @@
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-19T19:54:48-05:00",
+ "board_changed_at": "2026-12-19T20:51:12-05:00",
  "pending": [
   {
    "player": "Josh Giddey",
