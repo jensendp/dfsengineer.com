@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T18:03:52-05:00",
+ "generated_at": "2026-12-21T18:34:31-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
-  "draftkings": "2026-12-21T17:33:13-05:00",
-  "espn": "2026-12-21T17:33:17-05:00"
+  "draftkings": "2026-12-21T18:03:53-05:00",
+  "espn": "2026-12-21T18:03:57-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T18:03:57-05:00",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T18:03:57-05:00",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 4700,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T18:03:57-05:00",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "salary": 5700,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T18:03:57-05:00",
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 3500,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-21T17:07:46-05:00",
    "player": "Day'Ron Sharpe",
@@ -928,25 +964,11 @@
    "salary": 7300
   },
   {
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "status": "Questionable",
-   "avg_min": 31.2,
-   "salary": 5700
-  },
-  {
    "player": "Peyton Watson",
    "team": "CLE",
    "status": "Questionable",
    "avg_min": 26.2,
    "salary": 4700
-  },
-  {
-   "player": "Andrew Wiggins",
-   "team": "MIA",
-   "status": "Questionable",
-   "avg_min": 20.7,
-   "salary": 3500
   },
   {
    "player": "Egor Demin",
@@ -963,13 +985,6 @@
    "salary": 4000
   },
   {
-   "player": "Nic Claxton",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 20.3,
-   "salary": 4700
-  },
-  {
    "player": "Dominick Barlow",
    "team": "PHI",
    "status": "Questionable",
@@ -982,13 +997,6 @@
    "status": "Questionable",
    "avg_min": 16.9,
    "salary": 3100
-  },
-  {
-   "player": "Noa Essengue",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 14.5,
-   "salary": 3300
   }
  ],
  "swing": {
@@ -1020,14 +1028,6 @@
    },
    {
     "rank": 4,
-    "player": "Robert Williams",
-    "team": "POR",
-    "salary": 3900,
-    "proj": 22.0,
-    "value": 5.64
-   },
-   {
-    "rank": 5,
     "player": "Moritz Wagner",
     "team": "BKN",
     "salary": 3400,
@@ -1035,7 +1035,7 @@
     "value": 5.6
    },
    {
-    "rank": 6,
+    "rank": 5,
     "player": "Grayson Allen",
     "team": "CHA",
     "salary": 5100,
@@ -1043,7 +1043,7 @@
     "value": 5.58
    },
    {
-    "rank": 7,
+    "rank": 6,
     "player": "Cormac Ryan",
     "team": "MIL",
     "salary": 3000,
@@ -1051,15 +1051,7 @@
     "value": 5.57
    },
    {
-    "rank": 8,
-    "player": "Ja Morant",
-    "team": "POR",
-    "salary": 7700,
-    "proj": 42.7,
-    "value": 5.54
-   },
-   {
-    "rank": 9,
+    "rank": 7,
     "player": "LeBron James",
     "team": "PHI",
     "salary": 7300,
@@ -1067,21 +1059,35 @@
     "value": 5.43
    },
    {
-    "rank": 10,
+    "rank": 8,
     "player": "Danny Wolf",
     "team": "BKN",
     "salary": 4500,
     "proj": 24.4,
     "value": 5.43
+   },
+   {
+    "rank": 9,
+    "player": "Coby White",
+    "team": "CHA",
+    "salary": 6500,
+    "proj": 35.2,
+    "value": 5.42
+   },
+   {
+    "rank": 10,
+    "player": "Bam Adebayo",
+    "team": "MIA",
+    "salary": 7700,
+    "proj": 41.6,
+    "value": 5.4
    }
   ],
   "leaves": [
-   "Egor Demin",
-   "Coby White"
+   "Egor Demin"
   ],
   "enters": [
-   "Robert Williams",
-   "Ja Morant"
+   "Bam Adebayo"
   ]
  },
  "disagree": [
@@ -1113,10 +1119,10 @@
    "counted_as": "Out"
   },
   {
-   "player": "Andrew Wiggins",
-   "team": "MIA",
-   "salary": 3500,
-   "avg_min": 20.7,
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "salary": 3900,
+   "avg_min": 18.5,
    "draftkings": null,
    "espn": "Questionable",
    "counted_as": "Questionable"
