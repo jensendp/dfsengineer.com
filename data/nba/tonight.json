@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T10:03:06-05:00",
+ "generated_at": "2026-12-21T12:04:19-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
-  "draftkings": "2026-12-21T09:01:53-05:00",
-  "espn": "2026-12-21T09:01:56-05:00"
+  "draftkings": "2026-12-21T11:03:43-05:00",
+  "espn": "2026-12-21T11:03:47-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,60 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7400,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Trendon Watford",
+   "team": "NOP",
+   "salary": 3100,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "salary": 5000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "salary": 5600,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 3600,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T11:03:47-05:00",
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 3500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-21T09:01:56-05:00",
    "player": "Tobias Harris",
@@ -337,11 +391,32 @@
  "board_changed_at": "2026-12-21T09:01:56-05:00",
  "pending": [
   {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "status": "Questionable",
+   "avg_min": 33.1,
+   "salary": 7400
+  },
+  {
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "status": "Questionable",
+   "avg_min": 32.9,
+   "salary": 5000
+  },
+  {
    "player": "Jrue Holiday",
    "team": "POR",
    "status": "Questionable",
    "avg_min": 31.2,
    "salary": 5700
+  },
+  {
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "status": "Questionable",
+   "avg_min": 28.9,
+   "salary": 5600
   },
   {
    "player": "Bones Hyland",
@@ -358,6 +433,13 @@
    "salary": 3000
   },
   {
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "status": "Questionable",
+   "avg_min": 20.7,
+   "salary": 3500
+  },
+  {
    "player": "Nic Claxton",
    "team": "CHI",
    "status": "Questionable",
@@ -370,6 +452,13 @@
    "status": "Questionable",
    "avg_min": 18.5,
    "salary": 3900
+  },
+  {
+   "player": "Trendon Watford",
+   "team": "NOP",
+   "status": "Questionable",
+   "avg_min": 16.9,
+   "salary": 3100
   },
   {
    "player": "Noa Essengue",
@@ -472,10 +561,46 @@
  },
  "disagree": [
   {
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "salary": 8400,
+   "avg_min": 30.6,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "salary": 5100,
+   "avg_min": 27.5,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "salary": 5400,
+   "avg_min": 27.4,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
    "player": "Terrence Shannon Jr.",
    "team": "MIN",
    "salary": 5900,
    "avg_min": 27.0,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4000,
+   "avg_min": 20.1,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
