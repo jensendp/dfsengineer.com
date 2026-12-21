@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T16:07:05-05:00",
+ "generated_at": "2026-12-21T17:33:12-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
-  "draftkings": "2026-12-21T15:06:20-05:00",
-  "espn": "2026-12-21T15:06:25-05:00"
+  "draftkings": "2026-12-21T17:07:46-05:00",
+  "espn": "2026-12-21T17:07:50-05:00"
  },
  "final": false,
  "games": [
@@ -67,6 +67,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T17:07:46-05:00",
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "salary": 6300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-21T15:06:25-05:00",
    "player": "Nate Ament",
@@ -381,26 +390,26 @@
    "avg_min": 33.8,
    "spread": {
     "teammates": 12,
-    "min_gain": 1.6,
-    "max_gain": 4.3
+    "min_gain": 3.0,
+    "max_gain": 13.1
    },
    "absorbers": [
     {
      "player": "Noah Clowney",
      "salary": 4300,
      "avg_min": 25.1,
-     "exp_min": 23.5,
-     "proj": 17.4,
-     "value": 4.04,
+     "exp_min": 24.9,
+     "proj": 18.7,
+     "value": 4.34,
      "confirmed_starter": null
     },
     {
      "player": "Ben Saraf",
      "salary": 3000,
      "avg_min": 23.5,
-     "exp_min": 20.2,
-     "proj": 16.6,
-     "value": 5.53,
+     "exp_min": 21.6,
+     "proj": 18.0,
+     "value": 6.01,
      "confirmed_starter": null
     }
    ]
@@ -536,26 +545,57 @@
    "avg_min": 30.5,
    "spread": {
     "teammates": 12,
-    "min_gain": 1.6,
-    "max_gain": 4.3
+    "min_gain": 3.0,
+    "max_gain": 13.1
    },
    "absorbers": [
     {
      "player": "Noah Clowney",
      "salary": 4300,
      "avg_min": 25.1,
-     "exp_min": 23.5,
-     "proj": 17.4,
-     "value": 4.04,
+     "exp_min": 24.9,
+     "proj": 18.7,
+     "value": 4.34,
      "confirmed_starter": null
     },
     {
      "player": "Ben Saraf",
      "salary": 3000,
      "avg_min": 23.5,
-     "exp_min": 20.2,
-     "proj": 16.6,
-     "value": 5.53,
+     "exp_min": 21.6,
+     "proj": 18.0,
+     "value": 6.01,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "salary": 6300,
+   "avg_min": 28.9,
+   "spread": {
+    "teammates": 12,
+    "min_gain": 3.0,
+    "max_gain": 13.1
+   },
+   "absorbers": [
+    {
+     "player": "Noah Clowney",
+     "salary": 4300,
+     "avg_min": 25.1,
+     "exp_min": 24.9,
+     "proj": 18.7,
+     "value": 4.34,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Ben Saraf",
+     "salary": 3000,
+     "avg_min": 23.5,
+     "exp_min": 21.6,
+     "proj": 18.0,
+     "value": 6.01,
      "confirmed_starter": null
     }
    ]
@@ -740,17 +780,65 @@
    "position": "PG/SG",
    "salary": 3500,
    "avg_min": 20.4,
-   "exp_min": 23.8,
-   "proj": 20.8,
-   "floor": 8.1,
-   "ceil": 34.1,
-   "value": 5.93,
+   "exp_min": 25.2,
+   "proj": 22.3,
+   "floor": 9.6,
+   "ceil": 35.7,
+   "value": 6.37,
    "status": "Questionable",
    "starter": null,
    "flags": []
   },
   {
    "rank": 3,
+   "player": "Jordan Poole",
+   "team": "BKN",
+   "position": "PG/SG",
+   "salary": 3700,
+   "avg_min": 18.3,
+   "exp_min": 25.4,
+   "proj": 23.0,
+   "floor": 10.3,
+   "ceil": 36.3,
+   "value": 6.21,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 4,
+   "player": "Grant Nelson",
+   "team": "BKN",
+   "position": "C",
+   "salary": 3100,
+   "avg_min": 16.1,
+   "exp_min": 21.4,
+   "proj": 18.7,
+   "floor": 8.1,
+   "ceil": 30.7,
+   "value": 6.05,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 5,
+   "player": "Moritz Wagner",
+   "team": "BKN",
+   "position": "C",
+   "salary": 3400,
+   "avg_min": 14.2,
+   "exp_min": 19.4,
+   "proj": 19.0,
+   "floor": 8.4,
+   "ceil": 31.0,
+   "value": 5.6,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 6,
    "player": "Grayson Allen",
    "team": "CHA",
    "position": "SG/SF",
@@ -766,7 +854,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 7,
    "player": "Cormac Ryan",
    "team": "MIL",
    "position": "PG",
@@ -782,7 +870,23 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 8,
+   "player": "Danny Wolf",
+   "team": "BKN",
+   "position": "SF/PF",
+   "salary": 4500,
+   "avg_min": 25.5,
+   "exp_min": 26.8,
+   "proj": 24.4,
+   "floor": 11.7,
+   "ceil": 37.8,
+   "value": 5.43,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 9,
    "player": "Coby White",
    "team": "CHA",
    "position": "PG",
@@ -798,7 +902,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 10,
    "player": "LeBron James",
    "team": "PHI",
    "position": "PF",
@@ -812,73 +916,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 7,
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "position": "C",
-   "salary": 7700,
-   "avg_min": 34.0,
-   "exp_min": 33.9,
-   "proj": 41.6,
-   "floor": 24.8,
-   "ceil": 56.2,
-   "value": 5.4,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 8,
-   "player": "Naz Reid",
-   "team": "CHA",
-   "position": "PF/C",
-   "salary": 6800,
-   "avg_min": 35.1,
-   "exp_min": 36.2,
-   "proj": 36.7,
-   "floor": 22.7,
-   "ceil": 50.7,
-   "value": 5.39,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Precious Achiuwa",
-   "team": "SAC",
-   "position": "PF/C",
-   "salary": 4900,
-   "avg_min": 24.2,
-   "exp_min": 27.3,
-   "proj": 26.3,
-   "floor": 13.6,
-   "ceil": 39.6,
-   "value": 5.36,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Julius Randle",
-   "team": "BKN",
-   "position": "PF",
-   "salary": 7600,
-   "avg_min": 35.7,
-   "exp_min": 36.8,
-   "proj": 40.7,
-   "floor": 23.9,
-   "ceil": 55.3,
-   "value": 5.35,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-21T14:05:43-05:00",
+ "board_changed_at": "2026-12-21T17:07:50-05:00",
  "pending": [
   {
    "player": "Michael Porter Jr.",
@@ -893,13 +933,6 @@
    "status": "Questionable",
    "avg_min": 31.2,
    "salary": 5700
-  },
-  {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "status": "Questionable",
-   "avg_min": 28.9,
-   "salary": 6300
   },
   {
    "player": "Peyton Watson",
@@ -1044,19 +1077,11 @@
   ],
   "leaves": [
    "Egor Demin",
-   "Coby White",
-   "Bam Adebayo",
-   "Naz Reid",
-   "Precious Achiuwa",
-   "Julius Randle"
+   "Coby White"
   ],
   "enters": [
-   "Jordan Poole",
-   "Grant Nelson",
    "Robert Williams",
-   "Moritz Wagner",
-   "Ja Morant",
-   "Danny Wolf"
+   "Ja Morant"
   ]
  },
  "disagree": [
