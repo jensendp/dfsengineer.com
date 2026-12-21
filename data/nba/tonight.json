@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T19:34:27-05:00",
+ "generated_at": "2026-12-20T22:02:04-05:00",
  "slate_date": "2026-12-20",
  "draft_group_id": 158617,
  "as_of": {
   "draftkings": "2026-12-20T17:51:48-05:00",
-  "espn": "2026-12-20T18:53:15-05:00"
+  "espn": "2026-12-20T19:50:12-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "UTA @ CLE",
@@ -42,17 +42,53 @@
    "away": "DET",
    "home": "BOS",
    "tip": "2026-12-20T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "GSW @ MIL",
    "away": "GSW",
    "home": "MIL",
    "tip": "2026-12-20T20:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-20T19:34:32-05:00",
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-20T19:34:32-05:00",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5100,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-20T19:34:32-05:00",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-20T19:34:32-05:00",
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-20T18:53:15-05:00",
    "player": "Tyler Herro",
@@ -163,6 +199,37 @@
   }
  ],
  "minutes": [
+  {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "salary": 7500,
+   "avg_min": 33.1,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Cormac Ryan",
+     "salary": 3100,
+     "avg_min": 26.3,
+     "exp_min": 18.5,
+     "proj": 17.7,
+     "value": 5.72,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Brayden Burries",
+     "salary": 5900,
+     "avg_min": 26.2,
+     "exp_min": 28.3,
+     "proj": 30.2,
+     "value": 5.12,
+     "confirmed_starter": null
+    }
+   ]
+  },
   {
    "player": "Ajay Mitchell",
    "team": "OKC",
@@ -283,6 +350,37 @@
      "exp_min": 16.5,
      "proj": 15.5,
      "value": 4.57,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "avg_min": 25.0,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Georges Niang",
+     "salary": 3400,
+     "avg_min": 17.8,
+     "exp_min": 15.2,
+     "proj": 10.5,
+     "value": 3.08,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Will Richard",
+     "salary": 3500,
+     "avg_min": 16.5,
+     "exp_min": 14.6,
+     "proj": 9.4,
+     "value": 2.69,
      "confirmed_starter": null
     }
    ]
@@ -546,13 +644,6 @@
  "board_changed_at": "2026-12-20T18:53:15-05:00",
  "pending": [
   {
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 33.1,
-   "salary": 7500
-  },
-  {
    "player": "Stephen Curry",
    "team": "GSW",
    "status": "Questionable",
@@ -560,11 +651,11 @@
    "salary": 8500
   },
   {
-   "player": "De'Anthony Melton",
-   "team": "GSW",
+   "player": "Paul Reed",
+   "team": "DET",
    "status": "Questionable",
-   "avg_min": 25.0,
-   "salary": 5200
+   "avg_min": 23.2,
+   "salary": 5100
   },
   {
    "player": "Gui Santos",
@@ -572,6 +663,13 @@
    "status": "Questionable",
    "avg_min": 21.9,
    "salary": 4200
+  },
+  {
+   "player": "Javonte Green",
+   "team": "DET",
+   "status": "Questionable",
+   "avg_min": 20.3,
+   "salary": 4000
   }
  ],
  "swing": {
@@ -674,8 +772,26 @@
    "salary": 7500,
    "avg_min": 33.1,
    "draftkings": null,
-   "espn": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8500,
+   "avg_min": 27.9,
+   "draftkings": "Questionable",
+   "espn": null,
    "counted_as": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "avg_min": 25.0,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
   },
   {
    "player": "Neemias Queta",
@@ -692,8 +808,17 @@
    "salary": 5100,
    "avg_min": 23.2,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Gui Santos",
+   "team": "GSW",
+   "salary": 4200,
+   "avg_min": 21.9,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Javonte Green",
@@ -701,8 +826,8 @@
    "salary": 4000,
    "avg_min": 20.3,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
