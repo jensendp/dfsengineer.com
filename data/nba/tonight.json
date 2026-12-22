@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T19:31:52-05:00",
+ "generated_at": "2026-12-21T22:35:06-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
   "draftkings": "2026-12-21T18:50:08-05:00",
-  "espn": "2026-12-21T19:21:22-05:00"
+  "espn": "2026-12-21T19:52:34-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "PHI @ CHA",
@@ -49,24 +49,33 @@
    "away": "PHX",
    "home": "MIN",
    "tip": "2026-12-21T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MEM @ NOP",
    "away": "MEM",
    "home": "NOP",
    "tip": "2026-12-21T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIL @ SAS",
    "away": "MIL",
    "home": "SAS",
    "tip": "2026-12-21T20:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T19:31:57-05:00",
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "salary": 8400,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-21T18:50:12-05:00",
    "player": "Terrence Shannon Jr.",
@@ -1022,6 +1031,13 @@
    "salary": 7300
   },
   {
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "status": "Questionable",
+   "avg_min": 30.6,
+   "salary": 8400
+  },
+  {
    "player": "Egor Demin",
    "team": "BKN",
    "status": "Questionable",
@@ -1136,19 +1152,46 @@
  },
  "disagree": [
   {
+   "player": "Michael Porter Jr.",
+   "team": "NOP",
+   "salary": 7300,
+   "avg_min": 34.9,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Cameron Boozer",
    "team": "MEM",
    "salary": 8400,
    "avg_min": 30.6,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Egor Demin",
    "team": "BKN",
    "salary": 3500,
    "avg_min": 20.4,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "salary": 4000,
+   "avg_min": 20.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Trendon Watford",
+   "team": "NOP",
+   "salary": 3100,
+   "avg_min": 16.9,
    "draftkings": "Questionable",
    "espn": null,
    "counted_as": "Questionable"
