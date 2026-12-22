@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T19:00:39-05:00",
+ "generated_at": "2026-12-21T19:31:52-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
   "draftkings": "2026-12-21T18:50:08-05:00",
-  "espn": "2026-12-21T18:50:12-05:00"
+  "espn": "2026-12-21T19:21:22-05:00"
  },
  "final": false,
  "games": [
@@ -35,14 +35,14 @@
    "away": "POR",
    "home": "BKN",
    "tip": "2026-12-21T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CHI @ MIA",
    "away": "CHI",
    "home": "MIA",
    "tip": "2026-12-21T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHX @ MIN",
@@ -1143,6 +1143,15 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Egor Demin",
+   "team": "BKN",
+   "salary": 3500,
+   "avg_min": 20.4,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
