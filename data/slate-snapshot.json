@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T13:54:04.000744+00:00",
+  "generated_at": "2026-12-22T15:53:08.397855+00:00",
   "scope_note": "Game-level market facts only (matchups, Vegas lines) \u2014 never player-level data. Safe to show for the current/upcoming slate, unlike the retrospective-only content-grounding export.",
   "slate": {
     "season": 2026,
-    "week": 15,
-    "slate_name": "Week 15 Main Slate",
-    "num_games": 11
+    "week": 16,
+    "slate_name": "Week 16 Main Slate",
+    "num_games": 8
   },
   "highlights": {
     "highest_total": {
-      "matchup": "CIN @ CAR",
-      "over_under": 55.5
+      "matchup": "TEN @ LV",
+      "over_under": 51.5
     },
     "biggest_spread": {
-      "matchup": "MIA @ GB",
-      "spread": 13.5
+      "matchup": "ARI @ NO",
+      "spread": 6.0
     }
   }
 }
