@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T18:34:31-05:00",
+ "generated_at": "2026-12-21T19:00:39-05:00",
  "slate_date": "2026-12-21",
  "draft_group_id": 158630,
  "as_of": {
-  "draftkings": "2026-12-21T18:03:53-05:00",
-  "espn": "2026-12-21T18:03:57-05:00"
+  "draftkings": "2026-12-21T18:50:08-05:00",
+  "espn": "2026-12-21T18:50:12-05:00"
  },
  "final": false,
  "games": [
@@ -14,21 +14,21 @@
    "away": "PHI",
    "home": "CHA",
    "tip": "2026-12-21T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "NYK @ CLE",
    "away": "NYK",
    "home": "CLE",
    "tip": "2026-12-21T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAC @ ORL",
    "away": "SAC",
    "home": "ORL",
    "tip": "2026-12-21T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "POR @ BKN",
@@ -67,6 +67,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-21T18:50:12-05:00",
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 5900,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T18:34:36-05:00",
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "salary": 3900,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-21T18:34:32-05:00",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "salary": 4700,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-21T18:03:57-05:00",
    "player": "Noa Essengue",
@@ -375,7 +402,7 @@
      "exp_min": 14.4,
      "proj": 15.4,
      "value": 4.05,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "James Wiseman",
@@ -384,7 +411,7 @@
      "exp_min": 14.3,
      "proj": 13.6,
      "value": 4.11,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -406,7 +433,7 @@
      "exp_min": 27.0,
      "proj": 17.7,
      "value": 4.53,
-     "confirmed_starter": null
+     "confirmed_starter": true
     },
     {
      "player": "Luke Kornet",
@@ -415,7 +442,7 @@
      "exp_min": 16.7,
      "proj": 12.5,
      "value": 3.39,
-     "confirmed_starter": null
+     "confirmed_starter": true
     }
    ]
   },
@@ -468,7 +495,7 @@
      "exp_min": 27.0,
      "proj": 17.7,
      "value": 4.53,
-     "confirmed_starter": null
+     "confirmed_starter": true
     },
     {
      "player": "Luke Kornet",
@@ -477,7 +504,7 @@
      "exp_min": 16.7,
      "proj": 12.5,
      "value": 3.39,
-     "confirmed_starter": null
+     "confirmed_starter": true
     }
    ]
   },
@@ -530,7 +557,7 @@
      "exp_min": 27.3,
      "proj": 26.3,
      "value": 5.36,
-     "confirmed_starter": null
+     "confirmed_starter": true
     },
     {
      "player": "Maxime Raynaud",
@@ -539,7 +566,7 @@
      "exp_min": 16.8,
      "proj": 17.1,
      "value": 4.06,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -561,7 +588,7 @@
      "exp_min": 27.5,
      "proj": 15.8,
      "value": 4.39,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -570,7 +597,7 @@
      "exp_min": 24.2,
      "proj": 14.4,
      "value": 4.12,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -716,7 +743,7 @@
      "exp_min": 32.1,
      "proj": 24.0,
      "value": 4.52,
-     "confirmed_starter": null
+     "confirmed_starter": true
     },
     {
      "player": "Anthony Black",
@@ -725,7 +752,38 @@
      "exp_min": 29.7,
      "proj": 27.6,
      "value": 4.52,
-     "confirmed_starter": null
+     "confirmed_starter": false
+    }
+   ]
+  },
+  {
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "salary": 4700,
+   "avg_min": 26.2,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Meleek Thomas",
+     "salary": 3800,
+     "avg_min": 20.2,
+     "exp_min": 20.2,
+     "proj": 18.3,
+     "value": 4.82,
+     "confirmed_starter": false
+    },
+    {
+     "player": "Tyrese Proctor",
+     "salary": 3000,
+     "avg_min": 15.5,
+     "exp_min": 11.4,
+     "proj": 9.4,
+     "value": 3.12,
+     "confirmed_starter": false
     }
    ]
   },
@@ -778,7 +836,7 @@
      "exp_min": 27.5,
      "proj": 15.8,
      "value": 4.39,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -787,7 +845,7 @@
      "exp_min": 24.2,
      "proj": 14.4,
      "value": 4.12,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   }
@@ -806,7 +864,7 @@
    "ceil": 39.7,
    "value": 6.41,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
@@ -886,7 +944,7 @@
    "ceil": 41.8,
    "value": 5.58,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -934,7 +992,7 @@
    "ceil": 49.3,
    "value": 5.42,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -950,7 +1008,7 @@
    "ceil": 53.6,
    "value": 5.41,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   }
  ],
@@ -962,13 +1020,6 @@
    "status": "Questionable",
    "avg_min": 34.9,
    "salary": 7300
-  },
-  {
-   "player": "Peyton Watson",
-   "team": "CLE",
-   "status": "Questionable",
-   "avg_min": 26.2,
-   "salary": 4700
   },
   {
    "player": "Egor Demin",
@@ -983,13 +1034,6 @@
    "status": "Questionable",
    "avg_min": 20.3,
    "salary": 4000
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "status": "Questionable",
-   "avg_min": 18.5,
-   "salary": 3900
   },
   {
    "player": "Trendon Watford",
@@ -1052,14 +1096,6 @@
    },
    {
     "rank": 7,
-    "player": "LeBron James",
-    "team": "PHI",
-    "salary": 7300,
-    "proj": 39.7,
-    "value": 5.43
-   },
-   {
-    "rank": 8,
     "player": "Danny Wolf",
     "team": "BKN",
     "salary": 4500,
@@ -1067,12 +1103,20 @@
     "value": 5.43
    },
    {
-    "rank": 9,
+    "rank": 8,
     "player": "Coby White",
     "team": "CHA",
     "salary": 6500,
     "proj": 35.2,
     "value": 5.42
+   },
+   {
+    "rank": 9,
+    "player": "LeBron James",
+    "team": "PHI",
+    "salary": 7300,
+    "proj": 39.5,
+    "value": 5.41
    },
    {
     "rank": 10,
@@ -1099,33 +1143,6 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
-  },
-  {
-   "player": "Collin Gillespie",
-   "team": "PHX",
-   "salary": 5100,
-   "avg_min": 27.5,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "salary": 5900,
-   "avg_min": 27.0,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "salary": 3900,
-   "avg_min": 18.5,
-   "draftkings": null,
-   "espn": "Questionable",
-   "counted_as": "Questionable"
   }
  ],
  "sources": [
