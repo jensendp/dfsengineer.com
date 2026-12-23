@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T12:05:44-05:00",
+ "generated_at": "2026-12-23T13:06:24-05:00",
  "slate_date": "2026-12-23",
  "draft_group_id": 158664,
  "as_of": {
-  "draftkings": "2026-12-23T11:02:48-05:00",
-  "espn": "2026-12-23T11:02:51-05:00"
+  "draftkings": "2026-12-23T12:05:45-05:00",
+  "espn": "2026-12-23T12:05:49-05:00"
  },
  "final": false,
  "games": [
@@ -88,6 +88,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-23T12:05:49-05:00",
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "salary": 6300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-23T12:05:45-05:00",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-23T11:02:51-05:00",
    "player": "Jakob Poeltl",
@@ -379,13 +397,6 @@
    "salary": 7600
   },
   {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "status": "Questionable",
-   "avg_min": 28.9,
-   "salary": 6300
-  },
-  {
    "player": "Jakob Poeltl",
    "team": "TOR",
    "status": "Questionable",
@@ -440,6 +451,13 @@
    "status": "Questionable",
    "avg_min": 22.7,
    "salary": 3800
+  },
+  {
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 19.6,
+   "salary": 4000
   },
   {
    "player": "Nate Ament",
@@ -580,15 +598,6 @@
    "team": "MIL",
    "salary": 7400,
    "avg_min": 33.1,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Caleb Wilson",
-   "team": "CHI",
-   "salary": 6000,
-   "avg_min": 30.7,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
