@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T13:06:24-05:00",
+ "generated_at": "2026-12-23T14:07:04-05:00",
  "slate_date": "2026-12-23",
  "draft_group_id": 158664,
  "as_of": {
-  "draftkings": "2026-12-23T12:05:45-05:00",
-  "espn": "2026-12-23T12:05:49-05:00"
+  "draftkings": "2026-12-23T13:06:25-05:00",
+  "espn": "2026-12-23T13:06:29-05:00"
  },
  "final": false,
  "games": [
@@ -89,6 +89,42 @@
  ],
  "changes": [
   {
+   "time": "2026-12-23T13:06:25-05:00",
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "salary": 7400,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-23T13:06:25-05:00",
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 5700,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-23T13:06:25-05:00",
+   "player": "Jaylon Tyson",
+   "team": "CLE",
+   "salary": 3200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-23T13:06:25-05:00",
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "salary": 9800,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
    "time": "2026-12-23T12:05:49-05:00",
    "player": "Day'Ron Sharpe",
    "team": "BKN",
@@ -126,6 +162,37 @@
   }
  ],
  "minutes": [
+  {
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "salary": 7400,
+   "avg_min": 35.4,
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.7,
+    "max_gain": 1.9
+   },
+   "absorbers": [
+    {
+     "player": "Saddiq Bey",
+     "salary": 5100,
+     "avg_min": 24.9,
+     "exp_min": 24.2,
+     "proj": 21.9,
+     "value": 4.29,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Herbert Jones",
+     "salary": 3300,
+     "avg_min": 22.4,
+     "exp_min": 18.4,
+     "proj": 11.0,
+     "value": 3.33,
+     "confirmed_starter": null
+    }
+   ]
+  },
   {
    "player": "LeBron James",
    "team": "PHI",
@@ -206,6 +273,37 @@
      "exp_min": 19.0,
      "proj": 13.9,
      "value": 3.48,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 5700,
+   "avg_min": 27.3,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Trey Lyles",
+     "salary": 4200,
+     "avg_min": 23.6,
+     "exp_min": 22.1,
+     "proj": 18.1,
+     "value": 4.32,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jaylen Clark",
+     "salary": 3200,
+     "avg_min": 17.3,
+     "exp_min": 15.3,
+     "proj": 11.0,
+     "value": 3.44,
      "confirmed_starter": null
     }
    ]
@@ -294,6 +392,22 @@
   },
   {
    "rank": 6,
+   "player": "Jeremiah Fears",
+   "team": "NOP",
+   "position": "PG",
+   "salary": 6200,
+   "avg_min": 30.9,
+   "exp_min": 33.7,
+   "proj": 34.2,
+   "floor": 20.2,
+   "ceil": 48.3,
+   "value": 5.51,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
    "player": "Jusuf Nurkic",
    "team": "UTA",
    "position": "C",
@@ -309,7 +423,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Pelle Larsson",
    "team": "MIA",
    "position": "SG/SF",
@@ -325,7 +439,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Klay Thompson",
    "team": "MIA",
    "position": "SG/SF",
@@ -341,7 +455,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Duncan Robinson",
    "team": "DET",
    "position": "SG",
@@ -351,22 +465,6 @@
    "proj": 25.5,
    "floor": 12.8,
    "ceil": 38.8,
-   "value": 5.3,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Jeremiah Fears",
-   "team": "NOP",
-   "position": "PG",
-   "salary": 6200,
-   "avg_min": 30.9,
-   "exp_min": 32.7,
-   "proj": 32.8,
-   "floor": 18.8,
-   "ceil": 47.0,
    "value": 5.3,
    "status": null,
    "starter": null,
@@ -381,6 +479,13 @@
    "status": "Questionable",
    "avg_min": 36.8,
    "salary": 8600
+  },
+  {
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "status": "Questionable",
+   "avg_min": 35.6,
+   "salary": 9800
   },
   {
    "player": "Cedric Coward",
@@ -402,13 +507,6 @@
    "status": "Questionable",
    "avg_min": 28.4,
    "salary": 5900
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 27.3,
-   "salary": 5700
   },
   {
    "player": "Peyton Watson",
@@ -486,13 +584,6 @@
    "status": "Questionable",
    "avg_min": 15.5,
    "salary": 3300
-  },
-  {
-   "player": "Jaylon Tyson",
-   "team": "CLE",
-   "status": "Questionable",
-   "avg_min": 12.8,
-   "salary": 3200
   }
  ],
  "swing": {
@@ -572,18 +663,18 @@
    },
    {
     "rank": 10,
-    "player": "Jusuf Nurkic",
-    "team": "UTA",
-    "salary": 5500,
-    "proj": 30.2,
-    "value": 5.49
+    "player": "Jeremiah Fears",
+    "team": "NOP",
+    "salary": 6200,
+    "proj": 34.2,
+    "value": 5.51
    }
   ],
   "leaves": [
+   "Jusuf Nurkic",
    "Pelle Larsson",
    "Klay Thompson",
-   "Duncan Robinson",
-   "Jeremiah Fears"
+   "Duncan Robinson"
   ],
   "enters": [
    "Reed Sheppard",
