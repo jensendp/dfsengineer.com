@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T15:07:44-05:00",
+ "generated_at": "2026-12-23T16:08:29-05:00",
  "slate_date": "2026-12-23",
  "draft_group_id": 158664,
  "as_of": {
-  "draftkings": "2026-12-23T14:07:05-05:00",
-  "espn": "2026-12-23T14:07:09-05:00"
+  "draftkings": "2026-12-23T15:07:46-05:00",
+  "espn": "2026-12-23T15:07:50-05:00"
  },
  "final": false,
  "games": [
@@ -88,6 +88,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-23T15:07:46-05:00",
+   "player": "Jaylin Williams",
+   "team": "OKC",
+   "salary": 4300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-23T14:07:05-05:00",
    "player": "Jamison Battle",
@@ -614,13 +623,6 @@
    "salary": 4100
   },
   {
-   "player": "Jaylin Williams",
-   "team": "OKC",
-   "status": "Questionable",
-   "avg_min": 17.5,
-   "salary": 4300
-  },
-  {
    "player": "Robert Williams",
    "team": "POR",
    "status": "Questionable",
@@ -732,26 +734,7 @@
    "Clint Capela"
   ]
  },
- "disagree": [
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "salary": 4400,
-   "avg_min": 23.9,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
-  },
-  {
-   "player": "Alex Caruso",
-   "team": "OKC",
-   "salary": 5000,
-   "avg_min": 22.5,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  }
- ],
+ "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
