@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T19:02:21-05:00",
+ "generated_at": "2026-12-23T19:33:41-05:00",
  "slate_date": "2026-12-23",
  "draft_group_id": 158664,
  "as_of": {
   "draftkings": "2026-12-23T18:51:47-05:00",
-  "espn": "2026-12-23T18:51:52-05:00"
+  "espn": "2026-12-23T19:23:09-05:00"
  },
  "final": false,
  "games": [
@@ -35,35 +35,35 @@
    "away": "POR",
    "home": "BOS",
    "tip": "2026-12-23T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAS @ BKN",
    "away": "SAS",
    "home": "BKN",
    "tip": "2026-12-23T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "CHI @ MIA",
    "away": "CHI",
    "home": "MIA",
    "tip": "2026-12-23T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "UTA @ NYK",
    "away": "UTA",
    "home": "NYK",
    "tip": "2026-12-23T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "HOU @ PHI",
    "away": "HOU",
    "home": "PHI",
    "tip": "2026-12-23T19:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "TOR @ MEM",
@@ -88,6 +88,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-23T19:23:09-05:00",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-23T18:51:52-05:00",
    "player": "Neemias Queta",
@@ -752,13 +761,6 @@
    "status": "Questionable",
    "avg_min": 22.7,
    "salary": 3800
-  },
-  {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "status": "Questionable",
-   "avg_min": 19.5,
-   "salary": 4100
   }
  ],
  "swing": {
@@ -856,12 +858,39 @@
  },
  "disagree": [
   {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "salary": 4400,
-   "avg_min": 23.9,
-   "draftkings": "Out",
-   "espn": "Questionable",
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "salary": 7900,
+   "avg_min": 31.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 6300,
+   "avg_min": 24.7,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 3800,
+   "avg_min": 22.7,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 4100,
+   "avg_min": 19.5,
+   "draftkings": "Questionable",
+   "espn": "Out",
    "counted_as": "Out"
   }
  ],
