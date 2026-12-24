@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T19:33:41-05:00",
+ "generated_at": "2026-12-23T22:32:09-05:00",
  "slate_date": "2026-12-23",
  "draft_group_id": 158664,
  "as_of": {
   "draftkings": "2026-12-23T18:51:47-05:00",
-  "espn": "2026-12-23T19:23:09-05:00"
+  "espn": "2026-12-23T19:54:27-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "DET @ ATL",
@@ -70,21 +70,21 @@
    "away": "TOR",
    "home": "MEM",
    "tip": "2026-12-23T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIN @ MIL",
    "away": "MIN",
    "home": "MIL",
    "tip": "2026-12-23T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "OKC @ NOP",
    "away": "OKC",
    "home": "NOP",
    "tip": "2026-12-23T20:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
