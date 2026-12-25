@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T12:54:19-05:00",
+ "generated_at": "2026-12-25T15:21:49-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
   "draftkings": "2026-12-25T11:53:35-05:00",
-  "espn": "2026-12-25T11:53:37-05:00"
+  "espn": "2026-12-25T14:21:07-05:00"
  },
  "final": false,
  "games": [
@@ -21,7 +21,7 @@
    "away": "MIA",
    "home": "BOS",
    "tip": "2026-12-25T14:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHI @ LAL",
