@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T16:53:33-05:00",
+ "generated_at": "2026-12-25T17:54:23-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
   "draftkings": "2026-12-25T11:53:35-05:00",
-  "espn": "2026-12-25T16:33:01-05:00"
+  "espn": "2026-12-25T16:53:38-05:00"
  },
  "final": false,
  "games": [
@@ -28,7 +28,7 @@
    "away": "PHI",
    "home": "LAL",
    "tip": "2026-12-25T17:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "OKC @ MIN",
