@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T15:21:49-05:00",
+ "generated_at": "2026-12-25T16:22:30-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
   "draftkings": "2026-12-25T11:53:35-05:00",
-  "espn": "2026-12-25T14:21:07-05:00"
+  "espn": "2026-12-25T15:21:52-05:00"
  },
  "final": false,
  "games": [
@@ -45,7 +45,17 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-25T15:21:52-05:00",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  }
+ ],
  "minutes": [
   {
    "player": "Luka Doncic",
@@ -74,6 +84,37 @@
      "exp_min": 22.2,
      "proj": 17.1,
      "value": 4.08,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6300,
+   "avg_min": 33.6,
+   "spread": {
+    "teammates": 7,
+    "min_gain": 1.6,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Trey Lyles",
+     "salary": 4200,
+     "avg_min": 23.5,
+     "exp_min": 23.2,
+     "proj": 19.2,
+     "value": 4.57,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jaylen Clark",
+     "salary": 3200,
+     "avg_min": 16.7,
+     "exp_min": 18.1,
+     "proj": 12.7,
+     "value": 3.98,
      "confirmed_starter": null
     }
    ]
@@ -115,27 +156,27 @@
    "salary": 6300,
    "avg_min": 24.9,
    "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
+    "teammates": 7,
+    "min_gain": 1.6,
+    "max_gain": 4.4
    },
    "absorbers": [
     {
      "player": "Trey Lyles",
      "salary": 4200,
      "avg_min": 23.5,
-     "exp_min": 21.5,
-     "proj": 17.8,
-     "value": 4.23,
+     "exp_min": 23.2,
+     "proj": 19.2,
+     "value": 4.57,
      "confirmed_starter": null
     },
     {
      "player": "Jaylen Clark",
      "salary": 3200,
      "avg_min": 16.7,
-     "exp_min": 15.1,
-     "proj": 10.5,
-     "value": 3.3,
+     "exp_min": 18.1,
+     "proj": 12.7,
+     "value": 3.98,
      "confirmed_starter": null
     }
    ]
@@ -306,13 +347,6 @@
  "board_changed_at": "2026-12-25T10:01:45-05:00",
  "pending": [
   {
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 33.6,
-   "salary": 6300
-  },
-  {
    "player": "LeBron James",
    "team": "PHI",
    "status": "Questionable",
@@ -428,6 +462,15 @@
   ]
  },
  "disagree": [
+  {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6300,
+   "avg_min": 33.6,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
   {
    "player": "Draymond Green",
    "team": "GSW",
