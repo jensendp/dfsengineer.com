@@ -1,524 +1,119 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T22:32:09-05:00",
- "slate_date": "2026-12-23",
- "draft_group_id": 158664,
+ "generated_at": "2026-12-25T10:01:45-05:00",
+ "slate_date": "2026-12-25",
+ "draft_group_id": 158679,
  "as_of": {
-  "draftkings": "2026-12-23T18:51:47-05:00",
-  "espn": "2026-12-23T19:54:27-05:00"
+  "draftkings": "2026-12-25T10:01:45-05:00",
+  "espn": "2026-12-25T09:00:39-05:00"
  },
- "final": true,
+ "final": false,
  "games": [
   {
-   "game": "DET @ ATL",
-   "away": "DET",
-   "home": "ATL",
-   "tip": "2026-12-23T19:00:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "CLE @ WAS",
-   "away": "CLE",
-   "home": "WAS",
-   "tip": "2026-12-23T19:00:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "CHA @ ORL",
-   "away": "CHA",
-   "home": "ORL",
-   "tip": "2026-12-23T19:00:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "POR @ BOS",
-   "away": "POR",
-   "home": "BOS",
-   "tip": "2026-12-23T19:30:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "SAS @ BKN",
+   "game": "SAS @ NYK",
    "away": "SAS",
-   "home": "BKN",
-   "tip": "2026-12-23T19:30:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "CHI @ MIA",
-   "away": "CHI",
-   "home": "MIA",
-   "tip": "2026-12-23T19:30:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "UTA @ NYK",
-   "away": "UTA",
    "home": "NYK",
-   "tip": "2026-12-23T19:30:00-05:00",
-   "locked": true
+   "tip": "2026-12-25T12:00:00-05:00",
+   "locked": false
   },
   {
-   "game": "HOU @ PHI",
-   "away": "HOU",
-   "home": "PHI",
-   "tip": "2026-12-23T19:30:00-05:00",
-   "locked": true
+   "game": "MIA @ BOS",
+   "away": "MIA",
+   "home": "BOS",
+   "tip": "2026-12-25T14:30:00-05:00",
+   "locked": false
   },
   {
-   "game": "TOR @ MEM",
-   "away": "TOR",
-   "home": "MEM",
-   "tip": "2026-12-23T20:00:00-05:00",
-   "locked": true
+   "game": "PHI @ LAL",
+   "away": "PHI",
+   "home": "LAL",
+   "tip": "2026-12-25T17:00:00-05:00",
+   "locked": false
   },
   {
-   "game": "MIN @ MIL",
-   "away": "MIN",
-   "home": "MIL",
-   "tip": "2026-12-23T20:00:00-05:00",
-   "locked": true
-  },
-  {
-   "game": "OKC @ NOP",
+   "game": "OKC @ MIN",
    "away": "OKC",
-   "home": "NOP",
-   "tip": "2026-12-23T20:00:00-05:00",
-   "locked": true
+   "home": "MIN",
+   "tip": "2026-12-25T20:00:00-05:00",
+   "locked": false
+  },
+  {
+   "game": "DEN @ GSW",
+   "away": "DEN",
+   "home": "GSW",
+   "tip": "2026-12-25T22:30:00-05:00",
+   "locked": false
   }
  ],
- "changes": [
-  {
-   "time": "2026-12-23T19:23:09-05:00",
-   "player": "Nate Ament",
-   "team": "MIL",
-   "salary": 4100,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:51:52-05:00",
-   "player": "Neemias Queta",
-   "team": "BOS",
-   "salary": 5500,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:51:47-05:00",
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "salary": 4400,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T18:51:47-05:00",
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "salary": 5900,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T18:31:11-05:00",
-   "player": "Tari Eason",
-   "team": "HOU",
-   "salary": 5200,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:31:11-05:00",
-   "player": "Robert Williams",
-   "team": "POR",
-   "salary": 3800,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:31:11-05:00",
-   "player": "Peyton Watson",
-   "team": "CLE",
-   "salary": 4700,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:31:11-05:00",
-   "player": "Marcus Smart",
-   "team": "HOU",
-   "salary": 3700,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T18:31:07-05:00",
-   "player": "Patrick Williams",
-   "team": "CHI",
-   "salary": 4000,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T18:31:07-05:00",
-   "player": "Noa Essengue",
-   "team": "CHI",
-   "salary": 3300,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T18:31:07-05:00",
-   "player": "Anthony Davis",
-   "team": "WAS",
-   "salary": 9800,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T18:00:29-05:00",
-   "player": "Jalen Brunson",
-   "team": "NYK",
-   "salary": 8600,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T15:07:46-05:00",
-   "player": "Jaylin Williams",
-   "team": "OKC",
-   "salary": 4300,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T14:07:05-05:00",
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "salary": 4400,
-   "old": null,
-   "new": "Questionable",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T14:07:05-05:00",
-   "player": "Ja Morant",
-   "team": "POR",
-   "salary": 7600,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T13:06:25-05:00",
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "salary": 7400,
-   "old": null,
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T13:06:25-05:00",
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "salary": 5700,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T13:06:25-05:00",
-   "player": "Jaylon Tyson",
-   "team": "CLE",
-   "salary": 3200,
-   "old": "Questionable",
-   "new": "Out",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T13:06:25-05:00",
-   "player": "Anthony Davis",
-   "team": "WAS",
-   "salary": 9800,
-   "old": null,
-   "new": "Questionable",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T12:05:49-05:00",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "salary": 6300,
-   "old": "Questionable",
-   "new": null,
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T12:05:45-05:00",
-   "player": "Patrick Williams",
-   "team": "CHI",
-   "salary": 4000,
-   "old": null,
-   "new": "Questionable",
-   "source": "DraftKings"
-  },
-  {
-   "time": "2026-12-23T11:02:51-05:00",
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "salary": 5900,
-   "old": "Out",
-   "new": "Questionable",
-   "source": "ESPN"
-  },
-  {
-   "time": "2026-12-23T10:04:50-05:00",
-   "player": "Jaylin Williams",
-   "team": "OKC",
-   "salary": 4300,
-   "old": "Out",
-   "new": "Questionable",
-   "source": "ESPN"
-  }
- ],
+ "changes": [],
  "minutes": [
   {
-   "player": "Anthony Davis",
-   "team": "WAS",
-   "salary": 9800,
-   "avg_min": 35.6,
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11700,
+   "avg_min": 35.2,
    "spread": {
-    "teammates": 7,
+    "teammates": 9,
     "min_gain": 1.7,
-    "max_gain": 1.9
+    "max_gain": 1.8
    },
    "absorbers": [
     {
-     "player": "Will Riley",
-     "salary": 3300,
-     "avg_min": 21.6,
-     "exp_min": 24.3,
+     "player": "Quentin Grimes",
+     "salary": 5600,
+     "avg_min": 29.6,
+     "exp_min": 28.0,
+     "proj": 21.2,
+     "value": 3.79,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Ziaire Williams",
+     "salary": 4200,
+     "avg_min": 21.2,
+     "exp_min": 22.2,
      "proj": 17.1,
-     "value": 5.17,
-     "confirmed_starter": false
-    },
-    {
-     "player": "Bilal Coulibaly",
-     "salary": 3200,
-     "avg_min": 21.3,
-     "exp_min": 22.3,
-     "proj": 15.1,
-     "value": 4.72,
-     "confirmed_starter": true
+     "value": 4.08,
+     "confirmed_starter": null
     }
    ]
   },
   {
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "salary": 7400,
-   "avg_min": 35.4,
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4500,
+   "avg_min": 26.7,
    "spread": {
-    "teammates": 8,
-    "min_gain": 1.7,
-    "max_gain": 1.9
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
    },
    "absorbers": [
     {
-     "player": "Saddiq Bey",
-     "salary": 5100,
-     "avg_min": 24.9,
-     "exp_min": 24.2,
-     "proj": 21.9,
-     "value": 4.29,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Herbert Jones",
+     "player": "Georges Niang",
      "salary": 3300,
-     "avg_min": 22.4,
-     "exp_min": 18.4,
-     "proj": 11.0,
-     "value": 3.33,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "LeBron James",
-   "team": "PHI",
-   "salary": 7600,
-   "avg_min": 33.2,
-   "spread": {
-    "teammates": 8,
-    "min_gain": 1.7,
-    "max_gain": 1.9
-   },
-   "absorbers": [
-    {
-     "player": "Dean Wade",
-     "salary": 3600,
-     "avg_min": 26.1,
-     "exp_min": 25.9,
-     "proj": 14.8,
-     "value": 4.1,
+     "avg_min": 17.3,
+     "exp_min": 16.6,
+     "proj": 11.8,
+     "value": 3.57,
      "confirmed_starter": null
     },
     {
-     "player": "Kentavious Caldwell-Pope",
-     "salary": 3500,
-     "avg_min": 24.3,
-     "exp_min": 23.8,
-     "proj": 14.0,
-     "value": 4.0,
+     "player": "Brandon Williams",
+     "salary": 3800,
+     "avg_min": 16.5,
+     "exp_min": 17.1,
+     "proj": 19.6,
+     "value": 5.16,
      "confirmed_starter": null
     }
    ]
   },
   {
-   "player": "Ja Morant",
-   "team": "POR",
-   "salary": 7600,
-   "avg_min": 31.3,
-   "spread": {
-    "teammates": 7,
-    "min_gain": 1.7,
-    "max_gain": 1.9
-   },
-   "absorbers": [
-    {
-     "player": "Jrue Holiday",
-     "salary": 5900,
-     "avg_min": 30.9,
-     "exp_min": 30.8,
-     "proj": 30.6,
-     "value": 5.18,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Scoot Henderson",
-     "salary": 5200,
-     "avg_min": 28.7,
-     "exp_min": 28.9,
-     "proj": 22.3,
-     "value": 4.28,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "Jabari Smith Jr.",
-   "team": "HOU",
-   "salary": 6200,
-   "avg_min": 29.0,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Tari Eason",
-     "salary": 5200,
-     "avg_min": 23.9,
-     "exp_min": 25.7,
-     "proj": 25.7,
-     "value": 4.94,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Marcus Smart",
-     "salary": 3700,
-     "avg_min": 23.7,
-     "exp_min": 22.7,
-     "proj": 16.8,
-     "value": 4.53,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "salary": 5900,
-   "avg_min": 28.4,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Jamal Shead",
-     "salary": 4700,
-     "avg_min": 25.2,
-     "exp_min": 27.1,
-     "proj": 23.6,
-     "value": 5.03,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Collin Murray-Boyles",
-     "salary": 5800,
-     "avg_min": 23.9,
-     "exp_min": 28.6,
-     "proj": 31.2,
-     "value": 5.37,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "Moussa Diabate",
-   "team": "CHA",
-   "salary": 5600,
-   "avg_min": 28.2,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Grant Williams",
-     "salary": 3100,
-     "avg_min": 19.8,
-     "exp_min": 18.0,
-     "proj": 12.6,
-     "value": 4.05,
-     "confirmed_starter": false
-    },
-    {
-     "player": "Dennis Schroder",
-     "salary": 4000,
-     "avg_min": 18.2,
-     "exp_min": 19.0,
-     "proj": 13.9,
-     "value": 3.48,
-     "confirmed_starter": false
-    }
-   ]
-  },
-  {
-   "player": "Terrence Shannon Jr.",
+   "player": "Bones Hyland",
    "team": "MIN",
-   "salary": 5700,
-   "avg_min": 27.3,
+   "salary": 6300,
+   "avg_min": 24.9,
    "spread": {
     "teammates": 0,
     "min_gain": null,
@@ -528,50 +123,19 @@
     {
      "player": "Trey Lyles",
      "salary": 4200,
-     "avg_min": 23.6,
-     "exp_min": 22.1,
-     "proj": 18.1,
-     "value": 4.32,
+     "avg_min": 23.5,
+     "exp_min": 21.5,
+     "proj": 17.8,
+     "value": 4.23,
      "confirmed_starter": null
     },
     {
      "player": "Jaylen Clark",
      "salary": 3200,
-     "avg_min": 17.3,
-     "exp_min": 15.3,
-     "proj": 11.0,
-     "value": 3.44,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "salary": 4400,
-   "avg_min": 23.9,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Jamal Shead",
-     "salary": 4700,
-     "avg_min": 25.2,
-     "exp_min": 27.1,
-     "proj": 23.6,
-     "value": 5.03,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Collin Murray-Boyles",
-     "salary": 5800,
-     "avg_min": 23.9,
-     "exp_min": 28.6,
-     "proj": 31.2,
-     "value": 5.37,
+     "avg_min": 16.7,
+     "exp_min": 15.1,
+     "proj": 10.5,
+     "value": 3.3,
      "confirmed_starter": null
     }
    ]
@@ -583,184 +147,191 @@
    "player": "Tobias Harris",
    "team": "SAS",
    "position": "PF",
-   "salary": 4300,
-   "avg_min": 28.5,
-   "exp_min": 24.4,
-   "proj": 25.1,
-   "floor": 12.5,
-   "ceil": 38.5,
-   "value": 5.84,
+   "salary": 4200,
+   "avg_min": 27.1,
+   "exp_min": 23.8,
+   "proj": 24.7,
+   "floor": 12.1,
+   "ceil": 38.1,
+   "value": 5.88,
    "status": null,
    "starter": null,
    "flags": []
   },
   {
    "rank": 2,
-   "player": "Grayson Allen",
-   "team": "CHA",
+   "player": "Klay Thompson",
+   "team": "MIA",
    "position": "SG/SF",
-   "salary": 5300,
-   "avg_min": 31.7,
-   "exp_min": 34.3,
-   "proj": 30.8,
-   "floor": 16.8,
-   "ceil": 44.9,
-   "value": 5.81,
-   "status": null,
-   "starter": true,
-   "flags": []
-  },
-  {
-   "rank": 3,
-   "player": "Ryan Kalkbrenner",
-   "team": "CHA",
-   "position": "C",
-   "salary": 3400,
-   "avg_min": 17.9,
-   "exp_min": 21.4,
-   "proj": 19.5,
-   "floor": 8.8,
-   "ceil": 31.4,
-   "value": 5.73,
-   "status": null,
-   "starter": true,
-   "flags": []
-  },
-  {
-   "rank": 4,
-   "player": "Jaxson Hayes",
-   "team": "UTA",
-   "position": "C",
-   "salary": 3700,
-   "avg_min": 22.7,
-   "exp_min": 21.7,
-   "proj": 21.0,
-   "floor": 8.4,
-   "ceil": 34.4,
-   "value": 5.68,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 5,
-   "player": "Naz Reid",
-   "team": "CHA",
-   "position": "PF/C",
-   "salary": 6800,
-   "avg_min": 35.0,
-   "exp_min": 37.0,
-   "proj": 37.8,
-   "floor": 23.8,
-   "ceil": 52.0,
-   "value": 5.57,
-   "status": null,
-   "starter": true,
-   "flags": []
-  },
-  {
-   "rank": 6,
-   "player": "Jeremiah Fears",
-   "team": "NOP",
-   "position": "PG",
-   "salary": 6200,
-   "avg_min": 30.9,
-   "exp_min": 33.7,
-   "proj": 34.2,
-   "floor": 20.2,
-   "ceil": 48.3,
+   "salary": 4400,
+   "avg_min": 25.0,
+   "exp_min": 25.2,
+   "proj": 24.3,
+   "floor": 11.6,
+   "ceil": 37.6,
    "value": 5.51,
    "status": null,
    "starter": null,
    "flags": []
   },
   {
-   "rank": 7,
-   "player": "Jusuf Nurkic",
-   "team": "UTA",
+   "rank": 3,
+   "player": "Aday Mara",
+   "team": "OKC",
+   "position": "PF/C",
+   "salary": 6100,
+   "avg_min": 27.7,
+   "exp_min": 28.2,
+   "proj": 32.9,
+   "floor": 18.9,
+   "ceil": 46.9,
+   "value": 5.39,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 4,
+   "player": "Mikal Bridges",
+   "team": "NYK",
+   "position": "SF",
+   "salary": 5300,
+   "avg_min": 35.8,
+   "exp_min": 36.1,
+   "proj": 28.6,
+   "floor": 15.9,
+   "ceil": 42.0,
+   "value": 5.39,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 5,
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
    "position": "C",
-   "salary": 5500,
-   "avg_min": 21.8,
-   "exp_min": 21.5,
-   "proj": 30.2,
-   "floor": 16.2,
-   "ceil": 44.3,
-   "value": 5.49,
+   "salary": 9200,
+   "avg_min": 33.8,
+   "exp_min": 34.5,
+   "proj": 49.1,
+   "floor": 32.3,
+   "ceil": 63.8,
+   "value": 5.34,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 6,
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "position": "C",
+   "salary": 12000,
+   "avg_min": 34.5,
+   "exp_min": 33.2,
+   "proj": 63.9,
+   "floor": 47.1,
+   "ceil": 78.5,
+   "value": 5.33,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
+   "player": "Derrick White",
+   "team": "BOS",
+   "position": "PG",
+   "salary": 6100,
+   "avg_min": 32.6,
+   "exp_min": 33.5,
+   "proj": 32.0,
+   "floor": 18.0,
+   "ceil": 46.0,
+   "value": 5.25,
    "status": null,
    "starter": null,
    "flags": []
   },
   {
    "rank": 8,
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "position": "SG/SF",
-   "salary": 4100,
-   "avg_min": 27.5,
-   "exp_min": 28.8,
-   "proj": 22.5,
-   "floor": 9.8,
-   "ceil": 35.8,
-   "value": 5.48,
-   "status": null,
+   "player": "LeBron James",
+   "team": "PHI",
+   "position": "PF",
+   "salary": 7300,
+   "avg_min": 33.2,
+   "exp_min": 33.3,
+   "proj": 37.9,
+   "floor": 23.9,
+   "ceil": 52.0,
+   "value": 5.2,
+   "status": "Questionable",
    "starter": null,
    "flags": []
   },
   {
    "rank": 9,
-   "player": "Klay Thompson",
-   "team": "MIA",
-   "position": "SG/SF",
-   "salary": 4600,
-   "avg_min": 25.5,
-   "exp_min": 26.3,
-   "proj": 25.1,
-   "floor": 12.5,
-   "ceil": 38.5,
-   "value": 5.46,
+   "player": "Kris Dunn",
+   "team": "DEN",
+   "position": "PG",
+   "salary": 3500,
+   "avg_min": 19.5,
+   "exp_min": 20.4,
+   "proj": 18.1,
+   "floor": 7.5,
+   "ceil": 30.1,
+   "value": 5.17,
    "status": null,
    "starter": null,
    "flags": []
   },
   {
    "rank": 10,
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
-   "position": "PF/C",
-   "salary": 5800,
-   "avg_min": 23.9,
-   "exp_min": 28.6,
-   "proj": 31.2,
-   "floor": 17.2,
-   "ceil": 45.3,
-   "value": 5.37,
+   "player": "Brandon Williams",
+   "team": "GSW",
+   "position": "PG",
+   "salary": 3800,
+   "avg_min": 16.5,
+   "exp_min": 17.1,
+   "proj": 19.6,
+   "floor": 9.0,
+   "ceil": 31.6,
+   "value": 5.16,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-23T18:51:52-05:00",
+ "board_changed_at": "2026-12-25T10:01:45-05:00",
  "pending": [
   {
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "status": "Questionable",
-   "avg_min": 31.3,
-   "salary": 7900
-  },
-  {
-   "player": "Bones Hyland",
+   "player": "Jonathan Kuminga",
    "team": "MIN",
    "status": "Questionable",
-   "avg_min": 24.7,
+   "avg_min": 33.6,
    "salary": 6300
   },
   {
-   "player": "Jaylen Wells",
-   "team": "MEM",
+   "player": "LeBron James",
+   "team": "PHI",
    "status": "Questionable",
-   "avg_min": 22.7,
-   "salary": 3800
+   "avg_min": 33.2,
+   "salary": 7300
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "Questionable",
+   "avg_min": 28.0,
+   "salary": 8300
+  },
+  {
+   "player": "Adem Bona",
+   "team": "PHI",
+   "status": "Questionable",
+   "avg_min": 16.0,
+   "salary": 3900
   }
  ],
  "swing": {
@@ -768,127 +339,118 @@
   "rows": [
    {
     "rank": 1,
-    "player": "Scotty Pippen Jr.",
-    "team": "MEM",
-    "salary": 3300,
-    "proj": 19.5,
-    "value": 5.9
+    "player": "Brandon Williams",
+    "team": "GSW",
+    "salary": 3800,
+    "proj": 23.2,
+    "value": 6.1
    },
    {
     "rank": 2,
     "player": "Tobias Harris",
     "team": "SAS",
-    "salary": 4300,
-    "proj": 25.1,
-    "value": 5.84
+    "salary": 4200,
+    "proj": 24.7,
+    "value": 5.88
    },
    {
     "rank": 3,
-    "player": "Isaiah Stewart",
-    "team": "MEM",
-    "salary": 3800,
-    "proj": 22.2,
-    "value": 5.83
-   },
-   {
-    "rank": 4,
-    "player": "Grayson Allen",
-    "team": "CHA",
-    "salary": 5300,
-    "proj": 30.8,
-    "value": 5.81
-   },
-   {
-    "rank": 5,
-    "player": "Ryan Kalkbrenner",
-    "team": "CHA",
-    "salary": 3400,
-    "proj": 19.5,
-    "value": 5.73
-   },
-   {
-    "rank": 6,
-    "player": "Jaxson Hayes",
-    "team": "UTA",
-    "salary": 3700,
-    "proj": 21.0,
-    "value": 5.68
-   },
-   {
-    "rank": 7,
-    "player": "Naz Reid",
-    "team": "CHA",
-    "salary": 6800,
-    "proj": 37.8,
-    "value": 5.57
-   },
-   {
-    "rank": 8,
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "salary": 6200,
-    "proj": 34.2,
+    "player": "Klay Thompson",
+    "team": "MIA",
+    "salary": 4400,
+    "proj": 24.3,
     "value": 5.51
    },
    {
+    "rank": 4,
+    "player": "Aday Mara",
+    "team": "OKC",
+    "salary": 6100,
+    "proj": 32.9,
+    "value": 5.39
+   },
+   {
+    "rank": 5,
+    "player": "Mikal Bridges",
+    "team": "NYK",
+    "salary": 5300,
+    "proj": 28.6,
+    "value": 5.39
+   },
+   {
+    "rank": 6,
+    "player": "Karl-Anthony Towns",
+    "team": "NYK",
+    "salary": 9200,
+    "proj": 49.1,
+    "value": 5.34
+   },
+   {
+    "rank": 7,
+    "player": "Victor Wembanyama",
+    "team": "SAS",
+    "salary": 12000,
+    "proj": 63.9,
+    "value": 5.33
+   },
+   {
+    "rank": 8,
+    "player": "Charles Bassey",
+    "team": "GSW",
+    "salary": 5400,
+    "proj": 28.4,
+    "value": 5.26
+   },
+   {
     "rank": 9,
-    "player": "Jusuf Nurkic",
-    "team": "UTA",
-    "salary": 5500,
-    "proj": 30.2,
-    "value": 5.49
+    "player": "Derrick White",
+    "team": "BOS",
+    "salary": 6100,
+    "proj": 32.0,
+    "value": 5.25
    },
    {
     "rank": 10,
-    "player": "Pelle Larsson",
-    "team": "MIA",
-    "salary": 4100,
-    "proj": 22.5,
-    "value": 5.48
+    "player": "Gui Santos",
+    "team": "GSW",
+    "salary": 4300,
+    "proj": 22.4,
+    "value": 5.21
    }
   ],
   "leaves": [
-   "Klay Thompson",
-   "Collin Murray-Boyles"
+   "LeBron James",
+   "Kris Dunn"
   ],
   "enters": [
-   "Scotty Pippen Jr.",
-   "Isaiah Stewart"
+   "Charles Bassey",
+   "Gui Santos"
   ]
  },
  "disagree": [
   {
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "salary": 7900,
-   "avg_min": 31.3,
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4500,
+   "avg_min": 26.7,
    "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
+   "espn": "Out",
+   "counted_as": "Out"
   },
   {
-   "player": "Bones Hyland",
+   "player": "Donte DiVincenzo",
    "team": "MIN",
-   "salary": 6300,
-   "avg_min": 24.7,
+   "salary": 3000,
+   "avg_min": 24.1,
    "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
+   "espn": "Out",
+   "counted_as": "Out"
   },
   {
-   "player": "Jaylen Wells",
-   "team": "MEM",
-   "salary": 3800,
-   "avg_min": 22.7,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
-  },
-  {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "salary": 4100,
-   "avg_min": 19.5,
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "salary": 5200,
+   "avg_min": 23.1,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
