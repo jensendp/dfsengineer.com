@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T16:22:30-05:00",
+ "generated_at": "2026-12-25T16:53:33-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
   "draftkings": "2026-12-25T11:53:35-05:00",
-  "espn": "2026-12-25T15:21:52-05:00"
+  "espn": "2026-12-25T16:33:01-05:00"
  },
  "final": false,
  "games": [
@@ -46,6 +46,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-25T16:22:34-05:00",
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5100,
+   "old": null,
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-25T15:21:52-05:00",
    "player": "Jonathan Kuminga",
@@ -115,6 +124,37 @@
      "exp_min": 18.1,
      "proj": 12.7,
      "value": 3.98,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5100,
+   "avg_min": 29.4,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.6,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Kris Dunn",
+     "salary": 3500,
+     "avg_min": 19.5,
+     "exp_min": 22.3,
+     "proj": 19.8,
+     "value": 5.64,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Julian Strawther",
+     "salary": 3800,
+     "avg_min": 18.3,
+     "exp_min": 21.0,
+     "proj": 20.5,
+     "value": 5.4,
      "confirmed_starter": null
     }
    ]
@@ -201,6 +241,22 @@
   },
   {
    "rank": 2,
+   "player": "Kris Dunn",
+   "team": "DEN",
+   "position": "PG",
+   "salary": 3500,
+   "avg_min": 19.5,
+   "exp_min": 22.3,
+   "proj": 19.8,
+   "floor": 9.1,
+   "ceil": 31.7,
+   "value": 5.64,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 3,
    "player": "Klay Thompson",
    "team": "MIA",
    "position": "SG/SF",
@@ -216,7 +272,23 @@
    "flags": []
   },
   {
-   "rank": 3,
+   "rank": 4,
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "position": "SG/SF",
+   "salary": 3800,
+   "avg_min": 18.3,
+   "exp_min": 21.0,
+   "proj": 20.5,
+   "floor": 7.9,
+   "ceil": 33.9,
+   "value": 5.4,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 5,
    "player": "Aday Mara",
    "team": "OKC",
    "position": "PF/C",
@@ -232,7 +304,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 6,
    "player": "Mikal Bridges",
    "team": "NYK",
    "position": "SF",
@@ -248,7 +320,7 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 7,
    "player": "Karl-Anthony Towns",
    "team": "NYK",
    "position": "C",
@@ -264,7 +336,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 8,
    "player": "Victor Wembanyama",
    "team": "SAS",
    "position": "C",
@@ -280,7 +352,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 9,
    "player": "Derrick White",
    "team": "BOS",
    "position": "PG",
@@ -296,55 +368,23 @@
    "flags": []
   },
   {
-   "rank": 8,
-   "player": "LeBron James",
-   "team": "PHI",
-   "position": "PF",
-   "salary": 7300,
-   "avg_min": 33.2,
-   "exp_min": 33.3,
-   "proj": 37.9,
-   "floor": 23.9,
-   "ceil": 52.0,
-   "value": 5.2,
-   "status": "Questionable",
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Kris Dunn",
-   "team": "DEN",
-   "position": "PG",
-   "salary": 3500,
-   "avg_min": 19.5,
-   "exp_min": 20.4,
-   "proj": 18.1,
-   "floor": 7.5,
-   "ceil": 30.1,
-   "value": 5.17,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
    "rank": 10,
-   "player": "Brandon Williams",
-   "team": "GSW",
-   "position": "PG",
-   "salary": 3800,
-   "avg_min": 16.5,
-   "exp_min": 17.1,
-   "proj": 19.6,
-   "floor": 9.0,
-   "ceil": 31.6,
-   "value": 5.16,
+   "player": "Marvin Bagley III",
+   "team": "DEN",
+   "position": "C",
+   "salary": 3600,
+   "avg_min": 15.3,
+   "exp_min": 18.7,
+   "proj": 18.8,
+   "floor": 8.1,
+   "ceil": 30.7,
+   "value": 5.21,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-25T10:01:45-05:00",
+ "board_changed_at": "2026-12-25T16:33:01-05:00",
  "pending": [
   {
    "player": "LeBron James",
@@ -389,6 +429,14 @@
    },
    {
     "rank": 3,
+    "player": "Kris Dunn",
+    "team": "DEN",
+    "salary": 3500,
+    "proj": 19.8,
+    "value": 5.64
+   },
+   {
+    "rank": 4,
     "player": "Klay Thompson",
     "team": "MIA",
     "salary": 4400,
@@ -396,7 +444,15 @@
     "value": 5.51
    },
    {
-    "rank": 4,
+    "rank": 5,
+    "player": "Julian Strawther",
+    "team": "DEN",
+    "salary": 3800,
+    "proj": 20.5,
+    "value": 5.4
+   },
+   {
+    "rank": 6,
     "player": "Aday Mara",
     "team": "OKC",
     "salary": 6100,
@@ -404,7 +460,7 @@
     "value": 5.39
    },
    {
-    "rank": 5,
+    "rank": 7,
     "player": "Mikal Bridges",
     "team": "NYK",
     "salary": 5300,
@@ -412,7 +468,7 @@
     "value": 5.39
    },
    {
-    "rank": 6,
+    "rank": 8,
     "player": "Karl-Anthony Towns",
     "team": "NYK",
     "salary": 9200,
@@ -420,7 +476,7 @@
     "value": 5.34
    },
    {
-    "rank": 7,
+    "rank": 9,
     "player": "Victor Wembanyama",
     "team": "SAS",
     "salary": 12000,
@@ -428,37 +484,21 @@
     "value": 5.33
    },
    {
-    "rank": 8,
+    "rank": 10,
     "player": "Charles Bassey",
     "team": "GSW",
     "salary": 5400,
     "proj": 28.4,
     "value": 5.26
-   },
-   {
-    "rank": 9,
-    "player": "Derrick White",
-    "team": "BOS",
-    "salary": 6100,
-    "proj": 32.0,
-    "value": 5.25
-   },
-   {
-    "rank": 10,
-    "player": "Gui Santos",
-    "team": "GSW",
-    "salary": 4300,
-    "proj": 22.4,
-    "value": 5.21
    }
   ],
   "leaves": [
-   "LeBron James",
-   "Kris Dunn"
+   "Derrick White",
+   "Marvin Bagley III"
   ],
   "enters": [
-   "Charles Bassey",
-   "Gui Santos"
+   "Brandon Williams",
+   "Charles Bassey"
   ]
  },
  "disagree": [
@@ -468,6 +508,24 @@
    "salary": 6300,
    "avg_min": 33.6,
    "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7300,
+   "avg_min": 33.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5100,
+   "avg_min": 29.4,
+   "draftkings": null,
    "espn": "Out",
    "counted_as": "Out"
   },
@@ -497,6 +555,15 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Adem Bona",
+   "team": "PHI",
+   "salary": 3900,
+   "avg_min": 16.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
