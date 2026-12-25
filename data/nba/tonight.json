@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T10:01:45-05:00",
+ "generated_at": "2026-12-25T12:54:19-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
-  "draftkings": "2026-12-25T10:01:45-05:00",
-  "espn": "2026-12-25T09:00:39-05:00"
+  "draftkings": "2026-12-25T11:53:35-05:00",
+  "espn": "2026-12-25T11:53:37-05:00"
  },
  "final": false,
  "games": [
@@ -14,7 +14,7 @@
    "away": "SAS",
    "home": "NYK",
    "tip": "2026-12-25T12:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIA @ BOS",
@@ -155,7 +155,7 @@
    "ceil": 38.1,
    "value": 5.88,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
@@ -203,7 +203,7 @@
    "ceil": 42.0,
    "value": 5.39,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -219,7 +219,7 @@
    "ceil": 63.8,
    "value": 5.34,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -235,7 +235,7 @@
    "ceil": 78.5,
    "value": 5.33,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
