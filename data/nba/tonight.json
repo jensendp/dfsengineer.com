@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T17:54:23-05:00",
+ "generated_at": "2026-12-26T01:34:31-05:00",
  "slate_date": "2026-12-25",
  "draft_group_id": 158679,
  "as_of": {
   "draftkings": "2026-12-25T11:53:35-05:00",
-  "espn": "2026-12-25T16:53:38-05:00"
+  "espn": "2026-12-25T22:23:12-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "SAS @ NYK",
@@ -35,17 +35,35 @@
    "away": "OKC",
    "home": "MIN",
    "tip": "2026-12-25T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "DEN @ GSW",
    "away": "DEN",
    "home": "GSW",
    "tip": "2026-12-25T22:30:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-25T22:02:46-05:00",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "salary": 4500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-25T19:30:39-05:00",
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "salary": 3000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-25T16:22:34-05:00",
    "player": "Rui Hachimura",
@@ -155,37 +173,6 @@
      "exp_min": 21.0,
      "proj": 20.5,
      "value": 5.4,
-     "confirmed_starter": null
-    }
-   ]
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GSW",
-   "salary": 4500,
-   "avg_min": 26.7,
-   "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
-   },
-   "absorbers": [
-    {
-     "player": "Georges Niang",
-     "salary": 3300,
-     "avg_min": 17.3,
-     "exp_min": 16.6,
-     "proj": 11.8,
-     "value": 3.57,
-     "confirmed_starter": null
-    },
-    {
-     "player": "Brandon Williams",
-     "salary": 3800,
-     "avg_min": 16.5,
-     "exp_min": 17.1,
-     "proj": 19.6,
-     "value": 5.16,
      "confirmed_starter": null
     }
    ]
@@ -401,6 +388,20 @@
    "salary": 8300
   },
   {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "Questionable",
+   "avg_min": 26.7,
+   "salary": 4500
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "status": "Questionable",
+   "avg_min": 24.1,
+   "salary": 3000
+  },
+  {
    "player": "Adem Bona",
    "team": "PHI",
    "status": "Questionable",
@@ -530,13 +531,22 @@
    "counted_as": "Out"
   },
   {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "salary": 8300,
+   "avg_min": 28.0,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Draymond Green",
    "team": "GSW",
    "salary": 4500,
    "avg_min": 26.7,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Donte DiVincenzo",
@@ -544,8 +554,8 @@
    "salary": 3000,
    "avg_min": 24.1,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "De'Anthony Melton",
