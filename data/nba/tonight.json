@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T10:04:23-05:00",
+ "generated_at": "2026-12-26T13:52:42-05:00",
  "slate_date": "2026-12-26",
  "draft_group_id": 158835,
  "as_of": {
-  "draftkings": "2026-12-26T09:02:43-05:00",
-  "espn": "2026-12-26T09:02:49-05:00"
+  "draftkings": "2026-12-26T12:51:53-05:00",
+  "espn": "2026-12-26T12:51:55-05:00"
  },
  "final": false,
  "games": [
@@ -38,7 +38,17 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-26T12:51:53-05:00",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [],
  "board": [
   {
@@ -221,13 +231,6 @@
    "salary": 4500
   },
   {
-   "player": "Patrick Williams",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 19.6,
-   "salary": 4000
-  },
-  {
    "player": "Noa Essengue",
    "team": "CHI",
    "status": "Questionable",
@@ -351,11 +354,20 @@
    "counted_as": "Out"
   },
   {
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "avg_min": 19.6,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  },
+  {
    "player": "Bennedict Mathurin",
    "team": "NOP",
    "salary": 3000,
    "avg_min": 13.6,
-   "draftkings": "Questionable",
+   "draftkings": null,
    "espn": "Out",
    "counted_as": "Out"
   }
