@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T14:53:16-05:00",
+ "generated_at": "2026-12-26T18:52:53-05:00",
  "slate_date": "2026-12-26",
  "draft_group_id": 158835,
  "as_of": {
-  "draftkings": "2026-12-26T13:52:43-05:00",
-  "espn": "2026-12-26T13:52:45-05:00"
+  "draftkings": "2026-12-26T17:51:47-05:00",
+  "espn": "2026-12-26T17:51:51-05:00"
  },
  "final": false,
  "games": [
@@ -14,7 +14,7 @@
    "away": "NOP",
    "home": "BKN",
    "tip": "2026-12-26T18:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "TOR @ ORL",
@@ -73,7 +73,7 @@
    "ceil": 43.3,
    "value": 5.34,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -155,11 +155,27 @@
    "ceil": 49.1,
    "value": 5.09,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
    "rank": 7,
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "position": "PF",
+   "salary": 7400,
+   "avg_min": 35.4,
+   "exp_min": 34.0,
+   "proj": 37.3,
+   "floor": 23.2,
+   "ceil": 51.3,
+   "value": 5.04,
+   "status": null,
+   "starter": true,
+   "flags": []
+  },
+  {
+   "rank": 8,
    "player": "Santi Aldama",
    "team": "DAL",
    "position": "PF/C",
@@ -175,7 +191,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Trey Murphy III",
    "team": "BKN",
    "position": "SG/SF",
@@ -187,11 +203,11 @@
    "ceil": 45.2,
    "value": 4.94,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Duncan Robinson",
    "team": "DET",
    "position": "SG",
@@ -205,25 +221,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "position": "SF/PF",
-   "salary": 5100,
-   "avg_min": 31.8,
-   "exp_min": 33.2,
-   "proj": 24.9,
-   "floor": 12.3,
-   "ceil": 38.3,
-   "value": 4.89,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-26T09:02:49-05:00",
+ "board_changed_at": "2026-12-26T17:51:51-05:00",
  "pending": [
   {
    "player": "Jamison Battle",
@@ -300,6 +300,14 @@
    },
    {
     "rank": 7,
+    "player": "Zion Williamson",
+    "team": "NOP",
+    "salary": 7400,
+    "proj": 37.3,
+    "value": 5.04
+   },
+   {
+    "rank": 8,
     "player": "Santi Aldama",
     "team": "DAL",
     "salary": 4200,
@@ -307,7 +315,7 @@
     "value": 4.99
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Trey Murphy III",
     "team": "BKN",
     "salary": 6300,
@@ -315,20 +323,12 @@
     "value": 4.94
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Duncan Robinson",
     "team": "DET",
     "salary": 4700,
     "proj": 23.2,
     "value": 4.94
-   },
-   {
-    "rank": 10,
-    "player": "Tristan da Silva",
-    "team": "ORL",
-    "salary": 5100,
-    "proj": 24.9,
-    "value": 4.89
    }
   ],
   "leaves": [],
