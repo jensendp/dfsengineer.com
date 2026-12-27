@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T16:31:16-05:00",
+ "generated_at": "2026-12-27T17:32:06-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
-  "draftkings": "2026-12-27T16:05:49-05:00",
-  "espn": "2026-12-27T16:05:51-05:00"
+  "draftkings": "2026-12-27T16:31:17-05:00",
+  "espn": "2026-12-27T16:31:20-05:00"
  },
  "final": false,
  "games": [
@@ -53,6 +53,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-27T16:31:17-05:00",
+   "player": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "salary": 3600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:31:17-05:00",
+   "player": "Darius Garland",
+   "team": "LAC",
+   "salary": 7000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:31:17-05:00",
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "salary": 7200,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:31:17-05:00",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 4600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-27T16:05:49-05:00",
    "player": "T.J. McConnell",
@@ -324,6 +360,68 @@
    ]
   },
   {
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "salary": 7200,
+   "avg_min": 30.1,
+   "spread": {
+    "teammates": 7,
+    "min_gain": 1.7,
+    "max_gain": 1.8
+   },
+   "absorbers": [
+    {
+     "player": "Max Strus",
+     "salary": 5000,
+     "avg_min": 25.6,
+     "exp_min": 27.0,
+     "proj": 20.7,
+     "value": 4.13,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 5100,
+     "avg_min": 22.0,
+     "exp_min": 23.9,
+     "proj": 22.4,
+     "value": 4.4,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Darius Garland",
+   "team": "LAC",
+   "salary": 7000,
+   "avg_min": 28.6,
+   "spread": {
+    "teammates": 7,
+    "min_gain": 1.7,
+    "max_gain": 1.8
+   },
+   "absorbers": [
+    {
+     "player": "Max Strus",
+     "salary": 5000,
+     "avg_min": 25.6,
+     "exp_min": 27.0,
+     "proj": 20.7,
+     "value": 4.13,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 5100,
+     "avg_min": 22.0,
+     "exp_min": 23.9,
+     "proj": 22.4,
+     "value": 4.4,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "John Collins",
    "team": "DET",
    "salary": 5200,
@@ -436,6 +534,22 @@
   },
   {
    "rank": 2,
+   "player": "Baba Miller",
+   "team": "LAC",
+   "position": "PF/C",
+   "salary": 4600,
+   "avg_min": 19.7,
+   "exp_min": 26.2,
+   "proj": 25.9,
+   "floor": 13.3,
+   "ceil": 39.3,
+   "value": 5.64,
+   "status": "Questionable",
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 3,
    "player": "Ronald Holland II",
    "team": "DET",
    "position": "SF/PF",
@@ -451,7 +565,7 @@
    "flags": []
   },
   {
-   "rank": 3,
+   "rank": 4,
    "player": "Cam Spencer",
    "team": "MEM",
    "position": "PG",
@@ -467,7 +581,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "position": "PG/SG",
@@ -478,12 +592,12 @@
    "floor": 8.3,
    "ceil": 30.8,
    "value": 5.25,
-   "status": null,
+   "status": "Questionable",
    "starter": null,
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 6,
    "player": "Donovan Clingan",
    "team": "POR",
    "position": "C",
@@ -499,7 +613,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player": "Duncan Robinson",
    "team": "DET",
    "position": "SG",
@@ -515,7 +629,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Isaiah Joe",
    "team": "DET",
    "position": "SG/SF",
@@ -531,7 +645,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Obi Toppin",
    "team": "IND",
    "position": "PF/C",
@@ -547,7 +661,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "LaMelo Ball",
    "team": "MIN",
    "position": "PG",
@@ -561,25 +675,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Kevin Huerter",
-   "team": "DET",
-   "position": "SG/SF",
-   "salary": 4300,
-   "avg_min": 27.0,
-   "exp_min": 27.1,
-   "proj": 21.6,
-   "floor": 8.9,
-   "ceil": 34.9,
-   "value": 5.02,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-27T16:05:51-05:00",
+ "board_changed_at": "2026-12-27T16:31:20-05:00",
  "pending": [
   {
    "player": "Luka Doncic",
@@ -610,13 +708,6 @@
    "salary": 5100
   },
   {
-   "player": "Darius Garland",
-   "team": "LAC",
-   "status": "Questionable",
-   "avg_min": 28.6,
-   "salary": 7000
-  },
-  {
    "player": "Stephen Curry",
    "team": "GSW",
    "status": "Questionable",
@@ -629,6 +720,20 @@
    "status": "Questionable",
    "avg_min": 26.3,
    "salary": 3400
+  },
+  {
+   "player": "Baba Miller",
+   "team": "LAC",
+   "status": "Questionable",
+   "avg_min": 19.7,
+   "salary": 4600
+  },
+  {
+   "player": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "status": "Questionable",
+   "avg_min": 16.4,
+   "salary": 3600
   },
   {
    "player": "Johnny Furphy",
@@ -681,11 +786,11 @@
    },
    {
     "rank": 4,
-    "player": "Scotty Pippen Jr.",
+    "player": "Cam Spencer",
     "team": "MEM",
-    "salary": 3600,
-    "proj": 20.7,
-    "value": 5.76
+    "salary": 6800,
+    "proj": 38.0,
+    "value": 5.59
    },
    {
     "rank": 5,
@@ -697,14 +802,6 @@
    },
    {
     "rank": 6,
-    "player": "Cam Spencer",
-    "team": "MEM",
-    "salary": 6800,
-    "proj": 37.4,
-    "value": 5.51
-   },
-   {
-    "rank": 7,
     "player": "Brandon Williams",
     "team": "GSW",
     "salary": 3900,
@@ -712,7 +809,7 @@
     "value": 5.32
    },
    {
-    "rank": 8,
+    "rank": 7,
     "player": "Duncan Robinson",
     "team": "DET",
     "salary": 4700,
@@ -720,12 +817,20 @@
     "value": 5.29
    },
    {
-    "rank": 9,
+    "rank": 8,
     "player": "Isaiah Joe",
     "team": "DET",
     "salary": 5400,
     "proj": 28.4,
     "value": 5.27
+   },
+   {
+    "rank": 9,
+    "player": "Isaiah Stewart",
+    "team": "MEM",
+    "salary": 3500,
+    "proj": 18.4,
+    "value": 5.26
    },
    {
     "rank": 10,
@@ -737,12 +842,14 @@
    }
   ],
   "leaves": [
-   "LaMelo Ball",
-   "Kevin Huerter"
+   "Baba Miller",
+   "Scotty Pippen Jr.",
+   "LaMelo Ball"
   ],
   "enters": [
    "Larry Nance Jr.",
-   "Brandon Williams"
+   "Brandon Williams",
+   "Isaiah Stewart"
   ]
  },
  "disagree": [
@@ -756,22 +863,13 @@
    "counted_as": "Out"
   },
   {
-   "player": "Kris Murray",
-   "team": "MEM",
-   "salary": 3400,
-   "avg_min": 26.3,
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 4600,
+   "avg_min": 19.7,
    "draftkings": "Questionable",
    "espn": null,
    "counted_as": "Questionable"
-  },
-  {
-   "player": "Isaiah Jackson",
-   "team": "LAC",
-   "salary": 3800,
-   "avg_min": 14.4,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
   }
  ],
  "sources": [
