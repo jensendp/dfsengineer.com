@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T15:05:09-05:00",
+ "generated_at": "2026-12-27T16:05:48-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
-  "draftkings": "2026-12-27T14:04:34-05:00",
-  "espn": "2026-12-27T14:04:36-05:00"
+  "draftkings": "2026-12-27T15:05:11-05:00",
+  "espn": "2026-12-27T15:05:13-05:00"
  },
  "final": false,
  "games": [
@@ -560,15 +560,6 @@
    "avg_min": 32.2,
    "draftkings": "Questionable",
    "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Corey Kispert",
-   "team": "ATL",
-   "salary": 4300,
-   "avg_min": 22.1,
-   "draftkings": "Out",
-   "espn": null,
    "counted_as": "Out"
   },
   {
