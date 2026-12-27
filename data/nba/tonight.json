@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T16:05:48-05:00",
+ "generated_at": "2026-12-27T16:31:16-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
-  "draftkings": "2026-12-27T15:05:11-05:00",
-  "espn": "2026-12-27T15:05:13-05:00"
+  "draftkings": "2026-12-27T16:05:49-05:00",
+  "espn": "2026-12-27T16:05:51-05:00"
  },
  "final": false,
  "games": [
@@ -53,6 +53,78 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "salary": 4000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Stephon Castle",
+   "team": "SAS",
+   "salary": 8200,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "salary": 7600,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7700,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 3400,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 3200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Johnny Furphy",
+   "team": "IND",
+   "salary": 3300,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-27T16:05:49-05:00",
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "salary": 5500,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-27T14:04:34-05:00",
    "player": "Victor Wembanyama",
@@ -133,7 +205,7 @@
    "salary": 12200,
    "avg_min": 34.5,
    "spread": {
-    "teammates": 7,
+    "teammates": 6,
     "min_gain": 1.7,
     "max_gain": 1.8
    },
@@ -154,6 +226,99 @@
      "exp_min": 22.1,
      "proj": 15.8,
      "value": 4.04,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7700,
+   "avg_min": 33.4,
+   "spread": {
+    "teammates": 8,
+    "min_gain": 1.7,
+    "max_gain": 1.8
+   },
+   "absorbers": [
+    {
+     "player": "Dean Wade",
+     "salary": 3700,
+     "avg_min": 26.7,
+     "exp_min": 24.6,
+     "proj": 14.2,
+     "value": 3.84,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "salary": 3200,
+     "avg_min": 23.4,
+     "exp_min": 21.5,
+     "proj": 12.6,
+     "value": 3.95,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "salary": 5500,
+   "avg_min": 30.9,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.7,
+    "max_gain": 4.5
+   },
+   "absorbers": [
+    {
+     "player": "Kelly Oubre Jr.",
+     "salary": 5400,
+     "avg_min": 28.5,
+     "exp_min": 28.8,
+     "proj": 25.0,
+     "value": 4.63,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Obi Toppin",
+     "salary": 4200,
+     "avg_min": 20.0,
+     "exp_min": 21.3,
+     "proj": 21.6,
+     "value": 5.15,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "salary": 7600,
+   "avg_min": 30.6,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.7,
+    "max_gain": 4.5
+   },
+   "absorbers": [
+    {
+     "player": "Kelly Oubre Jr.",
+     "salary": 5400,
+     "avg_min": 28.5,
+     "exp_min": 28.8,
+     "proj": 25.0,
+     "value": 4.63,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Obi Toppin",
+     "salary": 4200,
+     "avg_min": 20.0,
+     "exp_min": 21.3,
+     "proj": 21.6,
+     "value": 5.15,
      "confirmed_starter": null
     }
    ]
@@ -367,6 +532,22 @@
   },
   {
    "rank": 8,
+   "player": "Obi Toppin",
+   "team": "IND",
+   "position": "PF/C",
+   "salary": 4200,
+   "avg_min": 20.0,
+   "exp_min": 21.3,
+   "proj": 21.6,
+   "floor": 9.0,
+   "ceil": 35.0,
+   "value": 5.15,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 9,
    "player": "LaMelo Ball",
    "team": "MIN",
    "position": "PG",
@@ -382,7 +563,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Kevin Huerter",
    "team": "DET",
    "position": "SG/SF",
@@ -396,25 +577,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Devin Vassell",
-   "team": "SAS",
-   "position": "SF/PF",
-   "salary": 5600,
-   "avg_min": 33.5,
-   "exp_min": 34.3,
-   "proj": 28.1,
-   "floor": 15.4,
-   "ceil": 41.4,
-   "value": 5.01,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-27T14:04:36-05:00",
+ "board_changed_at": "2026-12-27T16:05:51-05:00",
  "pending": [
   {
    "player": "Luka Doncic",
@@ -422,6 +587,13 @@
    "status": "Questionable",
    "avg_min": 35.2,
    "salary": 11700
+  },
+  {
+   "player": "Stephon Castle",
+   "team": "SAS",
+   "status": "Questionable",
+   "avg_min": 33.9,
+   "salary": 8200
   },
   {
    "player": "Jonathan Kuminga",
@@ -452,6 +624,27 @@
    "salary": 8500
   },
   {
+   "player": "Kris Murray",
+   "team": "MEM",
+   "status": "Questionable",
+   "avg_min": 26.3,
+   "salary": 3400
+  },
+  {
+   "player": "Johnny Furphy",
+   "team": "IND",
+   "status": "Questionable",
+   "avg_min": 16.3,
+   "salary": 3300
+  },
+  {
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "status": "Questionable",
+   "avg_min": 15.4,
+   "salary": 4000
+  },
+  {
    "player": "Tolu Smith",
    "team": "DET",
    "status": "Questionable",
@@ -464,6 +657,22 @@
   "rows": [
    {
     "rank": 1,
+    "player": "Larry Nance Jr.",
+    "team": "IND",
+    "salary": 3100,
+    "proj": 18.2,
+    "value": 5.88
+   },
+   {
+    "rank": 2,
+    "player": "Tobias Harris",
+    "team": "SAS",
+    "salary": 4500,
+    "proj": 26.3,
+    "value": 5.85
+   },
+   {
+    "rank": 3,
     "player": "Ronald Holland II",
     "team": "DET",
     "salary": 3300,
@@ -471,23 +680,31 @@
     "value": 5.81
    },
    {
-    "rank": 2,
-    "player": "Tobias Harris",
-    "team": "SAS",
-    "salary": 4500,
-    "proj": 25.6,
-    "value": 5.68
+    "rank": 4,
+    "player": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "salary": 3600,
+    "proj": 20.7,
+    "value": 5.76
    },
    {
-    "rank": 3,
+    "rank": 5,
+    "player": "Obi Toppin",
+    "team": "IND",
+    "salary": 4200,
+    "proj": 23.4,
+    "value": 5.58
+   },
+   {
+    "rank": 6,
     "player": "Cam Spencer",
     "team": "MEM",
     "salary": 6800,
-    "proj": 36.5,
-    "value": 5.36
+    "proj": 37.4,
+    "value": 5.51
    },
    {
-    "rank": 4,
+    "rank": 7,
     "player": "Brandon Williams",
     "team": "GSW",
     "salary": 3900,
@@ -495,7 +712,7 @@
     "value": 5.32
    },
    {
-    "rank": 5,
+    "rank": 8,
     "player": "Duncan Robinson",
     "team": "DET",
     "salary": 4700,
@@ -503,7 +720,7 @@
     "value": 5.29
    },
    {
-    "rank": 6,
+    "rank": 9,
     "player": "Isaiah Joe",
     "team": "DET",
     "salary": 5400,
@@ -511,45 +728,21 @@
     "value": 5.27
    },
    {
-    "rank": 7,
-    "player": "Scotty Pippen Jr.",
-    "team": "MEM",
-    "salary": 3600,
-    "proj": 18.9,
-    "value": 5.25
-   },
-   {
-    "rank": 8,
+    "rank": 10,
     "player": "Donovan Clingan",
     "team": "POR",
     "salary": 6300,
     "proj": 32.9,
     "value": 5.22
-   },
-   {
-    "rank": 9,
-    "player": "Kevin Huerter",
-    "team": "DET",
-    "salary": 4300,
-    "proj": 22.4,
-    "value": 5.21
-   },
-   {
-    "rank": 10,
-    "player": "Paul Reed",
-    "team": "DET",
-    "salary": 4500,
-    "proj": 23.4,
-    "value": 5.19
    }
   ],
   "leaves": [
    "LaMelo Ball",
-   "Devin Vassell"
+   "Kevin Huerter"
   ],
   "enters": [
-   "Brandon Williams",
-   "Paul Reed"
+   "Larry Nance Jr.",
+   "Brandon Williams"
   ]
  },
  "disagree": [
@@ -561,6 +754,15 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 3400,
+   "avg_min": 26.3,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Isaiah Jackson",
