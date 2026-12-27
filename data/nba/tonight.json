@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T19:33:36-05:00",
+ "generated_at": "2026-12-26T23:01:42-05:00",
  "slate_date": "2026-12-26",
  "draft_group_id": 158835,
  "as_of": {
   "draftkings": "2026-12-26T17:51:47-05:00",
-  "espn": "2026-12-26T18:52:57-05:00"
+  "espn": "2026-12-26T19:54:22-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "NOP @ BKN",
@@ -28,17 +28,26 @@
    "away": "DET",
    "home": "CHI",
    "tip": "2026-12-26T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHX @ DAL",
    "away": "PHX",
    "home": "DAL",
    "tip": "2026-12-26T20:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-26T19:33:40-05:00",
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "salary": 5100,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-26T18:52:57-05:00",
    "player": "Jamison Battle",
@@ -251,6 +260,22 @@
   },
   {
    "rank": 9,
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "position": "PG/SG",
+   "salary": 5100,
+   "avg_min": 27.5,
+   "exp_min": 28.0,
+   "proj": 25.4,
+   "floor": 12.7,
+   "ceil": 38.8,
+   "value": 4.98,
+   "status": "Questionable",
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 10,
    "player": "Trey Murphy III",
    "team": "BKN",
    "position": "SG/SF",
@@ -264,25 +289,9 @@
    "status": null,
    "starter": true,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "position": "SG",
-   "salary": 4700,
-   "avg_min": 29.9,
-   "exp_min": 28.3,
-   "proj": 23.2,
-   "floor": 10.6,
-   "ceil": 36.6,
-   "value": 4.94,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-26T17:51:51-05:00",
+ "board_changed_at": "2026-12-26T19:54:22-05:00",
  "pending": [
   {
    "player": "Caleb Wilson",
@@ -297,6 +306,13 @@
    "status": "Questionable",
    "avg_min": 28.4,
    "salary": 5800
+  },
+  {
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "status": "Questionable",
+   "avg_min": 27.5,
+   "salary": 5100
   },
   {
    "player": "Naji Marshall",
@@ -397,8 +413,12 @@
     "value": 4.94
    }
   ],
-  "leaves": [],
-  "enters": []
+  "leaves": [
+   "Collin Gillespie"
+  ],
+  "enters": [
+   "Duncan Robinson"
+  ]
  },
  "disagree": [
   {
@@ -425,8 +445,8 @@
    "salary": 5100,
    "avg_min": 27.5,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Jamison Battle",
@@ -442,6 +462,15 @@
    "team": "DAL",
    "salary": 4500,
    "avg_min": 20.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3300,
+   "avg_min": 15.5,
    "draftkings": "Questionable",
    "espn": null,
    "counted_as": "Questionable"
