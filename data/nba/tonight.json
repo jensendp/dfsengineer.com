@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T18:52:53-05:00",
+ "generated_at": "2026-12-26T19:33:36-05:00",
  "slate_date": "2026-12-26",
  "draft_group_id": 158835,
  "as_of": {
   "draftkings": "2026-12-26T17:51:47-05:00",
-  "espn": "2026-12-26T17:51:51-05:00"
+  "espn": "2026-12-26T18:52:57-05:00"
  },
  "final": false,
  "games": [
@@ -21,7 +21,7 @@
    "away": "TOR",
    "home": "ORL",
    "tip": "2026-12-26T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "DET @ CHI",
@@ -39,6 +39,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-26T18:52:57-05:00",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-26T18:52:57-05:00",
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "salary": 5800,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-26T18:52:57-05:00",
+   "player": "Caleb Wilson",
+   "team": "CHI",
+   "salary": 6000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-26T13:52:45-05:00",
    "player": "Bennedict Mathurin",
@@ -58,7 +85,39 @@
    "source": "DraftKings"
   }
  ],
- "minutes": [],
+ "minutes": [
+  {
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "avg_min": 21.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Ja'Kobe Walter",
+     "salary": 4500,
+     "avg_min": 29.9,
+     "exp_min": 28.2,
+     "proj": 19.6,
+     "value": 4.36,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "salary": 6800,
+     "avg_min": 25.9,
+     "exp_min": 27.1,
+     "proj": 29.5,
+     "value": 4.34,
+     "confirmed_starter": null
+    }
+   ]
+  }
+ ],
  "board": [
   {
    "rank": 1,
@@ -226,11 +285,18 @@
  "board_changed_at": "2026-12-26T17:51:51-05:00",
  "pending": [
   {
-   "player": "Jamison Battle",
+   "player": "Caleb Wilson",
+   "team": "CHI",
+   "status": "Questionable",
+   "avg_min": 30.7,
+   "salary": 6000
+  },
+  {
+   "player": "Jakob Poeltl",
    "team": "TOR",
    "status": "Questionable",
-   "avg_min": 21.6,
-   "salary": 4400
+   "avg_min": 28.4,
+   "salary": 5800
   },
   {
    "player": "Naji Marshall",
@@ -341,8 +407,8 @@
    "salary": 6000,
    "avg_min": 30.7,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Jakob Poeltl",
@@ -350,8 +416,8 @@
    "salary": 5800,
    "avg_min": 28.4,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "Collin Gillespie",
@@ -361,6 +427,24 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "avg_min": 21.6,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Naji Marshall",
+   "team": "DAL",
+   "salary": 4500,
+   "avg_min": 20.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
