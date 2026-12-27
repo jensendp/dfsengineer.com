@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T10:02:01-05:00",
+ "generated_at": "2026-12-27T12:03:18-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
-  "draftkings": "2026-12-27T09:00:51-05:00",
-  "espn": "2026-12-27T09:00:53-05:00"
+  "draftkings": "2026-12-27T11:02:41-05:00",
+  "espn": "2026-12-27T11:02:43-05:00"
  },
  "final": false,
  "games": [
@@ -434,10 +434,10 @@
    "counted_as": "Out"
   },
   {
-   "player": "Spencer Jones",
-   "team": "DEN",
-   "salary": 3000,
-   "avg_min": 14.7,
+   "player": "Isaiah Jackson",
+   "team": "LAC",
+   "salary": 3800,
+   "avg_min": 14.4,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
