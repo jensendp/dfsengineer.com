@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T17:32:06-05:00",
+ "generated_at": "2026-12-27T18:33:31-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
-  "draftkings": "2026-12-27T16:31:17-05:00",
-  "espn": "2026-12-27T16:31:20-05:00"
+  "draftkings": "2026-12-27T17:52:48-05:00",
+  "espn": "2026-12-27T17:52:52-05:00"
  },
  "final": false,
  "games": [
@@ -53,6 +53,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-27T17:32:07-05:00",
+   "player": "Tolu Smith",
+   "team": "DET",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-27T16:31:17-05:00",
    "player": "Scotty Pippen Jr.",
@@ -427,27 +436,27 @@
    "salary": 5200,
    "avg_min": 24.6,
    "spread": {
-    "teammates": 0,
-    "min_gain": null,
-    "max_gain": null
+    "teammates": 6,
+    "min_gain": 1.7,
+    "max_gain": 1.8
    },
    "absorbers": [
     {
      "player": "Kevin Huerter",
      "salary": 4300,
      "avg_min": 27.0,
-     "exp_min": 27.1,
-     "proj": 21.6,
-     "value": 5.02,
+     "exp_min": 28.0,
+     "proj": 22.4,
+     "value": 5.21,
      "confirmed_starter": null
     },
     {
      "player": "Paul Reed",
      "salary": 4500,
      "avg_min": 18.6,
-     "exp_min": 19.3,
-     "proj": 21.9,
-     "value": 4.88,
+     "exp_min": 20.6,
+     "proj": 23.4,
+     "value": 5.19,
      "confirmed_starter": null
     }
    ]
@@ -518,6 +527,22 @@
  "board": [
   {
    "rank": 1,
+   "player": "Ronald Holland II",
+   "team": "DET",
+   "position": "SF/PF",
+   "salary": 3300,
+   "avg_min": 17.3,
+   "exp_min": 19.6,
+   "proj": 19.2,
+   "floor": 8.5,
+   "ceil": 31.1,
+   "value": 5.81,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 2,
    "player": "Tobias Harris",
    "team": "SAS",
    "position": "PF",
@@ -533,7 +558,7 @@
    "flags": []
   },
   {
-   "rank": 2,
+   "rank": 3,
    "player": "Baba Miller",
    "team": "LAC",
    "position": "PF/C",
@@ -545,22 +570,6 @@
    "ceil": 39.3,
    "value": 5.64,
    "status": "Questionable",
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 3,
-   "player": "Ronald Holland II",
-   "team": "DET",
-   "position": "SF/PF",
-   "salary": 3300,
-   "avg_min": 17.3,
-   "exp_min": 18.4,
-   "proj": 17.9,
-   "floor": 7.3,
-   "ceil": 29.9,
-   "value": 5.44,
-   "status": null,
    "starter": null,
    "flags": []
   },
@@ -582,6 +591,38 @@
   },
   {
    "rank": 5,
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "position": "SG",
+   "salary": 4700,
+   "avg_min": 30.3,
+   "exp_min": 30.0,
+   "proj": 24.9,
+   "floor": 12.2,
+   "ceil": 38.2,
+   "value": 5.29,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 6,
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "position": "SG/SF",
+   "salary": 5400,
+   "avg_min": 31.0,
+   "exp_min": 30.0,
+   "proj": 28.4,
+   "floor": 15.8,
+   "ceil": 41.8,
+   "value": 5.27,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 7,
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "position": "PG/SG",
@@ -597,7 +638,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 8,
    "player": "Donovan Clingan",
    "team": "POR",
    "position": "C",
@@ -613,71 +654,39 @@
    "flags": []
   },
   {
-   "rank": 7,
-   "player": "Duncan Robinson",
+   "rank": 9,
+   "player": "Kevin Huerter",
    "team": "DET",
-   "position": "SG",
-   "salary": 4700,
-   "avg_min": 30.3,
-   "exp_min": 29.7,
-   "proj": 24.5,
-   "floor": 11.8,
-   "ceil": 37.8,
+   "position": "SG/SF",
+   "salary": 4300,
+   "avg_min": 27.0,
+   "exp_min": 28.0,
+   "proj": 22.4,
+   "floor": 9.7,
+   "ceil": 35.8,
    "value": 5.21,
    "status": null,
    "starter": null,
    "flags": []
   },
   {
-   "rank": 8,
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "position": "SG/SF",
-   "salary": 5400,
-   "avg_min": 31.0,
-   "exp_min": 29.7,
-   "proj": 28.0,
-   "floor": 15.3,
-   "ceil": 41.4,
-   "value": 5.18,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Obi Toppin",
-   "team": "IND",
-   "position": "PF/C",
-   "salary": 4200,
-   "avg_min": 20.0,
-   "exp_min": 21.3,
-   "proj": 21.6,
-   "floor": 9.0,
-   "ceil": 35.0,
-   "value": 5.15,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
    "rank": 10,
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "position": "PG",
-   "salary": 8600,
-   "avg_min": 32.8,
-   "exp_min": 33.8,
-   "proj": 43.3,
-   "floor": 26.5,
-   "ceil": 58.0,
-   "value": 5.04,
+   "player": "Paul Reed",
+   "team": "DET",
+   "position": "C",
+   "salary": 4500,
+   "avg_min": 18.6,
+   "exp_min": 20.6,
+   "proj": 23.4,
+   "floor": 10.7,
+   "ceil": 36.7,
+   "value": 5.19,
    "status": null,
    "starter": null,
    "flags": []
   }
  ],
- "board_changed_at": "2026-12-27T16:31:20-05:00",
+ "board_changed_at": "2026-12-27T17:52:52-05:00",
  "pending": [
   {
    "player": "Luka Doncic",
@@ -748,13 +757,6 @@
    "status": "Questionable",
    "avg_min": 15.4,
    "salary": 4000
-  },
-  {
-   "player": "Tolu Smith",
-   "team": "DET",
-   "status": "Questionable",
-   "avg_min": 14.3,
-   "salary": 3000
   }
  ],
  "swing": {
@@ -844,10 +846,12 @@
   "leaves": [
    "Baba Miller",
    "Scotty Pippen Jr.",
-   "LaMelo Ball"
+   "Kevin Huerter",
+   "Paul Reed"
   ],
   "enters": [
    "Larry Nance Jr.",
+   "Obi Toppin",
    "Brandon Williams",
    "Isaiah Stewart"
   ]
@@ -861,15 +865,6 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
-  },
-  {
-   "player": "Baba Miller",
-   "team": "LAC",
-   "salary": 4600,
-   "avg_min": 19.7,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
   }
  ],
  "sources": [
