@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T10:04:46-05:00",
+ "generated_at": "2026-12-28T12:31:06-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
-  "draftkings": "2026-12-28T09:03:35-05:00",
-  "espn": "2026-12-28T09:03:37-05:00"
+  "draftkings": "2026-12-28T12:31:06-05:00",
+  "espn": "2026-12-28T11:29:42-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-28T11:05:23-05:00",
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5200,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-28T11:05:23-05:00",
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "salary": 3500,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-28T11:05:23-05:00",
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "salary": 4000,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-28T11:05:23-05:00",
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 6300,
+   "old": "Out",
+   "new": "Questionable",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-28T09:03:35-05:00",
    "player": "Stephen Curry",
@@ -312,11 +348,39 @@
    "salary": 6100
   },
   {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "status": "Questionable",
+   "avg_min": 29.4,
+   "salary": 5200
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "status": "Questionable",
+   "avg_min": 24.9,
+   "salary": 6300
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "status": "Questionable",
+   "avg_min": 23.6,
+   "salary": 4000
+  },
+  {
    "player": "Jamison Battle",
    "team": "TOR",
    "status": "Questionable",
    "avg_min": 21.6,
    "salary": 4200
+  },
+  {
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "status": "Questionable",
+   "avg_min": 16.2,
+   "salary": 3500
   }
  ],
  "swing": {
@@ -410,7 +474,44 @@
    "Rudy Gobert"
   ]
  },
- "disagree": [],
+ "disagree": [
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 5600,
+   "avg_min": 27.3,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "salary": 4100,
+   "avg_min": 18.1,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 3600,
+   "avg_min": 17.8,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Spencer Jones",
+   "team": "DEN",
+   "salary": 3000,
+   "avg_min": 14.7,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  }
+ ],
  "sources": [
   "DraftKings",
   "ESPN"
