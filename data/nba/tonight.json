@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T12:31:06-05:00",
+ "generated_at": "2026-12-28T16:33:14-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
-  "draftkings": "2026-12-28T12:31:06-05:00",
-  "espn": "2026-12-28T11:29:42-05:00"
+  "draftkings": "2026-12-28T15:32:43-05:00",
+  "espn": "2026-12-28T15:32:46-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-28T15:32:46-05:00",
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "salary": 4000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-28T15:32:43-05:00",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6100,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-28T15:32:43-05:00",
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "salary": 3500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-28T15:32:43-05:00",
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 6300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-28T11:05:23-05:00",
    "player": "Rui Hachimura",
@@ -114,6 +150,37 @@
  ],
  "minutes": [
   {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6100,
+   "avg_min": 31.8,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.8,
+    "max_gain": 1.9
+   },
+   "absorbers": [
+    {
+     "player": "Trey Lyles",
+     "salary": 4700,
+     "avg_min": 24.1,
+     "exp_min": 23.9,
+     "proj": 19.7,
+     "value": 4.18,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Zyon Pullin",
+     "salary": 3800,
+     "avg_min": 15.3,
+     "exp_min": 17.8,
+     "proj": 15.6,
+     "value": 4.12,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Stephen Curry",
    "team": "GSW",
    "salary": 8300,
@@ -171,6 +238,37 @@
      "exp_min": 22.4,
      "proj": 17.1,
      "value": 4.76,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 6300,
+   "avg_min": 24.9,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.8,
+    "max_gain": 1.9
+   },
+   "absorbers": [
+    {
+     "player": "Trey Lyles",
+     "salary": 4700,
+     "avg_min": 24.1,
+     "exp_min": 23.9,
+     "proj": 19.7,
+     "value": 4.18,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Zyon Pullin",
+     "salary": 3800,
+     "avg_min": 15.3,
+     "exp_min": 17.8,
+     "proj": 15.6,
+     "value": 4.12,
      "confirmed_starter": null
     }
    ]
@@ -275,6 +373,22 @@
   },
   {
    "rank": 7,
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "position": "C",
+   "salary": 6600,
+   "avg_min": 34.2,
+   "exp_min": 35.5,
+   "proj": 33.7,
+   "floor": 19.7,
+   "ceil": 47.8,
+   "value": 5.1,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 8,
    "player": "Jeremiah Fears",
    "team": "NOP",
    "position": "PG",
@@ -290,7 +404,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "James Harden",
    "team": "CLE",
    "position": "PG",
@@ -306,7 +420,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Collin Gillespie",
    "team": "PHX",
    "position": "PG/SG",
@@ -320,33 +434,10 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "position": "SG/SF",
-   "salary": 3900,
-   "avg_min": 18.8,
-   "exp_min": 20.0,
-   "proj": 19.8,
-   "floor": 9.1,
-   "ceil": 31.7,
-   "value": 5.07,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-28T09:03:37-05:00",
+ "board_changed_at": "2026-12-28T15:32:46-05:00",
  "pending": [
-  {
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 31.8,
-   "salary": 6100
-  },
   {
    "player": "Rui Hachimura",
    "team": "DEN",
@@ -355,32 +446,11 @@
    "salary": 5200
   },
   {
-   "player": "Bones Hyland",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 24.9,
-   "salary": 6300
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 23.6,
-   "salary": 4000
-  },
-  {
    "player": "Jamison Battle",
    "team": "TOR",
    "status": "Questionable",
    "avg_min": 21.6,
    "salary": 4200
-  },
-  {
-   "player": "Jaylen Clark",
-   "team": "MIN",
-   "status": "Questionable",
-   "avg_min": 16.2,
-   "salary": 3500
   }
  ],
  "swing": {
@@ -467,48 +537,17 @@
     "value": 5.08
    }
   ],
-  "leaves": [
-   "Julian Strawther"
-  ],
-  "enters": [
-   "Rudy Gobert"
-  ]
+  "leaves": [],
+  "enters": []
  },
  "disagree": [
   {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "salary": 5600,
-   "avg_min": 27.3,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "salary": 4100,
-   "avg_min": 18.1,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Trevon Brazile",
+   "player": "DeMar DeRozan",
    "team": "DEN",
-   "salary": 3600,
-   "avg_min": 17.8,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Spencer Jones",
-   "team": "DEN",
-   "salary": 3000,
-   "avg_min": 14.7,
-   "draftkings": "Questionable",
-   "espn": "Out",
+   "salary": 3800,
+   "avg_min": 18.4,
+   "draftkings": "Out",
+   "espn": null,
    "counted_as": "Out"
   }
  ],
