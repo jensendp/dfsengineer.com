@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T20:01:02-05:00",
+ "generated_at": "2026-12-27T20:32:17-05:00",
  "slate_date": "2026-12-27",
  "draft_group_id": 158912,
  "as_of": {
   "draftkings": "2026-12-27T18:54:08-05:00",
-  "espn": "2026-12-27T19:50:31-05:00"
+  "espn": "2026-12-27T20:21:45-05:00"
  },
  "final": false,
  "games": [
@@ -35,7 +35,7 @@
    "away": "MIN",
    "home": "GSW",
    "tip": "2026-12-27T20:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MEM @ LAL",
@@ -962,6 +962,15 @@
    "counted_as": "Out"
   },
   {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6400,
+   "avg_min": 33.6,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Joel Embiid",
    "team": "PHI",
    "salary": 8100,
@@ -987,6 +996,15 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "salary": 3600,
+   "avg_min": 16.4,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   },
   {
    "player": "T.J. McConnell",
