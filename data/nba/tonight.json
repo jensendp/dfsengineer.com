@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T10:05:26-05:00",
+ "generated_at": "2026-12-29T14:07:42-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
-  "draftkings": "2026-12-29T09:04:10-05:00",
-  "espn": "2026-12-29T09:04:12-05:00"
+  "draftkings": "2026-12-29T13:07:10-05:00",
+  "espn": "2026-12-29T13:07:12-05:00"
  },
  "final": false,
  "games": [
@@ -73,7 +73,17 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-29T13:07:10-05:00",
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7500,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [],
  "board": [
   {
@@ -282,6 +292,13 @@
    "salary": 7600
   },
   {
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "status": "Questionable",
+   "avg_min": 29.2,
+   "salary": 7500
+  },
+  {
    "player": "Darius Garland",
    "team": "LAC",
    "status": "Questionable",
@@ -377,47 +394,58 @@
    },
    {
     "rank": 7,
-    "player": "Tyrese Maxey",
+    "player": "Dominick Barlow",
     "team": "PHI",
-    "salary": 8100,
-    "proj": 40.9,
-    "value": 5.05
+    "salary": 3500,
+    "proj": 18.0,
+    "value": 5.16
    },
    {
     "rank": 8,
-    "player": "VJ Edgecombe",
+    "player": "Tyrese Maxey",
     "team": "PHI",
-    "salary": 6400,
-    "proj": 32.3,
-    "value": 5.04
+    "salary": 8100,
+    "proj": 41.1,
+    "value": 5.08
    },
    {
     "rank": 9,
+    "player": "VJ Edgecombe",
+    "team": "PHI",
+    "salary": 6400,
+    "proj": 32.4,
+    "value": 5.06
+   },
+   {
+    "rank": 10,
     "player": "Mikel Brown Jr.",
     "team": "BKN",
     "salary": 5700,
     "proj": 28.6,
     "value": 5.02
-   },
-   {
-    "rank": 10,
-    "player": "Isaiah Hartenstein",
-    "team": "OKC",
-    "salary": 6600,
-    "proj": 33.1,
-    "value": 5.01
    }
   ],
   "leaves": [
+   "Isaiah Hartenstein",
    "Kel'el Ware",
    "Morez Johnson"
   ],
   "enters": [
+   "Dominick Barlow",
    "Tyrese Maxey",
    "VJ Edgecombe"
   ]
  },
  "disagree": [
+  {
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7500,
+   "avg_min": 29.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
   {
    "player": "Moussa Diabate",
    "team": "CHA",
