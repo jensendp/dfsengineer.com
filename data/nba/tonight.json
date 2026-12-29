@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T16:33:14-05:00",
+ "generated_at": "2026-12-28T19:20:28-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
-  "draftkings": "2026-12-28T15:32:43-05:00",
-  "espn": "2026-12-28T15:32:46-05:00"
+  "draftkings": "2026-12-28T19:05:01-05:00",
+  "espn": "2026-12-28T19:05:04-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-28T19:05:04-05:00",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4200,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-28T15:32:46-05:00",
    "player": "Donte DiVincenzo",
@@ -444,13 +453,6 @@
    "status": "Questionable",
    "avg_min": 29.4,
    "salary": 5200
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "status": "Questionable",
-   "avg_min": 21.6,
-   "salary": 4200
   }
  ],
  "swing": {
