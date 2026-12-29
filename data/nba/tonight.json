@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T15:08:18-05:00",
+ "generated_at": "2026-12-29T17:09:27-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
-  "draftkings": "2026-12-29T14:07:43-05:00",
-  "espn": "2026-12-29T14:07:45-05:00"
+  "draftkings": "2026-12-29T16:08:55-05:00",
+  "espn": "2026-12-29T16:08:56-05:00"
  },
  "final": false,
  "games": [
@@ -75,6 +75,24 @@
  ],
  "changes": [
   {
+   "time": "2026-12-29T16:08:55-05:00",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5300,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-29T16:08:55-05:00",
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7500,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
    "time": "2026-12-29T14:07:43-05:00",
    "player": "Ryan Rollins",
    "team": "MIL",
@@ -94,6 +112,37 @@
   }
  ],
  "minutes": [
+  {
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7500,
+   "avg_min": 29.2,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Dean Wade",
+     "salary": 3600,
+     "avg_min": 26.5,
+     "exp_min": 22.9,
+     "proj": 13.4,
+     "value": 3.72,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "salary": 3100,
+     "avg_min": 23.4,
+     "exp_min": 20.7,
+     "proj": 12.1,
+     "value": 3.9,
+     "confirmed_starter": null
+    }
+   ]
+  },
   {
    "player": "Ryan Rollins",
    "team": "MIL",
@@ -241,6 +290,22 @@
   },
   {
    "rank": 8,
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "position": "C",
+   "salary": 7900,
+   "avg_min": 32.1,
+   "exp_min": 31.4,
+   "proj": 40.3,
+   "floor": 23.5,
+   "ceil": 55.0,
+   "value": 5.1,
+   "status": "Questionable",
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 9,
    "player": "Mikel Brown Jr.",
    "team": "BKN",
    "position": "PG",
@@ -256,7 +321,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Isaiah Hartenstein",
    "team": "OKC",
    "position": "C",
@@ -270,25 +335,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Morez Johnson",
-   "team": "DAL",
-   "position": "PF/C",
-   "salary": 5000,
-   "avg_min": 23.6,
-   "exp_min": 27.6,
-   "proj": 24.9,
-   "floor": 12.2,
-   "ceil": 38.2,
-   "value": 4.97,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-29T09:04:12-05:00",
+ "board_changed_at": "2026-12-29T16:08:56-05:00",
  "pending": [
   {
    "player": "Naz Reid",
@@ -333,13 +382,6 @@
    "salary": 7600
   },
   {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "status": "Questionable",
-   "avg_min": 29.2,
-   "salary": 7500
-  },
-  {
    "player": "Darius Garland",
    "team": "LAC",
    "status": "Questionable",
@@ -359,6 +401,13 @@
    "status": "Questionable",
    "avg_min": 26.3,
    "salary": 3400
+  },
+  {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "status": "Questionable",
+   "avg_min": 25.5,
+   "salary": 5300
   },
   {
    "player": "Nic Claxton",
@@ -467,9 +516,9 @@
    }
   ],
   "leaves": [
+   "Joel Embiid",
    "Mikel Brown Jr.",
-   "Isaiah Hartenstein",
-   "Morez Johnson"
+   "Isaiah Hartenstein"
   ],
   "enters": [
    "Dominick Barlow",
@@ -478,6 +527,15 @@
   ]
  },
  "disagree": [
+  {
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7500,
+   "avg_min": 29.2,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  },
   {
    "player": "Moussa Diabate",
    "team": "CHA",
@@ -492,7 +550,7 @@
    "team": "POR",
    "salary": 6100,
    "avg_min": 27.5,
-   "draftkings": "Questionable",
+   "draftkings": null,
    "espn": "Out",
    "counted_as": "Out"
   },
