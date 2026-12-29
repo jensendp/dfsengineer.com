@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T17:09:27-05:00",
+ "generated_at": "2026-12-29T17:34:55-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
-  "draftkings": "2026-12-29T16:08:55-05:00",
-  "espn": "2026-12-29T16:08:56-05:00"
+  "draftkings": "2026-12-29T17:09:29-05:00",
+  "espn": "2026-12-29T17:09:33-05:00"
  },
  "final": false,
  "games": [
@@ -74,6 +74,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-29T17:09:33-05:00",
+   "player": "Damian Lillard",
+   "team": "POR",
+   "salary": 6100,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-29T16:08:55-05:00",
    "player": "Tari Eason",
@@ -528,29 +537,11 @@
  },
  "disagree": [
   {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "salary": 7500,
-   "avg_min": 29.2,
-   "draftkings": "Out",
-   "espn": "Questionable",
-   "counted_as": "Out"
-  },
-  {
    "player": "Moussa Diabate",
    "team": "CHA",
    "salary": 5700,
    "avg_min": 28.2,
    "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "Damian Lillard",
-   "team": "POR",
-   "salary": 6100,
-   "avg_min": 27.5,
-   "draftkings": null,
    "espn": "Out",
    "counted_as": "Out"
   },
