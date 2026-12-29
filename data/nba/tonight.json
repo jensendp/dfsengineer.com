@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T14:07:42-05:00",
+ "generated_at": "2026-12-29T15:08:18-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
-  "draftkings": "2026-12-29T13:07:10-05:00",
-  "espn": "2026-12-29T13:07:12-05:00"
+  "draftkings": "2026-12-29T14:07:43-05:00",
+  "espn": "2026-12-29T14:07:45-05:00"
  },
  "final": false,
  "games": [
@@ -75,6 +75,15 @@
  ],
  "changes": [
   {
+   "time": "2026-12-29T14:07:43-05:00",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6600,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
    "time": "2026-12-29T13:07:10-05:00",
    "player": "Jaylen Brown",
    "team": "PHI",
@@ -84,7 +93,39 @@
    "source": "DraftKings"
   }
  ],
- "minutes": [],
+ "minutes": [
+  {
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6600,
+   "avg_min": 27.8,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Brayden Burries",
+     "salary": 6200,
+     "avg_min": 28.9,
+     "exp_min": 30.2,
+     "proj": 30.6,
+     "value": 4.94,
+     "confirmed_starter": null
+    },
+    {
+     "player": "AJ Green",
+     "salary": 3800,
+     "avg_min": 21.7,
+     "exp_min": 26.0,
+     "proj": 18.1,
+     "value": 4.77,
+     "confirmed_starter": null
+    }
+   ]
+  }
+ ],
  "board": [
   {
    "rank": 1,
@@ -184,6 +225,22 @@
   },
   {
    "rank": 7,
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "position": "PF/C",
+   "salary": 7000,
+   "avg_min": 30.4,
+   "exp_min": 30.8,
+   "proj": 36.0,
+   "floor": 22.0,
+   "ceil": 50.1,
+   "value": 5.14,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 8,
    "player": "Mikel Brown Jr.",
    "team": "BKN",
    "position": "PG",
@@ -199,7 +256,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Isaiah Hartenstein",
    "team": "OKC",
    "position": "C",
@@ -210,22 +267,6 @@
    "floor": 19.1,
    "ceil": 47.2,
    "value": 5.01,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 9,
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "position": "PF/C",
-   "salary": 7000,
-   "avg_min": 30.4,
-   "exp_min": 30.1,
-   "proj": 35.0,
-   "floor": 21.0,
-   "ceil": 49.2,
-   "value": 5.0,
    "status": null,
    "starter": null,
    "flags": []
@@ -402,6 +443,14 @@
    },
    {
     "rank": 8,
+    "player": "Kel'el Ware",
+    "team": "MIL",
+    "salary": 7000,
+    "proj": 36.0,
+    "value": 5.14
+   },
+   {
+    "rank": 9,
     "player": "Tyrese Maxey",
     "team": "PHI",
     "salary": 8100,
@@ -409,25 +458,17 @@
     "value": 5.08
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "VJ Edgecombe",
     "team": "PHI",
     "salary": 6400,
     "proj": 32.4,
     "value": 5.06
-   },
-   {
-    "rank": 10,
-    "player": "Mikel Brown Jr.",
-    "team": "BKN",
-    "salary": 5700,
-    "proj": 28.6,
-    "value": 5.02
    }
   ],
   "leaves": [
+   "Mikel Brown Jr.",
    "Isaiah Hartenstein",
-   "Kel'el Ware",
    "Morez Johnson"
   ],
   "enters": [
@@ -437,15 +478,6 @@
   ]
  },
  "disagree": [
-  {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "salary": 7500,
-   "avg_min": 29.2,
-   "draftkings": "Questionable",
-   "espn": null,
-   "counted_as": "Questionable"
-  },
   {
    "player": "Moussa Diabate",
    "team": "CHA",
