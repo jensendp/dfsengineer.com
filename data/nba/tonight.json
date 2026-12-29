@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T21:53:28-05:00",
+ "generated_at": "2026-12-28T22:24:31-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
   "draftkings": "2026-12-28T19:20:29-05:00",
-  "espn": "2026-12-28T20:52:44-05:00"
+  "espn": "2026-12-28T22:03:58-05:00"
  },
  "final": false,
  "games": [
@@ -39,6 +39,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-28T21:53:31-05:00",
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5200,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-28T19:05:04-05:00",
    "player": "Jamison Battle",
@@ -185,6 +194,37 @@
      "exp_min": 17.8,
      "proj": 15.6,
      "value": 4.12,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5200,
+   "avg_min": 29.4,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Kris Dunn",
+     "salary": 3700,
+     "avg_min": 20.2,
+     "exp_min": 21.7,
+     "proj": 18.7,
+     "value": 5.06,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Julian Strawther",
+     "salary": 3900,
+     "avg_min": 18.8,
+     "exp_min": 20.0,
+     "proj": 19.8,
+     "value": 5.07,
      "confirmed_starter": null
     }
    ]
@@ -446,103 +486,23 @@
   }
  ],
  "board_changed_at": "2026-12-28T15:32:46-05:00",
- "pending": [
-  {
-   "player": "Rui Hachimura",
-   "team": "DEN",
-   "status": "Questionable",
-   "avg_min": 29.4,
-   "salary": 5200
-  }
- ],
+ "pending": [],
  "swing": {
-  "applies": true,
-  "rows": [
-   {
-    "rank": 1,
-    "player": "Brandon Williams",
-    "team": "GSW",
-    "salary": 4100,
-    "proj": 25.5,
-    "value": 6.22
-   },
-   {
-    "rank": 2,
-    "player": "Gui Santos",
-    "team": "GSW",
-    "salary": 4600,
-    "proj": 25.8,
-    "value": 5.61
-   },
-   {
-    "rank": 3,
-    "player": "Miles Bridges",
-    "team": "PHX",
-    "salary": 6400,
-    "proj": 33.8,
-    "value": 5.28
-   },
-   {
-    "rank": 4,
-    "player": "Brandin Podziemski",
-    "team": "GSW",
-    "salary": 6500,
-    "proj": 33.5,
-    "value": 5.16
-   },
-   {
-    "rank": 5,
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "salary": 7600,
-    "proj": 39.1,
-    "value": 5.14
-   },
-   {
-    "rank": 6,
-    "player": "Sam Merrill",
-    "team": "CLE",
-    "salary": 4000,
-    "proj": 20.5,
-    "value": 5.13
-   },
-   {
-    "rank": 7,
-    "player": "Rudy Gobert",
-    "team": "MIN",
-    "salary": 6600,
-    "proj": 33.7,
-    "value": 5.1
-   },
-   {
-    "rank": 8,
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "salary": 6700,
-    "proj": 34.1,
-    "value": 5.1
-   },
-   {
-    "rank": 9,
-    "player": "James Harden",
-    "team": "CLE",
-    "salary": 7500,
-    "proj": 38.1,
-    "value": 5.08
-   },
-   {
-    "rank": 10,
-    "player": "Collin Gillespie",
-    "team": "PHX",
-    "salary": 5000,
-    "proj": 25.4,
-    "value": 5.08
-   }
-  ],
+  "applies": false,
+  "rows": [],
   "leaves": [],
   "enters": []
  },
  "disagree": [
+  {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "salary": 5200,
+   "avg_min": 29.4,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
   {
    "player": "DeMar DeRozan",
    "team": "DEN",
