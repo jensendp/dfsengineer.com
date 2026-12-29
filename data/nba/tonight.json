@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T22:24:31-05:00",
+ "generated_at": "2026-12-29T01:30:59-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
   "draftkings": "2026-12-28T19:20:29-05:00",
-  "espn": "2026-12-28T22:03:58-05:00"
+  "espn": "2026-12-28T22:24:34-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "NOP @ TOR",
@@ -35,7 +35,7 @@
    "away": "MIN",
    "home": "DEN",
    "tip": "2026-12-28T22:30:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
