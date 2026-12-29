@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:32:06-05:00",
+ "generated_at": "2026-12-28T21:53:28-05:00",
  "slate_date": "2026-12-28",
  "draft_group_id": 158924,
  "as_of": {
   "draftkings": "2026-12-28T19:20:29-05:00",
-  "espn": "2026-12-28T19:51:30-05:00"
+  "espn": "2026-12-28T20:52:44-05:00"
  },
  "final": false,
  "games": [
@@ -28,7 +28,7 @@
    "away": "GSW",
    "home": "PHX",
    "tip": "2026-12-28T21:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIN @ DEN",
