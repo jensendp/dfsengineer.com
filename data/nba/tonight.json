@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T17:34:55-05:00",
+ "generated_at": "2026-12-29T18:30:42-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
-  "draftkings": "2026-12-29T17:09:29-05:00",
-  "espn": "2026-12-29T17:09:33-05:00"
+  "draftkings": "2026-12-29T17:34:56-05:00",
+  "espn": "2026-12-29T17:35:00-05:00"
  },
  "final": false,
  "games": [
@@ -74,6 +74,42 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-29T17:35:00-05:00",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "salary": 7600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-29T17:35:00-05:00",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 4900,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-29T17:35:00-05:00",
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "salary": 4300,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-29T17:35:00-05:00",
+   "player": "CJ McCollum",
+   "team": "ATL",
+   "salary": 5000,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-29T17:09:33-05:00",
    "player": "Damian Lillard",
@@ -187,6 +223,22 @@
  "board": [
   {
    "rank": 1,
+   "player": "CJ McCollum",
+   "team": "ATL",
+   "position": "PG/SG",
+   "salary": 5000,
+   "avg_min": 26.2,
+   "exp_min": 27.0,
+   "proj": 28.2,
+   "floor": 15.5,
+   "ceil": 41.6,
+   "value": 5.64,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 2,
    "player": "Tobias Harris",
    "team": "SAS",
    "position": "PF",
@@ -202,7 +254,7 @@
    "flags": []
   },
   {
-   "rank": 2,
+   "rank": 3,
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "position": "PG/SG",
@@ -218,7 +270,7 @@
    "flags": []
   },
   {
-   "rank": 3,
+   "rank": 4,
    "player": "Ja Morant",
    "team": "POR",
    "position": "PG",
@@ -234,7 +286,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Zuby Ejiofor",
    "team": "ATL",
    "position": "PF/C",
@@ -250,7 +302,7 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 6,
    "player": "Cam Spencer",
    "team": "MEM",
    "position": "PG",
@@ -266,7 +318,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player": "Santi Aldama",
    "team": "DAL",
    "position": "PF/C",
@@ -282,7 +334,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Kel'el Ware",
    "team": "MIL",
    "position": "PF/C",
@@ -298,7 +350,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Joel Embiid",
    "team": "PHI",
    "position": "C",
@@ -314,7 +366,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Mikel Brown Jr.",
    "team": "BKN",
    "position": "PG",
@@ -328,25 +380,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "position": "C",
-   "salary": 6600,
-   "avg_min": 30.8,
-   "exp_min": 30.9,
-   "proj": 33.1,
-   "floor": 19.1,
-   "ceil": 47.2,
-   "value": 5.01,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-29T16:08:56-05:00",
+ "board_changed_at": "2026-12-29T17:35:00-05:00",
  "pending": [
   {
    "player": "Naz Reid",
@@ -384,13 +420,6 @@
    "salary": 7900
   },
   {
-   "player": "Pascal Siakam",
-   "team": "IND",
-   "status": "Questionable",
-   "avg_min": 30.6,
-   "salary": 7600
-  },
-  {
    "player": "Darius Garland",
    "team": "LAC",
    "status": "Questionable",
@@ -419,20 +448,6 @@
    "salary": 5300
   },
   {
-   "player": "Nic Claxton",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 23.8,
-   "salary": 4900
-  },
-  {
-   "player": "Corey Kispert",
-   "team": "ATL",
-   "status": "Questionable",
-   "avg_min": 22.1,
-   "salary": 4300
-  },
-  {
    "player": "Baba Miller",
    "team": "LAC",
    "status": "Questionable",
@@ -445,6 +460,14 @@
   "rows": [
    {
     "rank": 1,
+    "player": "CJ McCollum",
+    "team": "ATL",
+    "salary": 5000,
+    "proj": 28.2,
+    "value": 5.64
+   },
+   {
+    "rank": 2,
     "player": "Ja Morant",
     "team": "POR",
     "salary": 7400,
@@ -452,7 +475,7 @@
     "value": 5.41
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player": "Tobias Harris",
     "team": "SAS",
     "salary": 4700,
@@ -460,7 +483,7 @@
     "value": 5.35
    },
    {
-    "rank": 3,
+    "rank": 4,
     "player": "Scotty Pippen Jr.",
     "team": "MEM",
     "salary": 3500,
@@ -468,7 +491,7 @@
     "value": 5.29
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Zuby Ejiofor",
     "team": "ATL",
     "salary": 3700,
@@ -476,7 +499,7 @@
     "value": 5.19
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Cam Spencer",
     "team": "MEM",
     "salary": 7100,
@@ -484,7 +507,7 @@
     "value": 5.18
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Santi Aldama",
     "team": "DAL",
     "salary": 4200,
@@ -492,7 +515,7 @@
     "value": 5.17
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Dominick Barlow",
     "team": "PHI",
     "salary": 3500,
@@ -500,7 +523,7 @@
     "value": 5.16
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Kel'el Ware",
     "team": "MIL",
     "salary": 7000,
@@ -508,31 +531,21 @@
     "value": 5.14
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Tyrese Maxey",
     "team": "PHI",
     "salary": 8100,
     "proj": 41.1,
     "value": 5.08
-   },
-   {
-    "rank": 10,
-    "player": "VJ Edgecombe",
-    "team": "PHI",
-    "salary": 6400,
-    "proj": 32.4,
-    "value": 5.06
    }
   ],
   "leaves": [
    "Joel Embiid",
-   "Mikel Brown Jr.",
-   "Isaiah Hartenstein"
+   "Mikel Brown Jr."
   ],
   "enters": [
    "Dominick Barlow",
-   "Tyrese Maxey",
-   "VJ Edgecombe"
+   "Tyrese Maxey"
   ]
  },
  "disagree": [
@@ -541,15 +554,6 @@
    "team": "CHA",
    "salary": 5700,
    "avg_min": 28.2,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  },
-  {
-   "player": "CJ McCollum",
-   "team": "ATL",
-   "salary": 5000,
-   "avg_min": 26.2,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
