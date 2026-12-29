@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T15:53:08.397855+00:00",
+  "generated_at": "2026-12-29T20:59:34.149841+00:00",
   "scope_note": "Game-level market facts only (matchups, Vegas lines) \u2014 never player-level data. Safe to show for the current/upcoming slate, unlike the retrospective-only content-grounding export.",
   "slate": {
     "season": 2026,
-    "week": 16,
-    "slate_name": "Week 16 Main Slate",
-    "num_games": 8
+    "week": 17,
+    "slate_name": "Week 17 Main Slate",
+    "num_games": 11
   },
   "highlights": {
     "highest_total": {
-      "matchup": "TEN @ LV",
-      "over_under": 51.5
+      "matchup": "NYG @ DAL",
+      "over_under": 53.5
     },
     "biggest_spread": {
-      "matchup": "ARI @ NO",
-      "spread": 6.0
+      "matchup": "BUF @ MIA",
+      "spread": -16.5
     }
   }
 }
