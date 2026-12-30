@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:33:20-05:00",
+ "generated_at": "2026-12-29T21:34:08-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
   "draftkings": "2026-12-29T18:51:19-05:00",
-  "espn": "2026-12-29T19:52:40-05:00"
+  "espn": "2026-12-29T20:33:23-05:00"
  },
  "final": false,
  "games": [
@@ -649,6 +649,15 @@
    "team": "SAS",
    "salary": 12000,
    "avg_min": 34.5,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "salary": 6500,
+   "avg_min": 26.8,
    "draftkings": "Questionable",
    "espn": null,
    "counted_as": "Questionable"
