@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T10:47:17-05:00",
+ "generated_at": "2026-12-30T13:49:02-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
-  "draftkings": "2026-12-30T09:46:07-05:00",
-  "espn": "2026-12-30T09:46:08-05:00"
+  "draftkings": "2026-12-30T13:49:02-05:00",
+  "espn": "2026-12-30T12:48:30-05:00"
  },
  "final": false,
  "games": [
@@ -47,6 +47,69 @@
  ],
  "changes": [
   {
+   "time": "2026-12-30T13:49:02-05:00",
+   "player": "Will Riley",
+   "team": "WAS",
+   "salary": 3700,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T13:49:02-05:00",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 5000,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T13:49:02-05:00",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "salary": 7300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T13:49:02-05:00",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4600,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T12:48:30-05:00",
+   "player": "Landry Shamet",
+   "team": "NYK",
+   "salary": 4100,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-30T12:48:28-05:00",
+   "player": "Saddiq Bey",
+   "team": "NOP",
+   "salary": 5000,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T12:48:28-05:00",
+   "player": "Michael Porter Jr.",
+   "team": "NOP",
+   "salary": 6700,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  },
+  {
    "time": "2026-12-30T09:00:53-05:00",
    "player": "Jaylen Brown",
    "team": "PHI",
@@ -56,7 +119,101 @@
    "source": "ESPN"
   }
  ],
- "minutes": [],
+ "minutes": [
+  {
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "salary": 7300,
+   "avg_min": 33.6,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Bilal Coulibaly",
+     "salary": 4500,
+     "avg_min": 20.8,
+     "exp_min": 21.0,
+     "proj": 13.3,
+     "value": 2.96,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tre Johnson",
+     "salary": 3500,
+     "avg_min": 17.3,
+     "exp_min": 19.3,
+     "proj": 13.4,
+     "value": 3.84,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Will Riley",
+   "team": "WAS",
+   "salary": 3700,
+   "avg_min": 24.7,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Bilal Coulibaly",
+     "salary": 4500,
+     "avg_min": 20.8,
+     "exp_min": 21.0,
+     "proj": 13.3,
+     "value": 2.96,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Tre Johnson",
+     "salary": 3500,
+     "avg_min": 17.3,
+     "exp_min": 19.3,
+     "proj": 13.4,
+     "value": 3.84,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Saddiq Bey",
+   "team": "NOP",
+   "salary": 5000,
+   "avg_min": 24.0,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Derik Queen",
+     "salary": 4800,
+     "avg_min": 21.0,
+     "exp_min": 19.5,
+     "proj": 23.5,
+     "value": 4.89,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Herbert Jones",
+     "salary": 3600,
+     "avg_min": 20.0,
+     "exp_min": 18.7,
+     "proj": 11.2,
+     "value": 3.11,
+     "confirmed_starter": null
+    }
+   ]
+  }
+ ],
  "board": [
   {
    "rank": 1,
@@ -92,6 +249,22 @@
   },
   {
    "rank": 3,
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "position": "PF",
+   "salary": 7100,
+   "avg_min": 35.0,
+   "exp_min": 34.4,
+   "proj": 37.6,
+   "floor": 23.6,
+   "ceil": 51.7,
+   "value": 5.29,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 4,
    "player": "Miles Bridges",
    "team": "PHX",
    "position": "PF",
@@ -107,7 +280,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Kevin Huerter",
    "team": "DET",
    "position": "SG",
@@ -118,22 +291,6 @@
    "floor": 10.2,
    "ceil": 36.3,
    "value": 5.2,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 5,
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "position": "PF",
-   "salary": 7100,
-   "avg_min": 35.0,
-   "exp_min": 33.6,
-   "proj": 36.7,
-   "floor": 22.7,
-   "ceil": 50.8,
-   "value": 5.17,
    "status": null,
    "starter": null,
    "flags": []
@@ -172,6 +329,22 @@
   },
   {
    "rank": 8,
+   "player": "Jeremiah Fears",
+   "team": "NOP",
+   "position": "PG",
+   "salary": 6600,
+   "avg_min": 31.3,
+   "exp_min": 32.8,
+   "proj": 33.5,
+   "floor": 19.5,
+   "ceil": 47.7,
+   "value": 5.08,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 9,
    "player": "Isaiah Joe",
    "team": "DET",
    "position": "SG/SF",
@@ -187,7 +360,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Karl-Anthony Towns",
    "team": "NYK",
    "position": "C",
@@ -201,32 +374,16 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Jordan Goodwin",
-   "team": "PHX",
-   "position": "SG/SF",
-   "salary": 4400,
-   "avg_min": 23.4,
-   "exp_min": 23.2,
-   "proj": 22.3,
-   "floor": 9.6,
-   "ceil": 35.6,
-   "value": 5.06,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-30T09:46:08-05:00",
+ "board_changed_at": "2026-12-30T13:49:02-05:00",
  "pending": [
   {
-   "player": "Kyshawn George",
-   "team": "WAS",
+   "player": "Michael Porter Jr.",
+   "team": "NOP",
    "status": "Questionable",
-   "avg_min": 33.6,
-   "salary": 7300
+   "avg_min": 31.7,
+   "salary": 6700
   },
   {
    "player": "Immanuel Quickley",
@@ -234,13 +391,6 @@
    "status": "Questionable",
    "avg_min": 31.6,
    "salary": 7800
-  },
-  {
-   "player": "Landry Shamet",
-   "team": "NYK",
-   "status": "Questionable",
-   "avg_min": 30.3,
-   "salary": 4100
   },
   {
    "player": "Jaylen Brown",
@@ -257,18 +407,18 @@
    "salary": 5000
   },
   {
-   "player": "Will Riley",
-   "team": "WAS",
+   "player": "Nic Claxton",
+   "team": "CHI",
    "status": "Questionable",
    "avg_min": 24.7,
-   "salary": 3700
+   "salary": 5000
   },
   {
-   "player": "Saddiq Bey",
-   "team": "NOP",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
    "status": "Questionable",
-   "avg_min": 24.0,
-   "salary": 5000
+   "avg_min": 22.7,
+   "salary": 4600
   },
   {
    "player": "Tolu Smith",
@@ -286,11 +436,35 @@
     "player": "Lauri Markkanen",
     "team": "UTA",
     "salary": 6900,
-    "proj": 38.3,
-    "value": 5.55
+    "proj": 39.2,
+    "value": 5.69
    },
    {
     "rank": 2,
+    "player": "Cam Thomas",
+    "team": "UTA",
+    "salary": 3600,
+    "proj": 20.3,
+    "value": 5.65
+   },
+   {
+    "rank": 3,
+    "player": "Zion Williamson",
+    "team": "NOP",
+    "salary": 7100,
+    "proj": 38.3,
+    "value": 5.39
+   },
+   {
+    "rank": 4,
+    "player": "Derik Queen",
+    "team": "NOP",
+    "salary": 4800,
+    "proj": 25.6,
+    "value": 5.34
+   },
+   {
+    "rank": 5,
     "player": "Duncan Robinson",
     "team": "DET",
     "salary": 4500,
@@ -298,36 +472,12 @@
     "value": 5.32
    },
    {
-    "rank": 3,
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "salary": 7100,
-    "proj": 37.6,
-    "value": 5.29
-   },
-   {
-    "rank": 4,
+    "rank": 6,
     "player": "Miles Bridges",
     "team": "PHX",
     "salary": 6500,
     "proj": 34.3,
     "value": 5.28
-   },
-   {
-    "rank": 5,
-    "player": "Karl-Anthony Towns",
-    "team": "NYK",
-    "salary": 9700,
-    "proj": 51.0,
-    "value": 5.26
-   },
-   {
-    "rank": 6,
-    "player": "Mikal Bridges",
-    "team": "NYK",
-    "salary": 5800,
-    "proj": 30.5,
-    "value": 5.26
    },
    {
     "rank": 7,
@@ -339,37 +489,50 @@
    },
    {
     "rank": 8,
-    "player": "Cam Thomas",
-    "team": "UTA",
-    "salary": 3600,
-    "proj": 18.6,
-    "value": 5.15
-   },
-   {
-    "rank": 9,
     "player": "Jeremiah Fears",
     "team": "NOP",
     "salary": 6600,
-    "proj": 33.5,
-    "value": 5.08
+    "proj": 34.2,
+    "value": 5.18
+   },
+   {
+    "rank": 9,
+    "player": "Ace Bailey",
+    "team": "UTA",
+    "salary": 5500,
+    "proj": 28.3,
+    "value": 5.15
    },
    {
     "rank": 10,
-    "player": "Isaiah Joe",
-    "team": "DET",
-    "salary": 5500,
-    "proj": 27.9,
-    "value": 5.08
+    "player": "Keyonte George",
+    "team": "UTA",
+    "salary": 7500,
+    "proj": 38.5,
+    "value": 5.14
    }
   ],
   "leaves": [
-   "Jordan Goodwin"
+   "Mikal Bridges",
+   "Isaiah Joe",
+   "Karl-Anthony Towns"
   ],
   "enters": [
-   "Jeremiah Fears"
+   "Derik Queen",
+   "Ace Bailey",
+   "Keyonte George"
   ]
  },
  "disagree": [
+  {
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "salary": 7300,
+   "avg_min": 33.6,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  },
   {
    "player": "Jalen Duren",
    "team": "DET",
@@ -378,6 +541,33 @@
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
+  },
+  {
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 5000,
+   "avg_min": 24.7,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Will Riley",
+   "team": "WAS",
+   "salary": 3700,
+   "avg_min": 24.7,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4600,
+   "avg_min": 22.7,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
   }
  ],
  "sources": [
