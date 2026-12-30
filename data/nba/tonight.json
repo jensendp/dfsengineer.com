@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:05:18-05:00",
+ "generated_at": "2026-12-29T23:01:37-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
   "draftkings": "2026-12-29T18:51:19-05:00",
-  "espn": "2026-12-29T21:54:48-05:00"
+  "espn": "2026-12-29T22:20:57-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "CHI @ ATL",
@@ -70,7 +70,7 @@
    "away": "HOU",
    "home": "LAL",
    "tip": "2026-12-29T22:30:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
