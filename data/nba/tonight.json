@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T15:50:15-05:00",
+ "generated_at": "2026-12-30T16:50:52-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
-  "draftkings": "2026-12-30T14:49:38-05:00",
-  "espn": "2026-12-30T14:49:41-05:00"
+  "draftkings": "2026-12-30T15:50:16-05:00",
+  "espn": "2026-12-30T15:50:19-05:00"
  },
  "final": false,
  "games": [
@@ -46,6 +46,33 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-30T15:50:19-05:00",
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "salary": 7600,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-30T15:50:16-05:00",
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7700,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2026-12-30T15:50:16-05:00",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "salary": 8100,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-30T14:49:38-05:00",
    "player": "Draymond Green",
@@ -161,6 +188,68 @@
    ]
   },
   {
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7700,
+   "avg_min": 32.2,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.7,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Dean Wade",
+     "salary": 3900,
+     "avg_min": 24.6,
+     "exp_min": 22.4,
+     "proj": 13.1,
+     "value": 3.36,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "salary": 3700,
+     "avg_min": 20.9,
+     "exp_min": 19.1,
+     "proj": 10.8,
+     "value": 2.91,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "salary": 8100,
+   "avg_min": 31.3,
+   "spread": {
+    "teammates": 11,
+    "min_gain": 1.7,
+    "max_gain": 4.4
+   },
+   "absorbers": [
+    {
+     "player": "Dean Wade",
+     "salary": 3900,
+     "avg_min": 24.6,
+     "exp_min": 22.4,
+     "proj": 13.1,
+     "value": 3.36,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "salary": 3700,
+     "avg_min": 20.9,
+     "exp_min": 19.1,
+     "proj": 10.8,
+     "value": 2.91,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
    "player": "Draymond Green",
    "team": "WAS",
    "salary": 5000,
@@ -257,6 +346,22 @@
  "board": [
   {
    "rank": 1,
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "position": "PF/C",
+   "salary": 4000,
+   "avg_min": 19.9,
+   "exp_min": 26.2,
+   "proj": 22.4,
+   "floor": 9.8,
+   "ceil": 35.8,
+   "value": 5.61,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 2,
    "player": "Lauri Markkanen",
    "team": "UTA",
    "position": "SF/PF",
@@ -272,7 +377,7 @@
    "flags": []
   },
   {
-   "rank": 2,
+   "rank": 3,
    "player": "Duncan Robinson",
    "team": "DET",
    "position": "SG/SF",
@@ -288,7 +393,7 @@
    "flags": []
   },
   {
-   "rank": 3,
+   "rank": 4,
    "player": "Zion Williamson",
    "team": "NOP",
    "position": "PF",
@@ -304,7 +409,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Miles Bridges",
    "team": "PHX",
    "position": "PF",
@@ -320,7 +425,7 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 6,
    "player": "Kevin Huerter",
    "team": "DET",
    "position": "SG",
@@ -336,7 +441,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player": "Cam Thomas",
    "team": "UTA",
    "position": "PG/SG",
@@ -352,7 +457,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Mikal Bridges",
    "team": "NYK",
    "position": "SF",
@@ -368,7 +473,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Jeremiah Fears",
    "team": "NOP",
    "position": "PG",
@@ -384,7 +489,7 @@
    "flags": []
   },
   {
-   "rank": 9,
+   "rank": 10,
    "player": "Isaiah Joe",
    "team": "DET",
    "position": "SG/SF",
@@ -398,25 +503,9 @@
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "position": "C",
-   "salary": 9700,
-   "avg_min": 34.3,
-   "exp_min": 34.5,
-   "proj": 49.2,
-   "floor": 32.4,
-   "ceil": 63.9,
-   "value": 5.07,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-30T13:49:02-05:00",
+ "board_changed_at": "2026-12-30T15:50:19-05:00",
  "pending": [
   {
    "player": "Michael Porter Jr.",
@@ -431,13 +520,6 @@
    "status": "Questionable",
    "avg_min": 31.6,
    "salary": 7800
-  },
-  {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "status": "Questionable",
-   "avg_min": 29.2,
-   "salary": 7600
   },
   {
    "player": "Nic Claxton",
@@ -482,6 +564,14 @@
    },
    {
     "rank": 3,
+    "player": "Dominick Barlow",
+    "team": "PHI",
+    "salary": 4000,
+    "proj": 22.4,
+    "value": 5.61
+   },
+   {
+    "rank": 4,
     "player": "Zion Williamson",
     "team": "NOP",
     "salary": 7100,
@@ -489,7 +579,7 @@
     "value": 5.39
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Derik Queen",
     "team": "NOP",
     "salary": 4800,
@@ -497,7 +587,7 @@
     "value": 5.34
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Duncan Robinson",
     "team": "DET",
     "salary": 4500,
@@ -505,7 +595,7 @@
     "value": 5.32
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Miles Bridges",
     "team": "PHX",
     "salary": 6500,
@@ -513,7 +603,7 @@
     "value": 5.28
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Kevin Huerter",
     "team": "DET",
     "salary": 4400,
@@ -521,7 +611,7 @@
     "value": 5.2
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Jeremiah Fears",
     "team": "NOP",
     "salary": 6600,
@@ -529,31 +619,21 @@
     "value": 5.18
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Ace Bailey",
     "team": "UTA",
     "salary": 5500,
     "proj": 28.3,
     "value": 5.15
-   },
-   {
-    "rank": 10,
-    "player": "Keyonte George",
-    "team": "UTA",
-    "salary": 7500,
-    "proj": 38.5,
-    "value": 5.14
    }
   ],
   "leaves": [
    "Mikal Bridges",
-   "Isaiah Joe",
-   "Karl-Anthony Towns"
+   "Isaiah Joe"
   ],
   "enters": [
    "Derik Queen",
-   "Ace Bailey",
-   "Keyonte George"
+   "Ace Bailey"
   ]
  },
  "disagree": [
