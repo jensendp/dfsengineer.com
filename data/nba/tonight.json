@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T18:02:00-05:00",
+ "generated_at": "2026-12-30T18:32:53-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
-  "draftkings": "2026-12-30T17:31:24-05:00",
-  "espn": "2026-12-30T17:31:27-05:00"
+  "draftkings": "2026-12-30T18:02:03-05:00",
+  "espn": "2026-12-30T18:02:09-05:00"
  },
  "final": false,
  "games": [
@@ -46,6 +46,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-30T18:02:09-05:00",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "salary": 5600,
+   "old": "Out",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-30T18:02:03-05:00",
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "salary": 7800,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2026-12-30T17:31:24-05:00",
    "player": "Michael Porter Jr.",
@@ -254,6 +272,37 @@
      "exp_min": 20.4,
      "proj": 12.3,
      "value": 3.41,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "salary": 7800,
+   "avg_min": 31.6,
+   "spread": {
+    "teammates": 5,
+    "min_gain": 1.8,
+    "max_gain": 1.9
+   },
+   "absorbers": [
+    {
+     "player": "Ja'Kobe Walter",
+     "salary": 4700,
+     "avg_min": 30.7,
+     "exp_min": 28.7,
+     "proj": 19.2,
+     "value": 4.09,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Jamal Shead",
+     "salary": 4500,
+     "avg_min": 23.5,
+     "exp_min": 24.7,
+     "proj": 21.7,
+     "value": 4.83,
      "confirmed_starter": null
     }
    ]
@@ -548,13 +597,6 @@
  "board_changed_at": "2026-12-30T17:31:27-05:00",
  "pending": [
   {
-   "player": "Immanuel Quickley",
-   "team": "TOR",
-   "status": "Questionable",
-   "avg_min": 31.6,
-   "salary": 7800
-  },
-  {
    "player": "Nic Claxton",
    "team": "CHI",
    "status": "Questionable",
@@ -667,17 +709,7 @@
    "Ace Bailey"
   ]
  },
- "disagree": [
-  {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "salary": 5600,
-   "avg_min": 25.7,
-   "draftkings": null,
-   "espn": "Out",
-   "counted_as": "Out"
-  }
- ],
+ "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
