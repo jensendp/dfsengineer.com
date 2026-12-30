@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T19:31:58-05:00",
+ "generated_at": "2026-12-29T20:33:20-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
   "draftkings": "2026-12-29T18:51:19-05:00",
-  "espn": "2026-12-29T18:51:23-05:00"
+  "espn": "2026-12-29T19:52:40-05:00"
  },
  "final": false,
  "games": [
@@ -35,21 +35,21 @@
    "away": "MIA",
    "home": "DAL",
    "tip": "2026-12-29T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "SAS @ MEM",
    "away": "SAS",
    "home": "MEM",
    "tip": "2026-12-29T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "MIL @ OKC",
    "away": "MIL",
    "home": "OKC",
    "tip": "2026-12-29T20:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHI @ SAC",
@@ -74,6 +74,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-29T19:32:02-05:00",
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 3400,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-29T19:32:02-05:00",
+   "player": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-29T18:30:47-05:00",
    "player": "Naz Reid",
@@ -294,6 +312,37 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 3400,
+   "avg_min": 26.3,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Jerami Grant",
+     "salary": 3900,
+     "avg_min": 19.7,
+     "exp_min": 20.2,
+     "proj": 16.7,
+     "value": 4.28,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Isaiah Stewart",
+     "salary": 4000,
+     "avg_min": 19.0,
+     "exp_min": 17.2,
+     "proj": 17.4,
+     "value": 4.35,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
@@ -496,13 +545,6 @@
    "salary": 6500
   },
   {
-   "player": "Kris Murray",
-   "team": "MEM",
-   "status": "Questionable",
-   "avg_min": 26.3,
-   "salary": 3400
-  },
-  {
    "player": "Tari Eason",
    "team": "HOU",
    "status": "Questionable",
@@ -603,13 +645,22 @@
  },
  "disagree": [
   {
-   "player": "Jordan McLaughlin",
+   "player": "Victor Wembanyama",
    "team": "SAS",
-   "salary": 3000,
-   "avg_min": 10.2,
-   "draftkings": null,
-   "espn": "Questionable",
+   "salary": 12000,
+   "avg_min": 34.5,
+   "draftkings": "Questionable",
+   "espn": null,
    "counted_as": "Questionable"
+  },
+  {
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 3400,
+   "avg_min": 26.3,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
   }
  ],
  "sources": [
