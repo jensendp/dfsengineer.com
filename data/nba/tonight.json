@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T14:49:38-05:00",
+ "generated_at": "2026-12-30T15:50:15-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
   "draftkings": "2026-12-30T14:49:38-05:00",
-  "espn": "2026-12-30T13:49:04-05:00"
+  "espn": "2026-12-30T14:49:41-05:00"
  },
  "final": false,
  "games": [
@@ -557,15 +557,6 @@
   ]
  },
  "disagree": [
-  {
-   "player": "Draymond Green",
-   "team": "WAS",
-   "salary": 5000,
-   "avg_min": 26.2,
-   "draftkings": "Out",
-   "espn": "Questionable",
-   "counted_as": "Out"
-  },
   {
    "player": "Jalen Duren",
    "team": "DET",
