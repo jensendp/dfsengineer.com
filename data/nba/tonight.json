@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T21:34:08-05:00",
+ "generated_at": "2026-12-29T22:05:18-05:00",
  "slate_date": "2026-12-29",
  "draft_group_id": 158696,
  "as_of": {
   "draftkings": "2026-12-29T18:51:19-05:00",
-  "espn": "2026-12-29T20:33:23-05:00"
+  "espn": "2026-12-29T21:54:48-05:00"
  },
  "final": false,
  "games": [
@@ -56,14 +56,14 @@
    "away": "PHI",
    "home": "SAC",
    "tip": "2026-12-29T22:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "BKN @ POR",
    "away": "BKN",
    "home": "POR",
    "tip": "2026-12-29T22:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "HOU @ LAL",
@@ -74,6 +74,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-29T21:34:11-05:00",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5300,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-29T19:32:02-05:00",
    "player": "Kris Murray",
@@ -343,6 +352,37 @@
      "confirmed_starter": null
     }
    ]
+  },
+  {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5300,
+   "avg_min": 25.5,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Marcus Smart",
+     "salary": 3700,
+     "avg_min": 23.6,
+     "exp_min": 22.0,
+     "proj": 16.4,
+     "value": 4.43,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Reed Sheppard",
+     "salary": 3600,
+     "avg_min": 19.0,
+     "exp_min": 18.6,
+     "proj": 16.6,
+     "value": 4.61,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
@@ -543,13 +583,6 @@
    "status": "Questionable",
    "avg_min": 26.8,
    "salary": 6500
-  },
-  {
-   "player": "Tari Eason",
-   "team": "HOU",
-   "status": "Questionable",
-   "avg_min": 25.5,
-   "salary": 5300
   }
  ],
  "swing": {
@@ -645,10 +678,37 @@
  },
  "disagree": [
   {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "salary": 11800,
+   "avg_min": 35.2,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
    "player": "Victor Wembanyama",
    "team": "SAS",
    "salary": 12000,
    "avg_min": 34.5,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "LeBron James",
+   "team": "PHI",
+   "salary": 7800,
+   "avg_min": 33.4,
+   "draftkings": "Questionable",
+   "espn": null,
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "salary": 7900,
+   "avg_min": 32.1,
    "draftkings": "Questionable",
    "espn": null,
    "counted_as": "Questionable"
@@ -667,6 +727,15 @@
    "team": "MEM",
    "salary": 3400,
    "avg_min": 26.3,
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
+  },
+  {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5300,
+   "avg_min": 25.5,
    "draftkings": "Questionable",
    "espn": "Out",
    "counted_as": "Out"
