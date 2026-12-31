@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T18:32:53-05:00",
+ "generated_at": "2026-12-30T19:04:20-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
-  "draftkings": "2026-12-30T18:02:03-05:00",
-  "espn": "2026-12-30T18:02:09-05:00"
+  "draftkings": "2026-12-30T18:53:37-05:00",
+  "espn": "2026-12-30T18:53:41-05:00"
  },
  "final": false,
  "games": [
@@ -14,7 +14,7 @@
    "away": "NOP",
    "home": "DET",
    "tip": "2026-12-30T19:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "WAS @ TOR",
@@ -46,6 +46,24 @@
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-30T18:53:41-05:00",
+   "player": "Tolu Smith",
+   "team": "DET",
+   "salary": 3000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
+  {
+   "time": "2026-12-30T18:32:58-05:00",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 5000,
+   "old": "Questionable",
+   "new": null,
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-30T18:02:09-05:00",
    "player": "Jalen Duren",
@@ -263,7 +281,7 @@
      "exp_min": 21.3,
      "proj": 25.6,
      "value": 5.34,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Herbert Jones",
@@ -272,7 +290,7 @@
      "exp_min": 20.4,
      "proj": 12.3,
      "value": 3.41,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   },
@@ -418,7 +436,7 @@
      "exp_min": 21.3,
      "proj": 25.6,
      "value": 5.34,
-     "confirmed_starter": null
+     "confirmed_starter": false
     },
     {
      "player": "Herbert Jones",
@@ -427,7 +445,7 @@
      "exp_min": 20.4,
      "proj": 12.3,
      "value": 3.41,
-     "confirmed_starter": null
+     "confirmed_starter": false
     }
    ]
   }
@@ -478,7 +496,7 @@
    "ceil": 52.4,
    "value": 5.39,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -494,7 +512,7 @@
    "ceil": 39.0,
    "value": 5.34,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
@@ -510,7 +528,7 @@
    "ceil": 37.3,
    "value": 5.32,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -542,7 +560,7 @@
    "ceil": 36.3,
    "value": 5.2,
    "status": null,
-   "starter": null,
+   "starter": false,
    "flags": []
   },
   {
@@ -558,7 +576,7 @@
    "ceil": 48.3,
    "value": 5.18,
    "status": null,
-   "starter": null,
+   "starter": true,
    "flags": []
   },
   {
@@ -597,25 +615,11 @@
  "board_changed_at": "2026-12-30T17:31:27-05:00",
  "pending": [
   {
-   "player": "Nic Claxton",
-   "team": "CHI",
-   "status": "Questionable",
-   "avg_min": 24.7,
-   "salary": 5000
-  },
-  {
    "player": "Jaxson Hayes",
    "team": "UTA",
    "status": "Questionable",
    "avg_min": 22.7,
    "salary": 4600
-  },
-  {
-   "player": "Tolu Smith",
-   "team": "DET",
-   "status": "Questionable",
-   "avg_min": 14.3,
-   "salary": 3000
   }
  ],
  "swing": {
