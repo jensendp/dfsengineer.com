@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T20:32:34-05:00",
+ "generated_at": "2026-12-30T23:05:19-05:00",
  "slate_date": "2026-12-30",
  "draft_group_id": 159097,
  "as_of": {
   "draftkings": "2026-12-30T18:53:37-05:00",
-  "espn": "2026-12-30T19:51:42-05:00"
+  "espn": "2026-12-30T20:53:18-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "NOP @ DET",
@@ -35,17 +35,26 @@
    "away": "NYK",
    "home": "UTA",
    "tip": "2026-12-30T21:00:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "PHI @ PHX",
    "away": "PHI",
    "home": "PHX",
    "tip": "2026-12-30T21:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
+  {
+   "time": "2026-12-30T20:32:36-05:00",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4600,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "ESPN"
+  },
   {
    "time": "2026-12-30T18:53:41-05:00",
    "player": "Tolu Smith",
@@ -448,11 +457,74 @@
      "confirmed_starter": false
     }
    ]
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4600,
+   "avg_min": 22.7,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Brice Sensabaugh",
+     "salary": 5000,
+     "avg_min": 23.0,
+     "exp_min": 18.9,
+     "proj": 18.9,
+     "value": 3.78,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Svi Mykhailiuk",
+     "salary": 3800,
+     "avg_min": 22.8,
+     "exp_min": 23.4,
+     "proj": 16.4,
+     "value": 4.31,
+     "confirmed_starter": null
+    }
+   ]
   }
  ],
  "board": [
   {
    "rank": 1,
+   "player": "Lauri Markkanen",
+   "team": "UTA",
+   "position": "SF/PF",
+   "salary": 6900,
+   "avg_min": 29.0,
+   "exp_min": 35.1,
+   "proj": 39.2,
+   "floor": 25.3,
+   "ceil": 53.4,
+   "value": 5.69,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 2,
+   "player": "Cam Thomas",
+   "team": "UTA",
+   "position": "PG/SG",
+   "salary": 3600,
+   "avg_min": 16.5,
+   "exp_min": 19.7,
+   "proj": 20.3,
+   "floor": 7.7,
+   "ceil": 33.7,
+   "value": 5.65,
+   "status": null,
+   "starter": null,
+   "flags": []
+  },
+  {
+   "rank": 3,
    "player": "Dominick Barlow",
    "team": "PHI",
    "position": "PF/C",
@@ -468,23 +540,7 @@
    "flags": []
   },
   {
-   "rank": 2,
-   "player": "Lauri Markkanen",
-   "team": "UTA",
-   "position": "SF/PF",
-   "salary": 6900,
-   "avg_min": 29.0,
-   "exp_min": 34.4,
-   "proj": 38.3,
-   "floor": 24.3,
-   "ceil": 52.5,
-   "value": 5.55,
-   "status": null,
-   "starter": null,
-   "flags": []
-  },
-  {
-   "rank": 3,
+   "rank": 4,
    "player": "Zion Williamson",
    "team": "NOP",
    "position": "PF",
@@ -500,7 +556,7 @@
    "flags": []
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player": "Derik Queen",
    "team": "NOP",
    "position": "PF/C",
@@ -516,7 +572,7 @@
    "flags": []
   },
   {
-   "rank": 5,
+   "rank": 6,
    "player": "Duncan Robinson",
    "team": "DET",
    "position": "SG/SF",
@@ -532,7 +588,7 @@
    "flags": []
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player": "Miles Bridges",
    "team": "PHX",
    "position": "PF",
@@ -548,7 +604,7 @@
    "flags": []
   },
   {
-   "rank": 7,
+   "rank": 8,
    "player": "Kevin Huerter",
    "team": "DET",
    "position": "SG",
@@ -564,7 +620,7 @@
    "flags": []
   },
   {
-   "rank": 8,
+   "rank": 9,
    "player": "Jeremiah Fears",
    "team": "NOP",
    "position": "PG",
@@ -580,140 +636,41 @@
    "flags": []
   },
   {
-   "rank": 9,
-   "player": "Cam Thomas",
+   "rank": 10,
+   "player": "Ace Bailey",
    "team": "UTA",
-   "position": "PG/SG",
-   "salary": 3600,
-   "avg_min": 16.5,
-   "exp_min": 18.1,
-   "proj": 18.6,
-   "floor": 7.9,
-   "ceil": 30.5,
+   "position": "SF",
+   "salary": 5500,
+   "avg_min": 30.9,
+   "exp_min": 32.0,
+   "proj": 28.3,
+   "floor": 15.6,
+   "ceil": 41.7,
    "value": 5.15,
    "status": null,
    "starter": null,
    "flags": []
-  },
-  {
-   "rank": 10,
-   "player": "Mikal Bridges",
-   "team": "NYK",
-   "position": "SF",
-   "salary": 5800,
-   "avg_min": 36.0,
-   "exp_min": 36.2,
-   "proj": 29.5,
-   "floor": 16.8,
-   "ceil": 42.8,
-   "value": 5.08,
-   "status": null,
-   "starter": null,
-   "flags": []
   }
  ],
- "board_changed_at": "2026-12-30T17:31:27-05:00",
- "pending": [
+ "board_changed_at": "2026-12-30T20:53:18-05:00",
+ "pending": [],
+ "swing": {
+  "applies": false,
+  "rows": [],
+  "leaves": [],
+  "enters": []
+ },
+ "disagree": [
   {
    "player": "Jaxson Hayes",
    "team": "UTA",
-   "status": "Questionable",
+   "salary": 4600,
    "avg_min": 22.7,
-   "salary": 4600
+   "draftkings": "Questionable",
+   "espn": "Out",
+   "counted_as": "Out"
   }
  ],
- "swing": {
-  "applies": true,
-  "rows": [
-   {
-    "rank": 1,
-    "player": "Lauri Markkanen",
-    "team": "UTA",
-    "salary": 6900,
-    "proj": 39.2,
-    "value": 5.69
-   },
-   {
-    "rank": 2,
-    "player": "Cam Thomas",
-    "team": "UTA",
-    "salary": 3600,
-    "proj": 20.3,
-    "value": 5.65
-   },
-   {
-    "rank": 3,
-    "player": "Dominick Barlow",
-    "team": "PHI",
-    "salary": 4000,
-    "proj": 22.4,
-    "value": 5.61
-   },
-   {
-    "rank": 4,
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "salary": 7100,
-    "proj": 38.3,
-    "value": 5.39
-   },
-   {
-    "rank": 5,
-    "player": "Derik Queen",
-    "team": "NOP",
-    "salary": 4800,
-    "proj": 25.6,
-    "value": 5.34
-   },
-   {
-    "rank": 6,
-    "player": "Duncan Robinson",
-    "team": "DET",
-    "salary": 4500,
-    "proj": 23.9,
-    "value": 5.32
-   },
-   {
-    "rank": 7,
-    "player": "Miles Bridges",
-    "team": "PHX",
-    "salary": 6500,
-    "proj": 34.3,
-    "value": 5.28
-   },
-   {
-    "rank": 8,
-    "player": "Kevin Huerter",
-    "team": "DET",
-    "salary": 4400,
-    "proj": 22.9,
-    "value": 5.2
-   },
-   {
-    "rank": 9,
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "salary": 6600,
-    "proj": 34.2,
-    "value": 5.18
-   },
-   {
-    "rank": 10,
-    "player": "Ace Bailey",
-    "team": "UTA",
-    "salary": 5500,
-    "proj": 28.3,
-    "value": 5.15
-   }
-  ],
-  "leaves": [
-   "Mikal Bridges"
-  ],
-  "enters": [
-   "Ace Bailey"
-  ]
- },
- "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
