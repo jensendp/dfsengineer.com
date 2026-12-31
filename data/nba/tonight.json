@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T10:06:13-05:00",
+ "generated_at": "2026-12-31T12:07:29-05:00",
  "slate_date": "2026-12-31",
  "draft_group_id": 159111,
  "as_of": {
-  "draftkings": "2026-12-31T09:04:58-05:00",
-  "espn": "2026-12-31T09:04:59-05:00"
+  "draftkings": "2026-12-31T11:06:52-05:00",
+  "espn": "2026-12-31T11:06:54-05:00"
  },
  "final": false,
  "games": [
@@ -38,7 +38,17 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2026-12-31T11:06:52-05:00",
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "salary": 4300,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [
   {
    "player": "Derrick Jones Jr.",
@@ -249,6 +259,13 @@
    "status": "Questionable",
    "avg_min": 20.4,
    "salary": 4500
+  },
+  {
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "status": "Questionable",
+   "avg_min": 14.4,
+   "salary": 4300
   }
  ],
  "swing": {
@@ -328,18 +345,20 @@
    },
    {
     "rank": 10,
-    "player": "James Harden",
-    "team": "CLE",
-    "salary": 7600,
-    "proj": 38.7,
-    "value": 5.09
+    "player": "Aaron Nesmith",
+    "team": "IND",
+    "salary": 5400,
+    "proj": 27.5,
+    "value": 5.1
    }
   ],
   "leaves": [
+   "James Harden",
    "Jarrett Allen"
   ],
   "enters": [
-   "Brook Lopez"
+   "Brook Lopez",
+   "Aaron Nesmith"
   ]
  },
  "disagree": [
