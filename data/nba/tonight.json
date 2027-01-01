@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T14:04:39-05:00",
+ "generated_at": "2027-01-01T15:05:12-05:00",
  "slate_date": "2027-01-01",
  "draft_group_id": 159169,
  "as_of": {
-  "draftkings": "2027-01-01T13:04:09-05:00",
-  "espn": "2027-01-01T13:04:10-05:00"
+  "draftkings": "2027-01-01T14:04:40-05:00",
+  "espn": "2027-01-01T14:04:41-05:00"
  },
  "final": false,
  "games": [
@@ -47,6 +47,24 @@
  ],
  "changes": [
   {
+   "time": "2027-01-01T14:04:40-05:00",
+   "player": "Darius Garland",
+   "team": "LAC",
+   "salary": 6900,
+   "old": null,
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
+   "time": "2027-01-01T14:04:40-05:00",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 4600,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
+  {
    "time": "2027-01-01T13:04:09-05:00",
    "player": "Marcus Smart",
    "team": "HOU",
@@ -83,6 +101,68 @@
      "avg_min": 21.8,
      "exp_min": 20.7,
      "proj": 20.6,
+     "value": 4.21,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Darius Garland",
+   "team": "LAC",
+   "salary": 6900,
+   "avg_min": 28.0,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Max Strus",
+     "salary": 5600,
+     "avg_min": 27.0,
+     "exp_min": 27.1,
+     "proj": 21.7,
+     "value": 3.88,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 5400,
+     "avg_min": 23.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
+     "value": 4.21,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 4600,
+   "avg_min": 20.4,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Max Strus",
+     "salary": 5600,
+     "avg_min": 27.0,
+     "exp_min": 27.1,
+     "proj": 21.7,
+     "value": 3.88,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 5400,
+     "avg_min": 23.3,
+     "exp_min": 23.7,
+     "proj": 22.7,
      "value": 4.21,
      "confirmed_starter": null
     }
@@ -336,13 +416,6 @@
    "status": "Questionable",
    "avg_min": 20.9,
    "salary": 3700
-  },
-  {
-   "player": "Baba Miller",
-   "team": "LAC",
-   "status": "Questionable",
-   "avg_min": 20.4,
-   "salary": 4600
   }
  ],
  "swing": {
@@ -448,17 +521,7 @@
    "Neemias Queta"
   ]
  },
- "disagree": [
-  {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "salary": 4800,
-   "avg_min": 28.2,
-   "draftkings": "Questionable",
-   "espn": "Out",
-   "counted_as": "Out"
-  }
- ],
+ "disagree": [],
  "sources": [
   "DraftKings",
   "ESPN"
