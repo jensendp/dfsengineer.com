@@ -12,6 +12,8 @@ season: 2026
 week: 17
 ---
 
+*Update, January 1: the standouts section originally credited the slate's best defensive grade (1.54x) to the Browns DST. It belongs to the Colts DST, the unit facing Cleveland. Corrected below. Lines and tags in the rest of the post are as of December 30; Friday's [Week 17 Value Plays](/blog/nfl-dfs-value-plays/2026/week-17/) has the current ones.*
+
 Eleven games on this week's Main Slate. Baltimore, Cincinnati, Denver, Green Bay, Houston, Jacksonville, Kansas City, the Chargers, New England, and Washington are off it. A high total tells you a game is expected to produce points; a tight spread tells you neither offense is likely to abandon its game plan early. This post covers the four games with the highest totals, and the standouts section picks up the rest. Lines and injury tags are as of December 30.
 
 These matchup multipliers carry sixteen weeks of current-season defensive performance behind them, alongside the prior-season base.
@@ -73,7 +75,7 @@ Not just the four featured games above: here's where every team ranks against qu
 | TEN | 1.27 | 1.07 | 1.23 | 1.07 |
 | WAS | 1.12 | 0.88 | 1.19 | 1.57 |
 
-**Standouts beyond the four featured games**: the Browns DST has the best defensive grade on the slate at 1.54x, with Cleveland a 4.5-point home favorite over Indianapolis in a 40.5-total game. The Steelers DST is next at 1.41x, at Tennessee in a 37.5 total with Pittsburgh favored by 2.5. Vikings at Jets has the same total, and both defenses grade above 1.30x. Two games carry spreads over two touchdowns. Buffalo is a 17.5-point favorite at Miami, where **Dalton Kincaid** ($4,700) grades 1.11x at tight end with a Questionable tag. San Francisco is a 16.5-point home favorite over Philadelphia, where **Tanner McKee** ($4,200) is listed first at quarterback with **Jalen Hurts** and **Joe Milton III** both Out. In New Orleans at Atlanta, **Tyler Shough** is Out again and **Spencer Rattler** ($5,100) is next, while **Bijan Robinson** and **Drake London** are both Questionable. For the Rams at Tampa Bay, **Matthew Stafford** ($5,400) grades 1.18x, and **Sean Tucker** ($6,400) leads the Buccaneers backfield with **Bucky Irving** Out.
+**Standouts beyond the four featured games**: the Colts DST ($2,300) has the best defensive grade on the slate at 1.54x, even with Indianapolis a 4.5-point road underdog at Cleveland in a 40.5-total game. The Steelers DST is next at 1.41x, at Tennessee in a 37.5 total with Pittsburgh favored by 2.5. Vikings at Jets has the same total, and both defenses grade above 1.30x. Two games carry spreads over two touchdowns. Buffalo is a 17.5-point favorite at Miami, where **Dalton Kincaid** ($4,700) grades 1.11x at tight end with a Questionable tag. San Francisco is a 16.5-point home favorite over Philadelphia, where **Tanner McKee** ($4,200) is listed first at quarterback with **Jalen Hurts** and **Joe Milton III** both Out. In New Orleans at Atlanta, **Tyler Shough** is Out again and **Spencer Rattler** ($5,100) is next, while **Bijan Robinson** and **Drake London** are both Questionable. For the Rams at Tampa Bay, **Matthew Stafford** ($5,400) grades 1.18x, and **Sean Tucker** ($6,400) leads the Buccaneers backfield with **Bucky Irving** Out.
 
 ## FAQ
 
