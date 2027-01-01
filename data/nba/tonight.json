@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T10:02:22-05:00",
+ "generated_at": "2027-01-01T14:04:39-05:00",
  "slate_date": "2027-01-01",
  "draft_group_id": 159169,
  "as_of": {
-  "draftkings": "2027-01-01T09:01:01-05:00",
-  "espn": "2027-01-01T09:01:05-05:00"
+  "draftkings": "2027-01-01T13:04:09-05:00",
+  "espn": "2027-01-01T13:04:10-05:00"
  },
  "final": false,
  "games": [
@@ -45,7 +45,17 @@
    "locked": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "time": "2027-01-01T13:04:09-05:00",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 4100,
+   "old": null,
+   "new": "Questionable",
+   "source": "DraftKings"
+  }
+ ],
  "minutes": [
   {
    "player": "Ace Bailey",
@@ -305,6 +315,13 @@
    "status": "Questionable",
    "avg_min": 25.5,
    "salary": 5400
+  },
+  {
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "status": "Questionable",
+   "avg_min": 23.2,
+   "salary": 4100
   },
   {
    "player": "Mitchell Robinson",
