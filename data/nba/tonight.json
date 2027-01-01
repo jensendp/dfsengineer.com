@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T15:30:53-05:00",
+ "generated_at": "2026-12-31T19:03:46-05:00",
  "slate_date": "2026-12-31",
  "draft_group_id": 159111,
  "as_of": {
   "draftkings": "2026-12-31T14:50:10-05:00",
-  "espn": "2026-12-31T14:50:12-05:00"
+  "espn": "2026-12-31T15:51:36-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "MIL @ ATL",
@@ -35,7 +35,7 @@
    "away": "DEN",
    "home": "MIN",
    "tip": "2026-12-31T16:00:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
