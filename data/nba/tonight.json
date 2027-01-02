@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T16:05:46-05:00",
+ "generated_at": "2027-01-01T19:02:41-05:00",
  "slate_date": "2027-01-01",
  "draft_group_id": 159169,
  "as_of": {
-  "draftkings": "2027-01-01T15:05:14-05:00",
-  "espn": "2027-01-01T15:05:16-05:00"
+  "draftkings": "2027-01-01T18:01:58-05:00",
+  "espn": "2027-01-01T18:02:02-05:00"
  },
  "final": false,
  "games": [
@@ -46,6 +46,15 @@
   }
  ],
  "changes": [
+  {
+   "time": "2027-01-01T18:01:58-05:00",
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "salary": 5900,
+   "old": "Questionable",
+   "new": "Out",
+   "source": "DraftKings"
+  },
   {
    "time": "2027-01-01T15:05:14-05:00",
    "player": "Mitchell Robinson",
@@ -182,6 +191,37 @@
      "exp_min": 23.7,
      "proj": 22.7,
      "value": 4.21,
+     "confirmed_starter": null
+    }
+   ]
+  },
+  {
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "salary": 5900,
+   "avg_min": 27.8,
+   "spread": {
+    "teammates": 0,
+    "min_gain": null,
+    "max_gain": null
+   },
+   "absorbers": [
+    {
+     "player": "Jamison Battle",
+     "salary": 4400,
+     "avg_min": 20.7,
+     "exp_min": 17.0,
+     "proj": 13.4,
+     "value": 3.04,
+     "confirmed_starter": null
+    },
+    {
+     "player": "Alijah Martin",
+     "salary": 3200,
+     "avg_min": 16.1,
+     "exp_min": 15.4,
+     "proj": 11.0,
+     "value": 3.43,
      "confirmed_starter": null
     }
    ]
@@ -442,13 +482,6 @@
    "salary": 6500
   },
   {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "status": "Questionable",
-   "avg_min": 27.8,
-   "salary": 5900
-  },
-  {
    "player": "Ryan Rollins",
    "team": "MIL",
    "status": "Questionable",
@@ -585,7 +618,26 @@
    "Morez Johnson"
   ]
  },
- "disagree": [],
+ "disagree": [
+  {
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "salary": 7900,
+   "avg_min": 31.6,
+   "draftkings": null,
+   "espn": "Questionable",
+   "counted_as": "Questionable"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "salary": 5900,
+   "avg_min": 27.8,
+   "draftkings": "Out",
+   "espn": "Questionable",
+   "counted_as": "Out"
+  }
+ ],
  "sources": [
   "DraftKings",
   "ESPN"
