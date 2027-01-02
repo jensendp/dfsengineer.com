@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T20:05:08-05:00",
+ "generated_at": "2027-01-01T21:01:37-05:00",
  "slate_date": "2027-01-01",
  "draft_group_id": 159169,
  "as_of": {
   "draftkings": "2027-01-01T19:23:21-05:00",
-  "espn": "2027-01-01T19:54:37-05:00"
+  "espn": "2027-01-01T20:20:55-05:00"
  },
  "final": false,
  "games": [
@@ -35,7 +35,7 @@
    "away": "DAL",
    "home": "HOU",
    "tip": "2027-01-01T20:30:00-05:00",
-   "locked": false
+   "locked": true
   },
   {
    "game": "BOS @ UTA",
