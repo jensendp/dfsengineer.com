@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T21:01:37-05:00",
+ "generated_at": "2027-01-02T00:34:10-05:00",
  "slate_date": "2027-01-01",
  "draft_group_id": 159169,
  "as_of": {
   "draftkings": "2027-01-01T19:23:21-05:00",
-  "espn": "2027-01-01T20:20:55-05:00"
+  "espn": "2027-01-01T21:22:26-05:00"
  },
- "final": false,
+ "final": true,
  "games": [
   {
    "game": "ORL @ DET",
@@ -42,7 +42,7 @@
    "away": "BOS",
    "home": "UTA",
    "tip": "2027-01-01T21:30:00-05:00",
-   "locked": false
+   "locked": true
   }
  ],
  "changes": [
